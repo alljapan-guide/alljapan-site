@@ -32621,5 +32621,225 @@
    "fushimi-inari-guide"
   ],
   "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_kix",
+  "text": "the Osaka tourism bureau puts the trip from Kansai International Airport to the city at approximately 40 to 60 minutes, and says it varies with road congestion and which train you take",
+  "claim": "Osaka bureau: Kansai Airport to the city",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "approximately 40 to 60 minutes",
+   "depending on road congestion and which train you take"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_itami",
+  "text": "Osaka International Airport, Itami, is closer to the city than Kansai International Airport, and the centre is reachable in about 30 minutes by monorail, train or limousine bus",
+  "claim": "Osaka bureau: Itami airport",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "It is closer to Osaka city than Kansai International Airport",
+   "about 30 minutes by monorail, train, or limousine bus"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_centres",
+  "text": "the bureau runs three tourist information centres, in Umeda (JR Osaka Station), Namba and Shin-Osaka, with staff who speak English and other languages",
+  "claim": "Osaka bureau: information centres",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "Umeda (JR Osaka Station)",
+   "staff on hand who can speak English"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_rain",
+  "text": "the rainy season in Osaka generally begins in early June and ends in late July, with intermittent rain",
+  "claim": "Osaka bureau: rainy season",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "the rainy season generally begins in early June and ends in late July"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_winter",
+  "text": "February is Osaka's coldest month, and roads can freeze over even in the city",
+  "claim": "Osaka bureau: winter",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "February is the coldest month, and roads can freeze over even in the city"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_smoking",
+  "text": "smoking on the street is prohibited throughout Osaka City from 27 January 2025",
+  "claim": "Osaka bureau: street smoking ban",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "smoking on the streets will be prohibited throughout Osaka City from Monday, January 27, 2025"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oif_antique",
+  "text": "a large outdoor antique market is held at Shitennoji on the 21st and 22nd of every month, and it is recommended to go early in the morning",
+  "claim": "Osaka bureau: Shitennoji antique market",
+  "source_name": "Osaka Convention & Tourism Bureau: FAQ",
+  "source_url": "https://osaka-info.jp/en/information/osaka-faq/",
+  "must_contain": [
+   "A large outdoor antique market is held at Shitennoji on the 21st and 22nd of every month",
+   "it's recommended to go early in the morning"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oia_areas",
+  "text": "Osaka city is roughly divided into two areas, Kita around Umeda and Minami around Namba and Tennoji, and the subway links them",
+  "claim": "Osaka bureau: Kita and Minami",
+  "source_name": "Osaka Convention & Tourism Bureau: Getting around Osaka",
+  "source_url": "https://osaka-info.jp/en/information/useful-access/",
+  "must_contain": [
+   "roughly divided into two areas: Kita, centered around Umeda, and Minami, centered around Namba and Tennoji",
+   "very convenient subway"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oia_loop",
+  "text": "the Osaka Loop Line runs in a circle around the city and is convenient for transferring to various private railways",
+  "claim": "Osaka bureau: Loop Line",
+  "source_name": "Osaka Convention & Tourism Bureau: Getting around Osaka",
+  "source_url": "https://osaka-info.jp/en/information/useful-access/",
+  "must_contain": [
+   "The Osaka Loop Line runs in a circle around Osaka city"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oia_water",
+  "text": "the bureau suggests water buses on the city's rivers, and sightseeing taxis are also available",
+  "claim": "Osaka bureau: water bus",
+  "source_name": "Osaka Convention & Tourism Bureau: Getting around Osaka",
+  "source_url": "https://osaka-info.jp/en/information/useful-access/",
+  "must_contain": [
+   "try traveling by water bus",
+   "sightseeing taxis available"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oia_car",
+  "text": "city traffic is heavy and can get congested, and parking lots from Umeda to Namba are often full on weekends and holidays",
+  "claim": "Osaka bureau: driving",
+  "source_name": "Osaka Convention & Tourism Bureau: Getting around Osaka",
+  "source_url": "https://osaka-info.jp/en/information/useful-access/",
+  "must_contain": [
+   "traffic in the city is heavy and can get congested",
+   "they are often full on weekends and holidays"
+  ],
+  "topics": [
+   "osaka-3-day-itinerary"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oid_desk",
+  "text": "the Osaka bureau runs a consultation desk for foreign tourists, the Osaka Call Center, and points to the 24-hour Japan Visitor Hotline for emergencies and disasters",
+  "claim": "Osaka bureau: consultation desk",
+  "source_name": "Osaka Convention & Tourism Bureau: To enjoy a safe trip to Osaka",
+  "source_url": "https://osaka-info.jp/en/information/disaster_prevention/",
+  "must_contain": [
+   "Consultation desk for foreign tourists",
+   "Osaka Call Center",
+   "24-hour multilingual call center"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oid_app",
+  "text": "the Osaka Disaster Prevention App can be used daily to receive disaster prevention information within Osaka Prefecture",
+  "claim": "Osaka: disaster prevention app",
+  "source_name": "Osaka Convention & Tourism Bureau: To enjoy a safe trip to Osaka",
+  "source_url": "https://osaka-info.jp/en/information/disaster_prevention/",
+  "must_contain": [
+   "Osaka Disaster Prevention App",
+   "receive disaster prevention information within Osaka Prefecture"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oid_hotel",
+  "text": "Osaka Prefecture lists a scheme in which hotels accept travelers for temporary stays during disasters",
+  "claim": "Osaka: temporary hotel stays in disasters",
+  "source_name": "Osaka Convention & Tourism Bureau: To enjoy a safe trip to Osaka",
+  "source_url": "https://osaka-info.jp/en/information/disaster_prevention/",
+  "must_contain": [
+   "Accepting travelers for temporary stays at Hotels during disasters"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-29"
+ },
+ {
+  "id": "oid_med",
+  "text": "Osaka Medical Net lists hospitals with multilingual support and information about disaster situations",
+  "claim": "Osaka: medical net",
+  "source_name": "Osaka Convention & Tourism Bureau: To enjoy a safe trip to Osaka",
+  "source_url": "https://osaka-info.jp/en/information/disaster_prevention/",
+  "must_contain": [
+   "hospitals with multilingual support and information regarding disaster situations"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-29"
  }
 ]

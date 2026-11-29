@@ -349,3 +349,11 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
   - kansai-3-day-itinerary-kyoto-nara-osaka（JNTOのみ→Kintetsu）: Day 1 に節「Getting between the Day 1 stops」（二条城は地下鉄の駅が城の隣、清水寺はバス＋徒歩、坂道、祇園の経路表）。二条城の説明がJNTO（家族の住まい、桜）とKintetsu（二の丸御殿の大政奉還の間、庭3つ）で違う点、清水寺の舞台。fushimi-inari-guide へのリンク、FAQ1問、Last reviewed 更新。
 - 新規ファクト8件（kk_*）。すべて検証OK。使った出典: Kintetsu（sightseeing/kyoto の spot01・03・04・09・10）。
 
+## 2026-11-29 定期強化（第二出典：大阪観光局 OSAKA-INFO の FAQ・移動・防災ページ）
+- 前回 push（4b943f1）のデプロイは成功（push #173、定期 #174）。許可ホストは変わらず。行23は保留のまま。
+- 強化（URL変更なし、アフィリエイト追加なし、写真追加なし）:
+  - osaka-3-day-itinerary（JNTOのみ→大阪観光局）: 節「What Osaka's own tourism bureau adds」。関空から市内の所要が、JNTO「関空快速65分」に対し観光局は「約40〜60分、道路・列車で変動」と違う点、伊丹空港、キタとミナミ・環状線・水上バス、梅雨（6月上旬〜7月下旬）と2月の冷え込み、四天王寺の骨董市（毎月21・22日）、2025年1月27日からの路上喫煙禁止、観光案内所3か所、車の注意。旧Last reviewedを更新、FAQ2問追加。
+  - earthquake-and-typhoon-safety-for-visitors-in-japan: 大阪観光局の防災ページを第三の出典に追加（外国人観光客の相談窓口、大阪府防災アプリ、多言語対応の病院情報 Osaka Medical Net、災害時のホテル一時滞在の枠組み）。Last reviewed 更新。
+- 新規ファクト15件（oif_* 7、oia_* 4、oid_* 4）。すべて検証OK。使った出典: osaka-info.jp の information/osaka-faq・useful-access・disaster_prevention。
+- 注意: 観光局ページの料金（地下鉄・バス・罰金）は本文に書いていない。
+
