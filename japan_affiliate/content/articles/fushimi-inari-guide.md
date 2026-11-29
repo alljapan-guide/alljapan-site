@@ -3,7 +3,7 @@ title: Fushimi Inari Taisha: How to Get There and How to Plan Your Walk
 slug: fushimi-inari-guide
 description: How to reach Fushimi Inari Taisha from Kyoto Station or Gion-shijo, which trains stop, what the torii path and fox statues mean, using official sources.
 date: 2026-10-23
-updated: 2026-10-23
+updated: 2026-11-28
 cluster: itineraries
 affiliates: klook | viator | gyg
 image_queries: Fushimi Inari Taisha torii gates | Fushimi Inari Taisha main gate Kyoto | Senbon torii Fushimi Inari path | Fushimi Kyoto sake
@@ -39,6 +39,18 @@ If you are staying around Shijo-Kawaramachi, the official guide recommends the K
 After you arrive, you {{fact:fi_keihan_walk}}. Our view: leave a little extra time for this walk, since the shops and restaurants along the way are an easy place to lose half an hour.
 
 {{warn|The official access page says you should try {{fact:fi_bus5}}. Use the train instead, and read our [guide to Kyoto areas](where-to-stay-in-kyoto.html) if you are still choosing a base.}}
+
+## A third route: the bus that Kintetsu lists
+
+The Kyoto City Tourism Association describes two ways in, the JR train and the Keihan line, and warns against one bus. Kintetsu Railway, which also serves Kyoto, lists a different way. It says that {{fact:kk_fushimi_access}}.
+
+| Route | Source | What it says |
+|---|---|---|
+| JR Nara Line from Kyoto Station | Kyoto City Tourism Association | The ride is short, and all rapid and local trains stop at JR Inari Station |
+| Keihan line from Gion-shijo | Kyoto City Tourism Association | Limited express trains do not stop at Fushimi Inari Station |
+| Kyoto City bus from Kyoto or Takeda Station | Kintetsu | It names the stop, Inari Taisha-mae, but not a route number or a travel time |
+
+Our view: the two sources do not contradict each other, but they are not equal. The tourism association gives times and warns about a bus whose travel time varies, while Kintetsu's bus line gives neither. If you do take a bus, treat it as the slower option and keep the train as your fallback.
 
 ## What to expect on the path
 
@@ -86,6 +98,8 @@ Our view: pair Fushimi Inari with something near Kyoto Station, since the JR rid
 
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
+Last reviewed on 28 November 2026 against the Kyoto City Tourism Association and Kintetsu Railway pages cited in this guide.
+
 ## FAQ
 
 ### How long does it take to get to Fushimi Inari from Kyoto Station?
@@ -107,3 +121,7 @@ The official page recommends trying to avoid the City Bus South No. 5, because i
 ### How many torii gates are there?
 
 The Kyoto tourism association says over 5000 vibrant orange torii gates wind through the hills behind the shrine.
+
+### Is there a bus to Fushimi Inari?
+
+Kintetsu lists a Kyoto City bus to the Inari Taisha-mae stop from Kyoto Station or Takeda Station. The Kyoto City Tourism Association gives times for the train routes and warns against one bus because its travel time varies, so the train is the safer plan.

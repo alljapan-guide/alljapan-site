@@ -342,3 +342,10 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 使った出典: Kintetsu（sightseeing/nagoya の spot01・02・03・07・12・13・14、sightseeing/osaka の spot01・02・04・07・08・09・10・12）。
 - 数字や評価は出典にある範囲だけ。「いちばん軽い」等の未出典の評価は削除済み。
 
+## 2026-11-28 定期強化（第二出典：Kintetsu の京都エリア）
+- 前回 push（95db213）のデプロイは成功（push #171、定期 #172）。許可ホストは変わらず（東武・各地観光協会・odakyu-global.com・moj.go.jp・data.jma.go.jp は届かない）。行23は保留のまま。
+- 強化（URL変更なし、アフィリエイト追加なし、写真追加なし）:
+  - fushimi-inari-guide（Kyoto Travel のみ→Kintetsu）: 節「A third route: the bus that Kintetsu lists」（JR・京阪・Kintetsu のバスの比較表。Kyoto Travel は時間を示し City Bus South No. 5 を避けるよう警告するが、Kintetsu は停留所名のみで系統・時間なし、という差を明記）、FAQ1問、Last reviewed 追加。
+  - kansai-3-day-itinerary-kyoto-nara-osaka（JNTOのみ→Kintetsu）: Day 1 に節「Getting between the Day 1 stops」（二条城は地下鉄の駅が城の隣、清水寺はバス＋徒歩、坂道、祇園の経路表）。二条城の説明がJNTO（家族の住まい、桜）とKintetsu（二の丸御殿の大政奉還の間、庭3つ）で違う点、清水寺の舞台。fushimi-inari-guide へのリンク、FAQ1問、Last reviewed 更新。
+- 新規ファクト8件（kk_*）。すべて検証OK。使った出典: Kintetsu（sightseeing/kyoto の spot01・03・04・09・10）。
+

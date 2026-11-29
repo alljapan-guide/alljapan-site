@@ -3,7 +3,7 @@ title: Kansai 3-Day Itinerary: Kyoto, Nara and Osaka Day by Day
 slug: kansai-3-day-itinerary-kyoto-nara-osaka
 description: A 3-day Kansai itinerary from JNTO: Kyoto temples and markets on day 1, Nara deer and the Great Buddha on day 2, Osaka Castle and Dotonbori on day 3.
 date: 2026-11-03
-updated: 2026-11-13
+updated: 2026-11-28
 cluster: itineraries
 affiliates: trip_nara_hotels | trip_airport_transfer | trip_trains | trip_things | trip_kyoto_hotels | trip_osaka_hotels | klook | trip_train_osaka_kyoto
 image_queries: Kiyomizu-dera Kyoto | Nara Park deer | Todaiji Great Buddha Hall | Osaka Castle tower moat
@@ -41,6 +41,21 @@ Then JNTO moves to Higashiyama. On the shrine, {{fact:kg_yasaka}}. On the next t
 At the end of the day, JNTO says of Kiyomizudera that you can {{fact:kg_kiyo}}. For the evening, it points to the shopping area: {{fact:kg_shijo}}. And for food, {{fact:kg_nishiki}}.
 
 Our view: if you reach Kyoto in the morning, you can finish the JNTO list in one long day. If you arrive later, drop Kinkakuji or Nijo Castle and keep Higashiyama.
+
+### Getting between the Day 1 stops
+
+JNTO lists the Kyoto sights but not the legs between them. Kintetsu Railway's own pages for the same sights give the way in from its stations:
+
+| Stop | What Kintetsu says |
+|---|---|
+| Nijo Castle | Kintetsu says that {{fact:kk_nijo_access}} |
+| Kiyomizudera | Kintetsu says that {{fact:kk_kiyo_access}} |
+| The slopes toward Yasaka-no-to | Kintetsu says that {{fact:kk_slopes_access}} |
+| Gion and Yasaka-jinja | Kintetsu says that {{fact:kk_gion_access}} |
+
+The two sources describe the castle differently. JNTO calls it a family residence with a garden of cherry trees, while Kintetsu points to what you see inside: {{fact:kk_nijo_feat}}. On Kiyomizudera, JNTO talks about the waterfall, and Kintetsu adds that {{fact:kk_kiyo_stage}}.
+
+Our view: the table shows why the order matters. The castle is the only stop that has a station next to it, so start there, and leave the bus-and-walk stops for the afternoon when you are already in Higashiyama. If you want Fushimi Inari as well, see our [Fushimi Inari guide](fushimi-inari-guide.html) for the three routes and the one bus to avoid.
 
 ## Day 2: Nara
 
@@ -109,7 +124,7 @@ Our view: counting the stops in the JNTO list shows why the order works. Day 1 h
 
 Other trips from this base are in our [Kobe day trip](kobe-day-trip-from-osaka.html), [Himeji day trip](himeji-castle-day-trip-from-osaka.html), [Koyasan itinerary](koyasan-mt-koya-2-day-itinerary.html) and [Amanohashidate trip](amanohashidate-trip-from-kyoto.html). Our [luggage forwarding guide](japan-luggage-forwarding.html) is useful if you move between cities.
 
-Last reviewed on 13 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 28 November 2026 against the JNTO pages and the Kintetsu Railway pages cited in this guide.
 
 ## Where to stay for three days
 
@@ -174,3 +189,7 @@ It depends. The Kansai Trio is the classic order, and the Osaka plan lets you sw
 ### Which day is the most tiring?
 
 Day 1 in Kyoto, because JNTO lists six stops and a lot of walking. Nara is flatter, and Osaka is mostly food and shopping.
+
+### How do I get to Nijo Castle and Kiyomizudera on the first day?
+
+Kintetsu says the Kyoto Municipal Subway stops at Nijojo-mae Station, next to Nijo Castle, while Kiyomizudera needs a Kyoto City bus to the Gojo-zaka or Kiyomizu-michi stop and then a walk.
