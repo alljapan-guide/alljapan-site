@@ -368,3 +368,15 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト26件（isa_* 17、ap_* 8、nrt3_* 1）。使った出典: moj.go.jp/isa/immigration/faq/kanri_qa.html、support.apple.com（118227、109317）、narita-airport.jp（service/internet）。
 - 注意: 入管庁ページは日本語のため、英語本文は言い換え。ページに書かれた事項に限り、解釈・予測は書いていない。
 
+## 2026-11-30 オーナー指示: 本数制限なし、STOPまで連続して強化
+- オーナー指示（2026-11-30）: 1日の本数制限をやめ、「STOP」の指示があるまで、強化記事を随時更新する（インデックス登録数が減り続けており、時間がかかりすぎるため）。定期作業の指示文（trig_01DdzYYrZddVgMrzMXXmopsP）にも反映済み。1バッチ2〜3本、検証・ビルド・pushまで終えて次のバッチへ。出典が尽きた場合や品質基準を満たせない場合は、水増しせず止まって報告する。
+- デプロイ確認: 0bb1e79（#175）、6e90c41（#176）とも成功。
+
+## 2026-11-30 バッチ3（JR Pass 公式サイト、JR-West の周遊券ページ）
+- itsukushima-miyajima-guide: **既存記述の訂正**。「訪問税はフェリー運賃に含まれ、別払い不要」と書いていたが、JR Pass 公式サイトも JR-West の Kansai-Hiroshima Area Pass ページも、パス利用者は訪問税を乗船時に別に払うと明記。JNTO（運賃に含まれる）との食い違いを表にして整理（単券、JR Pass、Kansai-Hiroshima パス）。JR Pass は JR-West の宮島フェリーのみ対象。FAQ1問、Last reviewed 追加。
+- hiroshima-things-to-do-first-time: 同じ訂正（パス利用者の訪問税）と、Kansai-Hiroshima パスの範囲（広島〜博多の山陽新幹線は不可）。Last reviewed 追加。
+- is-japan-rail-pass-worth-it: 節「Alternatives」の一般論を、JR-West の3つのパス（Kansai Area Pass は2026年9月30日で販売終了、Kansai WIDE Area Pass、Kansai-Hiroshima Area Pass）の表に置換。どれも東海道新幹線は不可、利用資格（外国政府発行の旅券、短期滞在で入国）、フェリーの扱い。FAQ1問、Last reviewed 追加。
+- 新規ファクト10件（jrp_mj_* 2、jw_kh_* 4、jw_elig、jw_wide_* 2、ほか）。使った出典: japanrailpass.net（about_jrp/route）、westjr.co.jp（pass/kansai_hiroshima、kansai_wide）。
+- ツール: pipeline/facts.py の default_fetch が、JR-West などが返す一時的な403だけを最大4回リトライするように変更（404などは即エラー、403が続けば失敗のまま。検証基準は変えていない）。リトライの動作は単体で確認済み（403→成功、404→即エラー、通信エラー3回、403継続→5回で失敗）。
+- 注意: okayama_hiroshima_yamaguchi ページはリダイレクトが不安定（301ループが出ることがある）ため、そのページのファクトは使っていない。
+

@@ -3,7 +3,7 @@ title: Is the Japan Rail Pass Worth It? How to Decide for Your Trip
 slug: is-japan-rail-pass-worth-it
 description: How to work out whether the Japan Rail Pass pays off for your itinerary, using official prices and the rules on Nozomi trains.
 date: 2026-10-18
-updated: 2026-10-18
+updated: 2026-11-30
 cluster: transport
 affiliates: railpass | klook | trip_trains
 references: jrc_booking
@@ -25,7 +25,7 @@ Because prices and conditions have been revised before, treat any number in this
 
 ## What the pass covers, and what it does not
 
-On the official coverage page the operator explains that {{fact:jrp_coverage}}. In practice that means you will still use an IC card for city subways and private lines; our [IC card guide](japan-ic-card-guide.html) explains how.
+On the official coverage page the operator explains that {{fact:jrp_coverage}}. In practice that means you will still use an IC card for city subways and private lines; our [IC card guide](japan-ic-card-guide.html) explains how. Ferries are covered only in one case: the official site says that {{fact:jrp_mj_ferry}}, and that {{fact:jrp_mj_tax}}.
 
 {{photo:3|A Shinkansen passing Mount Fuji}}
 
@@ -63,7 +63,17 @@ If you decide to buy, you can check availability and prices through {{aff:railpa
 
 ## Alternatives to the nationwide pass
 
-Regional passes cover a smaller area and often suit trips that stay in one part of the country. The Japan National Tourism Organization publishes {{fact:jnto_regional_passes}}. Check what each pass includes, what it costs and which trains it covers, because the rules differ pass by pass.
+Regional passes cover a smaller area and often suit trips that stay in one part of the country. The Japan National Tourism Organization publishes {{fact:jnto_regional_passes}}. The operator's own pages show how much the rules differ from pass to pass. These are three JR-West passes, as the operator describes them:
+
+| Pass | What JR-West says it is for | What it cannot use |
+|---|---|---|
+| Kansai Area Pass | JR-West says that {{fact:jwk_area_ended}} | Not applicable: no longer sold |
+| Kansai WIDE Area Pass | JR-West says that {{fact:jw_wide_dest}} | JR-West says that {{fact:jw_wide_not}} |
+| Kansai-Hiroshima Area Pass | JR-West says that {{fact:jw_kh_valid}}, and that {{fact:jw_kh_ferry}} | JR-West says that {{fact:jw_kh_not}} |
+
+Our view: two things in that table are easy to miss. The Kansai Area Pass is no longer on sale, so any older advice that names it needs checking. And neither of the two remaining passes can be used on the Tokaido Shinkansen, so a Tokyo to Osaka leg is bought separately. Check what each pass includes, what it costs and which trains it covers, because the rules differ pass by pass.
+
+Eligibility is the same for all of them. JR-West says that {{fact:jw_elig}}. Our [guide to visas and entry](japan-visa-and-entry-basics.html) explains the tourist status that this refers to.
 
 Other options worth pricing for your dates:
 
@@ -89,6 +99,8 @@ Pair this with our [7-day itinerary](tokyo-kyoto-osaka-7-day-itinerary.html), se
 
 For which airport trains a pass covers into Tokyo, see [Narita and Haneda Airport to Tokyo: train, bus or taxi](narita-and-haneda-airport-to-tokyo-how-to-get-to-the-city.html).
 
+Last reviewed on 30 November 2026 against the Japan Rail Pass site and the JR-West pass pages cited in this guide.
+
 ## FAQ
 
 ### Is the Japan Rail Pass cheaper than buying individual tickets?
@@ -110,3 +122,7 @@ Compare the official online price with overseas agencies, and read the terms. Th
 ### Are there cheaper passes than the nationwide one?
 
 Regional passes cover less area at a lower price. Check each operator's page for what is included.
+
+### Is the JR-West Kansai Area Pass still on sale?
+
+JR-West says sales of the Kansai Area Pass ended on 30 September 2026, and that passes bought by that date stay valid for their validity period. The Kansai WIDE Area Pass and the Kansai-Hiroshima Area Pass remain on its pass list.

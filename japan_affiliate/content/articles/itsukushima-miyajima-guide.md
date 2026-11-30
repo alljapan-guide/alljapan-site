@@ -3,7 +3,7 @@ title: Itsukushima Shrine and Miyajima: Visiting the Floating Torii
 slug: itsukushima-miyajima-guide
 description: How to get to Miyajima from Hiroshima, when the floating torii looks its best, and what else to see: Daishoin, Senjokaku, the pagoda and Mt. Misen, using JNTO.
 date: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-30
 cluster: itineraries
 affiliates: klook | booking | trip_hiroshima_hotels
 image_queries: Itsukushima Shrine floating torii Miyajima | Gojunoto Miyajima pagoda | Senjokaku Miyajima | Miyajima Mount Misen ropeway
@@ -38,7 +38,15 @@ The route is simple. JNTO says that {{fact:mj2_station}}. From there, {{fact:mj2
 
 {{tip|Add up the travel time before you commit. JNTO gives around 30 minutes by train from Hiroshima Station plus around 10 minutes by ferry, so, in our view, a half day is the minimum and a full day is more comfortable.}}
 
-JNTO also mentions a visitor tax: {{fact:mj2_tax}}. Our view: it is a small cost included in the ferry ticket, so you do not need to pay it separately. Check the official Miyajima website for the latest details.
+JNTO also mentions a visitor tax: {{fact:mj2_tax}}. That is true for anyone who buys a ferry ticket. If you ride on a rail pass, the sources give a different answer, so check which case is yours:
+
+| How you travel | What the sources say |
+|---|---|
+| A single ferry ticket | JNTO says that {{fact:mj2_tax}} |
+| The Japan Rail Pass | The official pass site says that {{fact:jrp_mj_ferry}}, and that {{fact:jrp_mj_tax}} |
+| The Kansai-Hiroshima Area Pass | JR-West says that {{fact:jw_kh_ferry}}, and that {{fact:jw_kh_tax}} |
+
+Our view: do not assume the tax is "included" when you use a pass. Both the national pass site and JR-West's own pass page say it is paid in addition, so keep a little cash or a card ready at the ferry. A pass also covers only JR-West's own ferry, so board that operator's boat. Check the official Miyajima website for the latest details.
 
 Our [IC card guide](japan-ic-card-guide.html) explains how to pay for the train, and our [rail pass guide](is-japan-rail-pass-worth-it.html) helps you decide whether a pass covers the Sanyo Line.
 
@@ -96,6 +104,8 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 To fit the island into a two-day autumn trip with the Peace Memorial Park, see our [Hiroshima in autumn: a 2-day itinerary](hiroshima-autumn-2-day-itinerary.html).
 
+Last reviewed on 30 November 2026 against the JNTO, Japan Rail Pass and JR-West pages cited in this guide.
+
 ## FAQ
 
 ### How do I get to Miyajima from Hiroshima?
@@ -117,3 +127,7 @@ JNTO says a small visitor tax is included in ferry tickets, with exemptions for 
 ### What else is there to see?
 
 JNTO lists Daishoin Temple, Daiganji Temple, Senjokaku, the five-story pagoda and a ropeway up Mt. Misen.
+
+### Does the Japan Rail Pass cover the Miyajima ferry?
+
+The official pass site says it covers only the JR-West Miyajima ferry, and that pass holders must additionally pay the Miyajima visitor tax.

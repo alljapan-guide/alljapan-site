@@ -68,23 +68,31 @@ def _text(raw):
     return re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", raw))
 
 
-def default_fetch(url, tries=3):
-    """GET a public page as text. Retries transient network errors; a 4xx (blocked or gone) is not retried."""
+def default_fetch(url, tries=3, forbidden_retries=4):
+    """GET a public page as text. Retries transient network errors; a 4xx (blocked or gone) is not retried,
+    except 403, which some sites (for example JR-West) return intermittently: retry it with a growing pause."""
     import time
     import urllib.error
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 JapanCompassFactCheck/1.0",
         "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"})
-    for i in range(tries):
+    forbidden_left = forbidden_retries
+    i = 0
+    while True:
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError:
+        except urllib.error.HTTPError as e:
+            if e.code == 403 and forbidden_left > 0:
+                forbidden_left -= 1
+                time.sleep(6 * (forbidden_retries - forbidden_left))
+                continue
             raise
         except OSError:
-            if i == tries - 1:
+            if i >= tries - 1:
                 raise
-            time.sleep(2 * (i + 1))
+            i += 1
+            time.sleep(2 * i)
 
 
 def verify(fetch=default_fetch, today=None, only=None):
