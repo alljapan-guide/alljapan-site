@@ -442,3 +442,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-11-30 バッチ12（連続モード）
 - can-tourists-buy-suica-or-pasmo-in-japan / does-suica-work-everywhere-in-japan / japan-ic-card-guide：GO TOKYO「Cheap Tickets & IC Cards」を第2の出典として追加（訪問者向けカードの28日制限、クレカタッチ対象外路線、Welcome Suica Mobile、バスパスのIC化）。金額は未掲載。FAQ各1件追加。
 - 新規fact 11件（gt_ic_*）。airport-access ページは情報が薄く、wifi-connectivity はURL不達のため見送り。
+
+## 2026-11-30 バッチ13（連続モード）
+- tokyo-things-to-do-first-time / japan-weather-by-season：GO TOKYO「Best time to visit Tokyo」（季節別の見どころ・梅雨・台風・冬の服装）を第2の出典として追加。気温の数値は2020年版のため不使用。
+- japan-onsen-etiquette：GO TOKYO（温泉の語義・かけ湯の原則・銭湯とリゾート型）を追加。2021年版のため一般論のみ。
+- 新規fact 16件（gt_bt_*, gt_sento_vs_resort, gt_onsen_*）。onsen/sentoページは施設紹介が中心で、これ以上の抽出は水増しになるため終了。

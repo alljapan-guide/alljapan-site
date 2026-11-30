@@ -88,6 +88,14 @@ JMA adds that {{fact:jmr_warn}}, so the same word can lead to different warnings
 
 Our view: plan around the third row. At "intense" the roads and the car are affected, at "very intense" an umbrella is useless, so those are the hours to be indoors, not the day to book an open-air tour. Our [earthquake and typhoon guide](earthquake-and-typhoon-safety-for-visitors-in-japan.html) covers the storm side of the same forecast.
 
+## One city as an example: Tokyo
+
+The Tokyo Convention & Visitors Bureau (GO TOKYO) shows how the same ideas apply to one city. It says that {{fact:gt_bt_mild}}. On the shoulder months, {{fact:gt_bt_spring_vary}}.
+
+For summer it says that {{fact:gt_bt_summer}}. For autumn, {{fact:gt_bt_typhoon}}. And for winter, {{fact:gt_bt_winter_wear}}.
+
+Our view: this fits the national picture above. Spring and autumn are the easy seasons, but the weeks inside them vary, so check the specific dates of your trip rather than a season label.
+
 ## Choosing your season
 
 | If you want | Look at |
@@ -119,7 +127,7 @@ For a winter trip built around snow, see our [Niigata winter weekend itinerary](
 
 For a trip built around hot springs in any season, see our [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html).
 
-Last reviewed on 30 November 2026 against the JNTO and Japan Meteorological Agency pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO, GO TOKYO and Japan Meteorological Agency pages cited in this guide.
 
 ## FAQ
 

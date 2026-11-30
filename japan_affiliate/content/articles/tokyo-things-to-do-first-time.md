@@ -3,7 +3,7 @@ title: Things to Do in Tokyo: A First-Timer's Guide by Area and Season
 slug: tokyo-things-to-do-first-time
 description: What to do in Tokyo on a first trip, from JNTO: Akihabara, Harajuku and Shibuya, Sensoji and the Sumida River, plus what to expect in each season.
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-11-30
 cluster: itineraries
 affiliates: trip_tokyo_things | klook | viator
 image_queries: Takeshita Street Harajuku | Akihabara Chuo-dori | Sumida River Tokyo Skytree | Tokyo Tower
@@ -63,6 +63,17 @@ JNTO gives a short calendar of what to expect.
 
 Our view: spring and autumn are the easiest seasons for walking, and our [cherry blossom guide](japan-cherry-blossom-guide.html) and [weather by season guide](japan-weather-by-season.html) explain how to plan around uncertain timing.
 
+## A second view of the seasons
+
+The Tokyo Convention & Visitors Bureau (GO TOKYO) offers its own seasonal guide, and it adds details that JNTO's short calendar leaves out. It says that {{fact:gt_bt_mild}}. It also says that {{fact:gt_bt_anytime}}.
+
+- **Winter.** On events, {{fact:gt_bt_winter_events}}. On views, {{fact:gt_bt_winter_views}}. And on lights, {{fact:gt_bt_lights}}.
+- **Spring.** {{fact:gt_bt_strawberry}}.
+- **Summer.** On festivals, {{fact:gt_bt_fireworks}}.
+- **Autumn.** {{fact:gt_bt_foliage}}. On food, {{fact:gt_bt_autumn_food}}.
+
+Our view: if you cannot choose a season, choose by what you want to see. Lights and clear views suit winter, fireworks suit summer evenings, and walking suits spring and autumn.
+
 ## Booking tours and tickets
 
 Some experiences are easier with a booking, for example guided walks, river cruises or timed tickets. You can browse Tokyo activities on {{aff:trip_tokyo_things|Trip.com}}, {{aff:klook|Klook}} and {{aff:viator|Viator}}. Read the description, the language, the meeting point and the cancellation terms before you pay. If you want a licensed guide, our [guide on hiring a licensed tour guide](japan-licensed-tour-guides.html) explains what to confirm.
@@ -89,7 +100,13 @@ For hands-on days and market streets, see [Cultural experiences in Tokyo: classe
 
 For your first day after landing, see [Narita and Haneda Airport to Tokyo: train, bus or taxi](narita-and-haneda-airport-to-tokyo-how-to-get-to-the-city.html); for anime, manga and games, see [Akihabara and anime pop culture in Tokyo](akihabara-and-anime-pop-culture-guide-tokyo.html).
 
+Last reviewed on 30 November 2026 against the JNTO pages and the GO TOKYO seasonal guide cited in this guide.
+
 ## FAQ
+
+### When is the best time to visit Tokyo?
+
+GO TOKYO says spring and fall have the mildest temperatures, but that each season has its own appeal and that the best time to visit is anytime, depending on what you want to do.
 
 ### What are the top things to do in Tokyo for a first-timer?
 

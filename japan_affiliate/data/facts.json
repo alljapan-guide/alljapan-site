@@ -35222,5 +35222,243 @@
    "japan-ic-card-guide"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_mild",
+  "text": "spring and fall have the mildest temperatures, which makes it easiest to get around and see as much as possible, though each season has its own appeal",
+  "claim": "GO TOKYO: mild seasons",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "spring and fall have the mildest temperatures, making it easiest to get around and see as much as possible",
+   "each season has its own unique appeal"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_anytime",
+  "text": "there are attractions that can be seen any time of year, such as museums and the fish market, so the best time to visit Tokyo is anytime",
+  "claim": "GO TOKYO: anytime",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "such as museums and the fish market",
+   "The best time to visit Tokyo? Anytime!"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_winter_events",
+  "text": "hatsumode, the first shrine or temple visit of the year, is generally done in the first days of the New Year, and setsubun, a bean-throwing festival, falls in February",
+  "claim": "GO TOKYO: winter events",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "Hatsumode, or the first shrine or temple visit of the year, is generally done on one of the first days of the New Year",
+   "In February is setsubun, a bean-throwing festival"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_winter_views",
+  "text": "winter skies are relatively clear compared with the rest of the year, so visitors to Tokyo Skytree or Tokyo Tower may see as far as Mt. Fuji",
+  "claim": "GO TOKYO: winter views",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "Compared to the rest of the year, the skies are relatively clear",
+   "all the way out to Mt. Fuji and beyond"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_lights",
+  "text": "illuminations generally start appearing after Halloween and run through mid-February, with Roppongi and Shibuya particularly well known for them",
+  "claim": "GO TOKYO: illuminations",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "generally start appearing after Halloween and run through mid-February",
+   "Roppongi and Shibuya are particularly well-known for their light displays"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_winter_wear",
+  "text": "layered clothing is best in winter because trains and shops tend to be warm, and a foldable umbrella is prudent since snow is not common but rainy days happen",
+  "claim": "GO TOKYO: winter packing",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "Layered clothing is best, as while it may be cold outside, trains and shops tend to be toasty",
+   "snow is not common in Tokyo"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_spring_vary",
+  "text": "temperatures in Tokyo vary greatly between March and May, so look up information for your specific travel time",
+  "claim": "GO TOKYO: spring variation",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "The highs and lows vary greatly between March and May"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_strawberry",
+  "text": "spring is the peak season for strawberries, which you can pick yourself in Setagaya City or the Tama region",
+  "claim": "GO TOKYO: strawberries",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "Spring in Japan happens to be the peak season for strawberries",
+   "pick strawberries yourself in Setagaya City"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_summer",
+  "text": "Tokyo summer is hot, humid and at times incredibly rainy, with the rainy season, tsuyu, in June",
+  "claim": "GO TOKYO: summer",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "Summer in Tokyo is hot, humid, and at times incredibly rainy",
+   "the rainy season, or tsuyu, in June"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_fireworks",
+  "text": "the Sumida River Fireworks Festival is the most well-known of Japan's summer fireworks festivals, and festival stalls sell street food such as takoyaki and yakisoba",
+  "claim": "GO TOKYO: fireworks and matsuri",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "The most well-known is the Sumida River Fireworks Festival",
+   "takoyaki or yakisoba"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_foliage",
+  "text": "in the 23 wards Inokashira Park and Shinjuku Gyoen offer autumn foliage views, and Mt. Takao has superb views and hiking courses",
+  "claim": "GO TOKYO: autumn foliage spots",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "Inokashira Park and Shinjuku Gyoen offer views of autumn foliage",
+   "Mt. Takao has superb views"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_typhoon",
+  "text": "a typhoon may pass by Tokyo in September or October, so keep an eye on the weather forecast",
+  "claim": "GO TOKYO: autumn typhoons",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "a typhoon may pass by in September or October"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_bt_autumn_food",
+  "text": "shokuyoku no aki, literally autumn's appetite, is a popular Japanese phrase for overeating in fall, with seasonal foods such as grapes, apples, Pacific saury, mushrooms and warming oden and hotpots",
+  "claim": "GO TOKYO: autumn food",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Best time to visit Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/best-times-to-visit/index.html",
+  "must_contain": [
+   "shokuyoku no aki, literally",
+   "Pacific saury"
+  ],
+  "topics": [
+   "tokyo-things-to-do-first-time"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sento_vs_resort",
+  "text": "Tokyo still has many public baths, though numbers have dwindled in recent years, and you can choose a traditional sento or a more modern resort-style facility",
+  "claim": "GO TOKYO: sento",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Onsen & Bathhouses",
+  "source_url": "https://www.gotokyo.org/en/see-and-do/onsen-and-bathhouses/index.html",
+  "must_contain": [
+   "numbers have dwindled in recent years",
+   "traditional, down-to-earth",
+   "more modern resort-style facility"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_onsen_word",
+  "text": "the word onsen can refer to the hot spring itself or to the place where you go to enjoy one, and onsen come as resorts, onsen towns, onsen ryokan and onsen theme parks",
+  "claim": "GO TOKYO: what onsen means",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Hot Springs in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hot-springs-in-tokyo/index.html",
+  "must_contain": [
+   "The word &quot;onsen&quot; can refer to the hot spring itself, or the place where you go to enjoy a hot spring",
+   "onsen resorts, onsen towns, onsen ryokan, and onsen theme parks"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_onsen_wash",
+  "text": "whichever onsen you choose, wash yourself before you get in the bath",
+  "claim": "GO TOKYO: wash first",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Hot Springs in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hot-springs-in-tokyo/index.html",
+  "must_contain": [
+   "make sure to wash yourself before you get in the bath"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

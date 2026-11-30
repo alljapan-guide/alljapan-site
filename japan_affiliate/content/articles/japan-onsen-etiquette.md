@@ -3,7 +3,7 @@ title: Onsen Etiquette for First-Timers, Including Tattoo Rules
 slug: japan-onsen-etiquette
 description: How to use a Japanese onsen: washing first, towel rules, nudity, tattoo policies and private baths, using the Japan National Tourism Organization's guidance.
 date: 2026-10-20
-updated: 2026-11-13
+updated: 2026-11-30
 cluster: culture
 affiliates: booking | klook
 image_queries: Japanese onsen outdoor bath | Kurokawa Onsen Kumamoto | Ryokan kaiseki dinner | Yukata onsen town Japan
@@ -90,7 +90,11 @@ steps: Check the facility's website or ask your accommodation before you travel 
 
 The onsen rules above apply everywhere, but the setting changes. Near Tokyo, the [Hakone trip](hakone-trip-from-tokyo.html) and the [Yamanashi hot springs itinerary](yamanashi-hot-springs-2-day-itinerary.html) combine a bath with a short journey. In the north, see the [Hokkaido hot springs itinerary](hokkaido-hot-springs-3-day-itinerary.html) and the [Nagano snow monkeys trip](nagano-snow-monkeys-hot-springs-2-day-itinerary.html). In Kyushu, the [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html) and the [Kumamoto to Kagoshima itinerary](kumamoto-to-kagoshima-by-rail-itinerary.html) are built around baths, and our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html) compares the routes.
 
-Last reviewed on 13 November 2026 against the Japan National Tourism Organization pages cited in this guide.
+A second source, the Tokyo Convention & Visitors Bureau (GO TOKYO), makes two points that help a first-timer. On the word itself, it says that {{fact:gt_onsen_word}}. And on the rule that matters most, {{fact:gt_onsen_wash}}.
+
+If a full onsen trip is not practical, a public bath in the city is another way to try the same routine. GO TOKYO says that {{fact:gt_sento_vs_resort}}.
+
+Last reviewed on 30 November 2026 against the Japan National Tourism Organization and GO TOKYO pages cited in this guide.
 
 ## Before you go: a short checklist
 
@@ -123,6 +127,10 @@ According to the tourism organisation, the majority of onsen require full nudity
 ### Can I enter an onsen with a tattoo?
 
 The tourism organisation says the majority of onsen prohibit tattooed guests, though some are more relaxed. It is best to inquire at the facility before you visit.
+
+### What is the difference between an onsen and a sento?
+
+GO TOKYO describes onsen as hot springs and the places that use them, and sento as traditional public baths. It says Tokyo still has many public baths, from traditional ones to modern resort-style facilities.
 
 ### Do I wash before getting in?
 
