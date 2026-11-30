@@ -3,7 +3,7 @@ title: Japan eSIM vs Pocket WiFi: Which Should You Choose?
 slug: japan-esim-vs-pocket-wifi
 description: How to choose between an eSIM and a rented pocket WiFi router for Japan, with a simple decision path and the mistakes to avoid.
 date: 2026-10-18
-updated: 2026-10-18
+updated: 2026-11-30
 cluster: connectivity
 affiliates: esim | wifi | trip_esim
 image_queries: SIM card smartphone | Wi-Fi router device | tourist using smartphone Tokyo | Wi-Fi router
@@ -33,13 +33,25 @@ steps: Is your phone eSIM-capable and unlocked by its carrier? | Yes: buy an eSI
 - **You want to keep your home number.** Your normal SIM stays active for calls and text codes from your bank.
 - **You do not want extra gear.** There is nothing to charge or return.
 
-Your phone must support eSIM. For iPhone, Apple states the requirement as {{fact:iphone_esim}}. For other phones, read the maker's own compatibility page. The phone must also be unlocked by its carrier, which only your carrier can confirm.
+Your phone must support eSIM. For iPhone, Apple states the requirement as {{fact:iphone_esim}}. For other phones, read the maker's own compatibility page. The phone must also be unlocked by its carrier. Apple explains how to check on an iPhone: {{fact:ap_unlocked}}.
 
 {{photo:3|A traveller taking a photo of Shibuya Crossing with a smartphone}}
 
-{{tip|Install the eSIM before you leave home and read the provider's activation steps. Some plans start counting days when you first connect, others when you install, so check which applies to yours.}}
+{{tip|Install the eSIM before you leave home and read the provider's activation steps, including when the plan's days start to count. Apple says that {{fact:ap_wifi}}, so do it on home WiFi, not in the arrivals hall.}}
 
 You can compare providers through {{aff:esim|our recommended Japan eSIM options}}. We do not quote prices here because they change; use the provider page for the figure.
+
+## Before you fly: five checks from Apple's own pages
+
+Apple publishes a travel page and a dual-SIM page for the iPhone. They are the most detailed official source on how an eSIM works abroad, and several points are easy to miss when you only read a provider's sales page. If you use another phone, ask its maker for the same information.
+
+1. **Ask your own carrier first.** Apple says to start here: {{fact:ap_roaming}}. If the home plan already covers Japan, you may not need a new eSIM at all.
+2. **Check the phone is unlocked.** {{fact:ap_unlocked}}.
+3. **Set it up before you go.** {{fact:ap_wifi}}.
+4. **Decide what happens to your home number.** Apple says that {{fact:ap_second}}. For two carriers at once, {{fact:ap_dual}}. And to use data from both, {{fact:ap_switching}}.
+5. **If you buy in person, expect to show a passport.** {{fact:ap_buy}}. Also, {{fact:ap_id}}.
+
+Our view: step 1 is the one most travellers skip. Roaming is a third option beside an eSIM and a router, and it is the only one that needs no new setup.
 
 ## When pocket WiFi is the better choice
 
@@ -66,11 +78,13 @@ See {{aff:wifi|pocket WiFi rental options}} and compare the terms yourself, incl
 
 ## Mistakes to avoid
 
-- **Waiting until the airport to buy.** Set up the eSIM at home on reliable WiFi.
-- **Mixing up the lines.** After installing, switch your phone's mobile data to the Japan line and check your roaming settings so your home carrier does not bill you.
+- **Waiting until the airport to buy.** Set up the eSIM at home on reliable WiFi. If you do buy at Narita, the airport says that {{fact:nrt3_sim}}.
+- **Mixing up the lines.** After installing, switch your phone's mobile data to the Japan line and check your roaming settings so your home carrier does not bill you. Apple's dual-SIM page explains how to choose the number for data.
 - **Choosing by price alone.** Check data limits, speed after the limit, and how many days the plan lasts.
 - **Not checking compatibility.** A locked or unsupported phone cannot use an eSIM.
 - **Ignoring the return terms of a router.** Late fees and loss charges are set by the rental company.
+
+Last reviewed on 30 November 2026 against the JNTO, Apple and Narita International Airport pages cited in this guide.
 
 ## Staying connected is one part of the plan
 
@@ -105,3 +119,12 @@ Yes. A phone locked to its carrier generally cannot use another provider's eSIM,
 ### Is unlimited data truly unlimited?
 
 Providers set their own fair-use rules. Read the plan's terms for any limit and what happens after it.
+
+### Do I need WiFi to set up an eSIM?
+
+Apple says an iPhone must be connected to a Wi-Fi network or hotspot to set up a travel eSIM, so install it at home or at your hotel, not on the way.
+
+### Can I keep my home number while using a travel eSIM?
+
+On an iPhone, yes. Apple says you can use a travel eSIM by itself or as a secondary line with two active plans, as long as your carrier has unlocked the phone or both plans come from the same carrier.
+

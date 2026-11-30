@@ -357,3 +357,14 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト15件（oif_* 7、oia_* 4、oid_* 4）。すべて検証OK。使った出典: osaka-info.jp の information/osaka-faq・useful-access・disaster_prevention。
 - 注意: 観光局ページの料金（地下鉄・バス・罰金）は本文に書いていない。
 
+## 2026-11-30 Search Console の検証結果（オーナー報告）と、許可ホスト追加（www.moj.go.jp）
+- 「クロール済み - インデックス未登録」の検証（開始11/24、終了11/28）は「失敗」。保留69件、失敗4件。失敗例のURLは2記事（各々 .html あり・なし）: japan-esim-vs-pocket-wifi（クロール11/29）、japan-visa-and-entry-basics（クロール11/26）。どちらも10月作成のまま未強化（JNTO＋Appleのみ、JNTOのみ）だった。保留69件はGoogleの再確認待ちで、失敗ではない。
+- 対応: この2記事を最優先で強化（下記）。オーナーには「新しい検証」を当面押さないよう依頼（強化が一巡してから）。
+- 環境: Default環境の許可ホストに www.moj.go.jp を追加（オーナー承認済み）。入管庁（ISA）は moj.go.jp/isa に移転し、日本語のみ（ブラウザ自動翻訳）。config/site.json の official_domains に moj.go.jp を追加。
+
+## 2026-11-30 強化（visa・eSIM 記事、失敗した検証の2記事）
+- japan-visa-and-entry-basics（JNTOのみ→入管庁 Q&A、日本語ページ）: 入管庁の日本語原文を must_contain にした17ファクト（isa_*）。本文は原文に書いてあることだけを英語で言い換え、日本語ページである旨を冒頭に明記。新節: ビザの意味、上陸審査の4条件、拒否された場合（5類型・直ちに退去・費用は運送業者・空港近くの施設での待機・過去の退去命令の扱い）、新旧パスポート、ワーキングホリデー査証、短期滞在中に一時出国すると新規入国になること（数次査証の相談）、短期滞在で働けない範囲（出張等の短期商用を除く）、短期滞在からの変更は特別な事情のみ。FAQ3問。解釈は足していない。
+- japan-esim-vs-pocket-wifi（JNTO・Apple 各1→Apple 2ページ＋成田空港）: 節「Before you fly: five checks from Apple's own pages」（キャリアのローミング確認、SIMロック、設定にWi-Fiが必要、ホーム番号の扱い、パスポート提示）、成田の SIM・Wi-Fi 貸出場所、出典のない一文（プランの日数の数え方）を削除、FAQ2問、Last reviewed 追加。
+- 新規ファクト26件（isa_* 17、ap_* 8、nrt3_* 1）。使った出典: moj.go.jp/isa/immigration/faq/kanri_qa.html、support.apple.com（118227、109317）、narita-airport.jp（service/internet）。
+- 注意: 入管庁ページは日本語のため、英語本文は言い換え。ページに書かれた事項に限り、解釈・予測は書いていない。
+
