@@ -33357,5 +33357,182 @@
    "is-japan-rail-pass-worth-it"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_kouya_route",
+  "text": "the Limited Express Koya runs on the Koya Line between Namba and Gokurakubashi",
+  "claim": "Nankai: Limited Express Koya route",
+  "source_name": "Nankai Electric Railway: Limited Express Koya (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/kouya.html",
+  "must_contain": [
+   "運行区間 高野線 なんば～極楽橋"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_kouya_reserved",
+  "text": "the Limited Express Koya is a train with all seats reserved",
+  "claim": "Nankai: Koya all seats reserved",
+  "source_name": "Nankai Electric Railway: Limited Express Koya (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/kouya.html",
+  "must_contain": [
+   "全席指定席の特急車両です"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_kouya_buy",
+  "text": "express tickets go on sale one month in advance, and if seats remain on the day they can also be bought at the reserved-seat vending machines",
+  "claim": "Nankai: when to buy",
+  "source_name": "Nankai Electric Railway: Limited Express Koya (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/kouya.html",
+  "must_contain": [
+   "1か月前から発売いたします",
+   "当日空席がある場合は、指定席自動販売機でもお買い求めいただけます"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_kouya_web",
+  "text": "express tickets can be bought on a smartphone through Nankai's ticketless service, which lets you choose a seat at any time",
+  "claim": "Nankai: ticketless service",
+  "source_name": "Nankai Electric Railway: Limited Express Koya (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/kouya.html",
+  "must_contain": [
+   "南海・特急チケットレスサービス",
+   "スマホで購入",
+   "いつでもどこでも座席を指定"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_kouya_onboard",
+  "text": "buying the express ticket on the train costs an extra surcharge, and buying through the ticketless service costs less than the counter price",
+  "claim": "Nankai: buying on board",
+  "source_name": "Nankai Electric Railway: Limited Express Koya (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/kouya.html",
+  "must_contain": [
+   "車内で特急券を購入される場合は",
+   "加算料金が必要です",
+   "安くお買い求めいただけます"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_koyasan_elev",
+  "text": "Koyasan Station stands 867 metres above sea level, and buses link the station front with points inside the temple town",
+  "claim": "Nankai: Koyasan station",
+  "source_name": "Nankai Electric Railway: Koyasan Station (Japanese)",
+  "source_url": "https://www.nankai.co.jp/community/station/koyasan.html",
+  "must_contain": [
+   "標高867メートルに位置し、駅前と山内各所をバスで結ぶ"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "od_rc_reserved",
+  "text": "the Romancecar is an all-reserved service, and you must buy an express ticket to your destination before boarding",
+  "claim": "Odakyu: Romancecar reserved seating",
+  "source_name": "Odakyu Electric Railway: Romancecar (Japanese)",
+  "source_url": "https://www.odakyu.jp/romancecar/",
+  "must_contain": [
+   "ロマンスカーは、全席指定制です。ご乗車の前に、目的地までの特急券をお買い求めください"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "od_rc_pass",
+  "text": "with a free pass you add the limited express fare to ride the all-reserved Romancecar",
+  "claim": "Odakyu: free pass and Romancecar",
+  "source_name": "Odakyu Electric Railway: Romancecar (Japanese)",
+  "source_url": "https://www.odakyu.jp/romancecar/",
+  "must_contain": [
+   "フリーパスに特急料金をプラスすれば、全席指定でゆったり快適なロマンスカーがご利用いただけます"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "od_rc_obs",
+  "text": "observation seats can be used at the same price as ordinary seats",
+  "claim": "Odakyu: observation seats",
+  "source_name": "Odakyu Electric Railway: Romancecar (Japanese)",
+  "source_url": "https://www.odakyu.jp/romancecar/",
+  "must_contain": [
+   "一般席と同じ料金で展望席もご利用いただけます"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "od_rc_buy",
+  "text": "express tickets can be bought online, or at ticket machines and counters",
+  "claim": "Odakyu: how to buy",
+  "source_name": "Odakyu Electric Railway: Romancecar (Japanese)",
+  "source_url": "https://www.odakyu.jp/romancecar/",
+  "must_contain": [
+   "インターネットでの購入（予約）",
+   "自動券売機、窓口での購入（予約）"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "od_rc_passes",
+  "text": "Odakyu offers free passes for Hakone, for Enoshima and Kamakura, and for Tanzawa and Oyama",
+  "claim": "Odakyu: free passes",
+  "source_name": "Odakyu Electric Railway: Romancecar (Japanese)",
+  "source_url": "https://www.odakyu.jp/romancecar/",
+  "must_contain": [
+   "箱根フリーパス",
+   "江の島・鎌倉フリーパス",
+   "丹沢・大山フリーパス"
+  ],
+  "topics": [
+   "kamakura-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "od_rc_enoden",
+  "text": "the Enoshima-Kamakura free pass is presented as the better value if you use the Enoden",
+  "claim": "Odakyu: Enoshima-Kamakura pass and the Enoden",
+  "source_name": "Odakyu Electric Railway: Romancecar (Japanese)",
+  "source_url": "https://www.odakyu.jp/romancecar/",
+  "must_contain": [
+   "江の島・鎌倉の寺社めぐりや散策に",
+   "江ノ電利用でおとく"
+  ],
+  "topics": [
+   "kamakura-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

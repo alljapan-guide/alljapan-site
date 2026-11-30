@@ -1,9 +1,9 @@
 ---
 title: Koyasan Itinerary: A 2-Day Mt. Koya Trip with a Temple Stay
 slug: koyasan-mt-koya-2-day-itinerary
-description: A 2-day Koyasan itinerary from JNTO: getting there from Osaka, Daimon Gate, Danjo Garan, Kongobuji stone garden, Okunoin cemetery and a shukubo temple stay.
+description: A 2-day Koyasan itinerary from JNTO and Nankai: getting there from Osaka, Daimon Gate, Danjo Garan, Kongobuji, Okunoin cemetery and a shukubo temple stay.
 date: 2026-11-11
-updated: 2026-11-19
+updated: 2026-11-30
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_osaka_hotels
 image_queries: Okunoin Koyasan | Koyasan Daimon | Koyasan Danjo Garan Konpon Daito | Kongobuji Banryutei
@@ -29,6 +29,18 @@ Our view: Koyasan is best treated as an overnight stay, not a rushed day trip. T
 ## How to get there
 
 JNTO gives the route from Osaka: {{fact:kys_route}}. For the last stages, {{fact:kys_bus}}. JNTO also describes the first part of the trip another way: {{fact:kys_nankai}}.
+
+### Reserving the direct train
+
+JNTO gives the 80-minute direct ride without naming the train. The railway's own page does. It is the Limited Express Koya: {{fact:nk_kouya_route}}. Nankai's pages are in Japanese, so this part follows them closely, step by step:
+
+1. **Know that it is all reserved.** Nankai says that {{fact:nk_kouya_reserved}}, so you need an express ticket for a seat, not just the fare.
+2. **Buy early.** Nankai says that {{fact:nk_kouya_buy}}.
+3. **Choose how to buy.** {{fact:nk_kouya_web}}.
+4. **Avoid buying on board.** Nankai says that {{fact:nk_kouya_onboard}}.
+5. **Plan for the bus at the top.** Nankai says that {{fact:nk_koyasan_elev}}.
+
+Our view: if you are choosing between the two routes in the table below, the direct train is the better one for a day trip, but only if you reserve it. The all-reserved rule is the reason to book ahead rather than turn up, because seats are sold in advance from one month before.
 
 Our view: the journey is a chain of changes, so travel light. Our [luggage forwarding guide](japan-luggage-forwarding.html) explains how to send bags ahead, and our [IC card guide](japan-ic-card-guide.html) explains how to pay on the subway. If you start from Osaka the night before, you can compare Osaka hotels on {{aff:trip_osaka_hotels|Trip.com}}.
 
@@ -133,7 +145,7 @@ Our view: these are the ones worth avoiding.
 - **Underestimating the journey.** JNTO says {{fact:kys_nankai}}. Plan arrival with the cable car and bus in mind.
 - **Expecting a menu to suit everyone.** The simple lodgings serve vegan meals, which fits our [vegetarian and vegan travel guide](vegetarian-and-vegan-travel-in-japan.html), but tell the lodging about any needs when you book.
 
-Last reviewed on 19 November 2026 against the JNTO itinerary cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO itinerary and the Nankai Electric Railway pages cited in this guide.
 
 ## FAQ
 
@@ -168,3 +180,7 @@ JNTO says simple lodgings have vegan meals. Tell the lodging about any dietary n
 ### Do I need to book a shukubo in advance?
 
 JNTO says there are around 52 shukubo temple lodgings in the area. Our view: check the lodging's own page for booking rules, since they differ by lodging.
+
+### Do I need to reserve the train to Koyasan?
+
+For the direct Limited Express Koya, yes. Nankai says all seats are reserved, that tickets go on sale one month in advance, and that same-day tickets are sold only if seats remain.

@@ -3,7 +3,7 @@ title: Kamakura Day Trip from Tokyo: Temples, the Great Buddha and the Beach
 slug: kamakura-day-trip-from-tokyo
 description: How to do Kamakura in a day from Tokyo using JNTO: Kita-Kamakura temples, shojin-ryori, Hachimangu, the Great Buddha, Yuigahama Beach and Enoshima.
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-30
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Kamakura Daibutsu Great Buddha | Engakuji Temple Kita-Kamakura | Tsurugaoka Hachimangu Kamakura | Yuigahama Beach Kamakura
@@ -62,6 +62,12 @@ For an extension, JNTO says that {{fact:kam_enoshima}}.
 
 {{note|JNTO's itinerary treats Enoshima as an optional extra for anyone with time left. Our view is to keep it for a second visit if you want a relaxed pace.}}
 
+## Another way in: the Odakyu pass
+
+JNTO's route is the JR Yokosuka Line from Tokyo Station. The Odakyu railway, which runs from Shinjuku, offers a different ticket for the same area. Its page lists three passes, and says that {{fact:od_rc_passes}}. On the one for this trip, it says that {{fact:od_rc_enoden}}.
+
+The railway's page does not give the route or the time in the part we read, so we cannot compare it with the JR route in minutes. Our view: if your hotel is in Shinjuku and you plan to use the Enoden, ask Odakyu for the route and the pass terms before you choose. If you stay near Tokyo Station, the JR route in the sections above is the simpler plan.
+
 ## How to pace the day
 
 Our view: treat the JNTO route as a morning, an afternoon and an evening. Leave Tokyo early enough to reach Kita-Kamakura in the first half of the morning, so the temples are not rushed. Keep lunch unhurried, since a shojin-ryori meal is part of the experience rather than a quick stop. Reserve the early afternoon for the town, Komachi-dori and the Great Buddha, and leave the last hour of light for the beach. If you are short on time, drop the second Zen temple or the shopping street rather than the beach.
@@ -71,6 +77,8 @@ Check the opening hours of each temple before you go, since small sites can clos
 ## Who this day suits
 
 Our view: Kamakura suits first-time visitors who want culture and a break from Tokyo without a long journey. It works for families and for solo travellers, and it works on days when the weather is uncertain, since many stops are short walks. It is a weaker choice for someone who wants nightlife, and it can be busy at weekends and in the blossom season, so go early if you can.
+
+Last reviewed on 30 November 2026 against the JNTO pages and the Odakyu Electric Railway page cited in this guide.
 
 ## Where to stay and what to book
 

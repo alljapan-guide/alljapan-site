@@ -3,7 +3,7 @@ title: Hakone Trip from Tokyo: A 2-Day Plan for Onsen, Art and Fuji
 slug: hakone-trip-from-tokyo
 description: How to visit Hakone from Tokyo using JNTO: trains and the Hakone Free Pass, Yunessun, the Open-Air Museum, Owakudani, the lake cruise and a 2-day plan.
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-30
 cluster: itineraries
 affiliates: trip_hotels | trip_things | klook | viator
 image_queries: Lake Ashinoko Hakone pirate ship | Hakone Open-Air Museum | Owakudani Hakone | Hakone Tozan Railway
@@ -30,7 +30,14 @@ steps: Day 1: Odawara Castle, Enoura Observatory and the Yunessun hot spring par
 
 From Tokyo Station, JNTO says to {{fact:hkn_tokyo}}. From Shinjuku, {{fact:hkn_shinjuku}}.
 
-On the train itself, JNTO describes the Romance Car: {{fact:hkn_romancecar}}.
+On the train itself, JNTO describes the Romance Car: {{fact:hkn_romancecar}}. The railway's own page is more exact about how the pass and the train fit together. It is in Japanese, so these four answers follow it closely:
+
+- **Do I need a ticket for the seat?** Yes. Odakyu says that {{fact:od_rc_reserved}}.
+- **Does the Free Pass cover it?** Odakyu says that {{fact:od_rc_pass}}. That is a firmer statement than JNTO's "discounted".
+- **Can I sit at the front?** Odakyu says that {{fact:od_rc_obs}}.
+- **How do I book?** Odakyu says that {{fact:od_rc_buy}}.
+
+Our view: read JNTO's word "discounted" as "the pass plus the express fare". Budget for the seat as a separate purchase, and book it before you go to the platform, since the train is all reserved.
 
 Our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) covers what else to see in the city, and our [rail pass guide](is-japan-rail-pass-worth-it.html) explains how to check whether a pass helps. Our view: check the current train times and ticket rules on the operators' own pages, since services and fares change.
 
@@ -80,6 +87,8 @@ JNTO notes that {{fact:hkn_fuji}}. Our [day trips guide](best-day-trips-from-tok
 
 {{photo:4|A Hakone Tozan Railway train in the mountains}}
 
+Last reviewed on 30 November 2026 against the JNTO pages and the Odakyu Electric Railway page cited in this guide.
+
 ## Where to stay and what to book
 
 If you want a night in a ryokan, you can compare places on {{aff:trip_hotels|Trip.com}}. Read the room type, the meal plan and the cancellation terms before you book.
@@ -117,3 +126,7 @@ JNTO says the pirate-ship cruise on Lake Ashinoko offers views of Mt. Fuji and t
 ### Is Owakudani safe for everyone?
 
 JNTO says people with respiratory issues may want to avoid it, as sulfuric gases can be irritating on certain days.
+
+### Is the Romancecar included in the Hakone Free Pass?
+
+Odakyu says you add the limited express fare to the free pass to ride the Romancecar, and that the train is all reserved, so you need an express ticket before boarding.

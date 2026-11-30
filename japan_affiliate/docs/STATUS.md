@@ -380,3 +380,10 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - ツール: pipeline/facts.py の default_fetch が、JR-West などが返す一時的な403だけを最大4回リトライするように変更（404などは即エラー、403が続けば失敗のまま。検証基準は変えていない）。リトライの動作は単体で確認済み（403→成功、404→即エラー、通信エラー3回、403継続→5回で失敗）。
 - 注意: okayama_hiroshima_yamaguchi ページはリダイレクトが不安定（301ループが出ることがある）ため、そのページのファクトは使っていない。
 
+## 2026-11-30 バッチ4（Nankai、Odakyu の日本語ページ）
+- 前回 push（66a3a77）のデプロイは未確認（次回確認）。
+- koyasan-mt-koya-2-day-itinerary（JNTOのみ→Nankai「特急こうや」ページ、日本語）: 節「Reserving the direct train」。JNTOの「なんば〜極楽橋80分」の列車名は特急こうや、全席指定、発売は1か月前から、当日は空席があれば指定席券売機、スマホのチケットレスサービス、車内購入は加算、高野山駅は標高867mでバスが山内を結ぶ。5段階の手順として記述。FAQ1問、Last reviewed 更新。
+- hakone-trip-from-tokyo（JNTOのみ→Odakyu ロマンスカーページ、日本語）: JNTOの「フリーパス所持者は割引」と、Odakyuの「フリーパスに特急料金を足して乗る（全席指定）」の差を4問の Q&A で整理。展望席は一般席と同料金、購入方法。FAQ1問、Last reviewed 追加。
+- kamakura-day-trip-from-tokyo（JNTOのみ→Odakyu）: 節「Another way in: the Odakyu pass」（江の島・鎌倉フリーパス、江ノ電利用でお得という記載）。出典に経路・時間がないため、JR経路との分単位の比較はしていない旨を明記。Last reviewed 追加。
+- 新規ファクト12件（nk_* 6、od_rc_* 6）。日本語原文を must_contain にし、英語本文は原文の範囲に限った言い換え。金額は本文に書いていない。使った出典: nankai.co.jp（traffic/express/kouya.html、community/station/koyasan.html）、odakyu.jp（romancecar/）。
+
