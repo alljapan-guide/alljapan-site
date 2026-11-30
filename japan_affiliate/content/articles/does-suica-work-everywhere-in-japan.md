@@ -3,7 +3,7 @@ title: Does Suica Work Everywhere in Japan? Which IC Cards Work Together
 slug: does-suica-work-everywhere-in-japan
 description: Does a Suica or PASMO card work in Osaka, Kyoto and elsewhere? The ten interoperable IC cards, PiTaPa limits, lines that do not accept cards, and shopping use.
 date: 2026-11-12
-updated: 2026-11-22
+updated: 2026-11-30
 cluster: transport
 affiliates: trip_trains | trip_esim | trip_hotels
 image_queries: Suica card | Yamanote Line train
@@ -43,6 +43,10 @@ Our view: if you buy a card in the Kansai area, ICOCA is the simpler choice for 
 ## Where the cards do not work
 
 PASMO says that {{fact:pasmo_not_every_line}}. And the page notes that {{fact:icx_p_area}}.
+
+GO TOKYO adds a second angle from the capital. It says that {{fact:gt_ic_network}}. It also notes that {{fact:gt_ic_pasmo_suica}}.
+
+A newer option is tapping a credit card at the gate. GO TOKYO says that {{fact:gt_ic_credit}}. And {{fact:gt_ic_credit_partial}}. So a credit card is not a replacement for an IC card where JR or the Keisei Line is involved.
 
 {{warn|Do not assume that a card will work on a small local line, a rural bus or a private operator without the logo. Look for the logo at the gate, and carry cash or a paper ticket for these.}}
 
@@ -93,13 +97,17 @@ Our view: for long rides between cities, you buy a separate ticket for the bulle
 
 {{pick|Treat one main IC card as enough for most city travel, look for the logo, and carry cash and a way to buy paper tickets for lines that do not accept cards. This is our view, built on the PASMO page.}}
 
-Last reviewed on 22 November 2026 against the PASMO, JR-West, JR Central and Kintetsu pages in the Sources box.
+Last reviewed on 22 November 2026 against the PASMO, JR-West, JR Central, Kintetsu and GO TOKYO pages in the Sources box.
 
 ## FAQ
 
 ### Does Suica work in Osaka and Kyoto?
 
 PASMO says ten transport IC cards, including Suica, PASMO and ICOCA, are interoperable nationwide, so a Suica can be used on participating lines in Osaka and Kyoto.
+
+### Can I tap a credit card instead of an IC card?
+
+Only on some lines. GO TOKYO says many train and subway lines in and around Tokyo accept it, but not JR lines, the Keisei Line or the Tokyo Monorail, and only certain Tobu and Seibu lines.
 
 ### Does PASMO work on every train in Japan?
 

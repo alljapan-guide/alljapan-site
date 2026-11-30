@@ -438,3 +438,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - coin-lockers-and-luggage-storage-japan：GO TOKYO（満杯・硬貨・ICカード・施錠方式）の節とFAQを追加。
 - koyasan-mt-koya-2-day-itinerary：GO TOKYO（宿坊の特徴・持ち物・食事時間）を追加、FAQ1件追加。
 - 新規fact 15件（gt_lg_*, gt_sk_*）。次候補：plan/wifi-connectivity, visa-immigration, airport-access, ic-card, see-and-do/onsen-and-bathhouses。
+
+## 2026-11-30 バッチ12（連続モード）
+- can-tourists-buy-suica-or-pasmo-in-japan / does-suica-work-everywhere-in-japan / japan-ic-card-guide：GO TOKYO「Cheap Tickets & IC Cards」を第2の出典として追加（訪問者向けカードの28日制限、クレカタッチ対象外路線、Welcome Suica Mobile、バスパスのIC化）。金額は未掲載。FAQ各1件追加。
+- 新規fact 11件（gt_ic_*）。airport-access ページは情報が薄く、wifi-connectivity はURL不達のため見送り。

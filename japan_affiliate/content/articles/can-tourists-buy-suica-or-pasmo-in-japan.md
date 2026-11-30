@@ -3,7 +3,7 @@ title: Can Tourists Buy a Suica or PASMO Card in Japan? What to Check Now
 slug: can-tourists-buy-suica-or-pasmo-in-japan
 description: Can tourists still buy a physical Suica or PASMO card? What the PASMO site says about sales suspensions and Tourist PASMO, and the iPhone alternative.
 date: 2026-11-12
-updated: 2026-11-22
+updated: 2026-11-30
 cluster: transport
 affiliates: trip_esim | trip_airport_transfer | trip_hotels
 image_queries: IC card charge machine Japan station | ICOCA card
@@ -59,6 +59,12 @@ PASMO says the Tourist PASMO is sold at Haneda Airport and Narita Airport. Our [
 
 PASMO is clear about phones bought abroad. It says that {{fact:pasmo_android}}. Our [Android guide](mobile-pasmo-android-phone-from-abroad.html) explains what to do instead.
 
+## What Tokyo's tourism bureau adds
+
+GO TOKYO, the Tokyo Convention & Visitors Bureau, describes the visitor cards in practical terms. It says that {{fact:gt_ic_tourist_cards}}. On use, {{fact:gt_ic_tourist_use}}.
+
+The practical difference is time. A regular card has no 28-day limit, while a visitor card does, so a short trip suits the visitor card and a long or repeat stay may suit a regular one. Check which cards are on sale when you arrive, because the PASMO and JR pages above note limits on availability.
+
 ## What the card can and cannot do
 
 PASMO says that {{fact:pasmo_not_every_line}}. And on shopping, {{fact:pasmo_shopping}}.
@@ -71,7 +77,7 @@ Our view: decide before you land how you will pay for the first train. If you wi
 
 {{pick|Before you fly, check the PASMO notices for Tourist PASMO and sales limits, set up a card on your iPhone if you have one, and keep paper tickets as a backup. This is our view, built on the official pages.}}
 
-Last reviewed on 22 November 2026 against the PASMO, JR-West, Kintetsu and Apple pages in the Sources box.
+Last reviewed on 22 November 2026 against the PASMO, JR-West, Kintetsu, Apple and GO TOKYO pages in the Sources box.
 
 ## FAQ
 
@@ -82,6 +88,10 @@ The PASMO site lists notices of temporary suspension of sales of personalized an
 ### What is Tourist PASMO?
 
 PASMO says it is an IC card for international visitors, accepted across Japan, with no service charge, sold at Haneda Airport and Narita Airport. A notice dated April 17, 2026 said it was available soon.
+
+### Does a visitor IC card expire?
+
+GO TOKYO says Welcome Suica and Tourist PASMO need no deposit but can only be used for 28 days.
 
 ### Is there an IC card only visitors can buy?
 

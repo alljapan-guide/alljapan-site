@@ -3,7 +3,7 @@ title: Japan IC Card Guide: Suica, Pasmo & ICOCA Explained
 slug: japan-ic-card-guide
 description: Which Japan IC card (train card) to use, how to add one to your iPhone, and when a card is not enough. A practical guide for first-time visitors.
 date: 2026-10-18
-updated: 2026-11-22
+updated: 2026-11-30
 cluster: transport
 affiliates: railpass | klook | esim
 references: apple_express_mode | pasmo_tourist
@@ -77,7 +77,15 @@ Our view: this table is our own shortcut, built on the operator and Apple points
 | You want to pay in shops | Tap the card where IC payment is shown | Transit IC cards work at participating stores |
 | You take several long bullet train trips | Compare fares with a pass | An IC card pays standard fares |
 
-Last reviewed on 21 November 2026 against the PASMO, JR-West and Apple pages in the Sources box.
+Last reviewed on 21 November 2026 against the PASMO, JR-West, Apple and GO TOKYO pages in the Sources box.
+
+## A second source: Tokyo's tourism bureau
+
+GO TOKYO explains the basics from the visitor's side. It says that {{fact:gt_ic_basics}}. On shopping, {{fact:gt_ic_shops}}.
+
+For phones, it says that {{fact:gt_ic_mobile}}. For visitors it highlights the Welcome Suica Mobile app: {{fact:gt_ic_welcome_app}}.
+
+One small extra is bus passes. GO TOKYO says that {{fact:gt_ic_toei_bus}}.
 
 ## How to use it on day one
 
@@ -131,6 +139,10 @@ Yes, in the areas where the cards are accepted. The operators list ten interoper
 ### What do I need to add a card to my iPhone?
 
 Apple lists the requirements: {{fact:apple_wallet_needs}}. Read Apple's page for any further notes that apply to your region.
+
+### Can I top up an IC card with cash?
+
+GO TOKYO says IC cards are prepaid and rechargeable and can be topped up with cash when the balance runs short. Mobile cards can be charged through the phone.
 
 ### Is an IC card cheaper than buying single tickets?
 

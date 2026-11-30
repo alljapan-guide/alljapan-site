@@ -35059,5 +35059,168 @@
    "koyasan-mt-koya-2-day-itinerary"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_basics",
+  "text": "IC cards are prepaid and rechargeable, so you can top them up with cash when the balance runs short, and to board a train or bus you hold the card over the reader and the fare is deducted automatically",
+  "claim": "GO TOKYO: how IC cards work",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "IC cards are prepaid and rechargeable, so you can top them up with cash when your balance runs short",
+   "hold your card over the card reader, and the fare will be deducted automatically"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_shops",
+  "text": "at some shops and vending machines an IC card can also be used as electronic money",
+  "claim": "GO TOKYO: IC card shopping",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "At some shops, IC cards can also be used as electronic money"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_mobile",
+  "text": "mobile IC cards are available for smartphones, and after setting up the mobile Suica or PASMO app you can tap in with your phone and also charge it through the phone",
+  "claim": "GO TOKYO: mobile IC",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "Mobile IC cards are available for smartphones",
+   "Charging can also be done through your phone"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_welcome_app",
+  "text": "the Welcome Suica Mobile app lets you make and charge a Suica without going to a station ticket office or ticket machine, and you can do so before or after entering Japan",
+  "claim": "GO TOKYO: Welcome Suica Mobile",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "lets you make and charge a Suica card without going to a station ticket office or ticket machine",
+   "before or after entering Japan"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_tourist_cards",
+  "text": "Welcome Suica and Tourist PASMO are IC cards for short-term foreign visitors that do not require a deposit but can only be used for 28 days",
+  "claim": "GO TOKYO: visitor cards",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "Welcome Suica and Tourist Pasmo are IC cards for short-term foreign visitors to Japan",
+   "they do not require a deposit, but can only be used for 28 days"
+  ],
+  "topics": [
+   "can-tourists-buy-suica-or-pasmo-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_tourist_use",
+  "text": "the visitor cards can otherwise be used like regular IC cards in applicable service areas, at establishments that accept electronic money, on taxis and at tourist facilities, and the denominations available vary by sales location",
+  "claim": "GO TOKYO: visitor card use",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "they can be used like regular IC cards",
+   "the denominations available vary depending on the sales location"
+  ],
+  "topics": [
+   "can-tourists-buy-suica-or-pasmo-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_pasmo_suica",
+  "text": "PASMO is mainly used for private rail, subway and bus services but can be used in Suica and many other IC card operators' service areas",
+  "claim": "GO TOKYO: PASMO in Suica areas",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "Although PASMO cards are mainly used for private rail, subway, and bus services",
+   "you can use a PASMO card in Suica and many other IC card operators"
+  ],
+  "topics": [
+   "does-suica-work-everywhere-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_credit",
+  "text": "in and around Tokyo you can pay for many train and subway lines by tapping a credit card, but the service is not available on JR lines, the Keisei Line or the Tokyo Monorail",
+  "claim": "GO TOKYO: credit card tap",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "You can pay to ride many train and subway lines in and around Tokyo by tapping your credit card",
+   "this service is not available on JR lines, the Keisei Line, or the Tokyo Monorail"
+  ],
+  "topics": [
+   "does-suica-work-everywhere-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_credit_partial",
+  "text": "on the Tobu Railway and Seibu Railway the credit card tap service is only available on certain lines",
+  "claim": "GO TOKYO: partial credit card lines",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "On the Tobu Railway and Seibu Railway, the service is only available on certain lines"
+  ],
+  "topics": [
+   "does-suica-work-everywhere-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_network",
+  "text": "Tokyo's public transport includes overground trains, underground trains, buses and monorails run by different companies charging different prices, and each company also offers a selection of cheap tickets",
+  "claim": "GO TOKYO: many operators",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "run by different companies charging different prices",
+   "Each company also offers a selection of cheap tickets"
+  ],
+  "topics": [
+   "does-suica-work-everywhere-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ic_toei_bus",
+  "text": "the Toei Bus One-Day Pass can be loaded onto a PASMO or Suica IC card by asking the bus driver, and the fare is deducted from the card balance",
+  "claim": "GO TOKYO: bus pass on IC card",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cheap Tickets & IC Cards",
+  "source_url": "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html",
+  "must_contain": [
+   "You can also get the one-day pass working on a PASMO or Suica IC card",
+   "Ask the bus driver to get the pass for your IC card"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]
