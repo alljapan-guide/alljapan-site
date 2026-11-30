@@ -387,3 +387,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - kamakura-day-trip-from-tokyo（JNTOのみ→Odakyu）: 節「Another way in: the Odakyu pass」（江の島・鎌倉フリーパス、江ノ電利用でお得という記載）。出典に経路・時間がないため、JR経路との分単位の比較はしていない旨を明記。Last reviewed 追加。
 - 新規ファクト12件（nk_* 6、od_rc_* 6）。日本語原文を must_contain にし、英語本文は原文の範囲に限った言い換え。金額は本文に書いていない。使った出典: nankai.co.jp（traffic/express/kouya.html、community/station/koyasan.html）、odakyu.jp（romancecar/）。
 
+## 2026-11-30 バッチ5（気象庁の日本語ページ：台風と雨の言葉）
+- デプロイ確認: 66a3a77 は成功（#177）。d02cbc2 は未確認。
+- earthquake-and-typhoon-safety-for-visitors-in-japan: 節「Reading a typhoon forecast: JMA's size and strength words」。台風の定義、強さ（強い／非常に強い／猛烈な）と大きさ（大型／超大型）の風速・半径の区分、予報の言い方の規則、暴風域、上陸後に急速に衰える理由。日本語の用語を併記。FAQ1問、Last reviewed 更新。
+- japan-weather-by-season: 台風の定義の追記と、節「Reading the rain words in a Japanese forecast」（やや強い／強い／激しい／非常に激しい／猛烈な雨の1時間雨量と影響。傘が役に立たなくなる目安）。Last reviewed 追加。
+- 新規ファクト14件（jmt_* 8、jmr_* 6）。日本語原文を must_contain にし、英語本文は原文の範囲に限った言い換え。使った出典: www.jma.go.jp/jma/kishou/know/typhoon/1-1.html・1-3.html、www.jma.go.jp/jma/kishou/know/yougo_hp/amehyo.html（www.jma.go.jp の日本語ページは届く。data.jma.go.jp は届かない）。
+

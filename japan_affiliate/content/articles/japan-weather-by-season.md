@@ -3,7 +3,7 @@ title: Japan Weather by Season: What to Expect and How to Plan
 slug: japan-weather-by-season
 description: What JNTO says about Japan weather by season: spring, the rainy season, hot summers, typhoons, autumn colour, winter, and earthquake and heat preparation.
 date: 2026-10-24
-updated: 2026-10-24
+updated: 2026-11-30
 cluster: seasonal
 affiliates: booking | klook
 image_queries: Kyoto autumn leaves temple | Shirakawa-go winter snow | Hydrangea Hasedera Kamakura | Japan summer fireworks festival
@@ -42,6 +42,8 @@ The JNTO page is direct: {{fact:w_summer}}. It also warns that {{fact:w_typhoon}
 
 {{warn|{{fact:w_heat}}. Plan indoor breaks, carry water and read the official guidance if you travel in summer.}}
 
+The Japan Meteorological Agency gives the working definition: {{fact:jmt_def}}. Forecasters then add words for size and strength, which our [earthquake and typhoon guide](earthquake-and-typhoon-safety-for-visitors-in-japan.html) explains with the Japanese terms to look for.
+
 Our view: if you travel in summer, build slack into your plans so a typhoon or a heat warning does not break the whole trip. Choose flexible bookings where you can.
 
 ## Autumn: colour from north to south
@@ -69,6 +71,22 @@ For visitors, the practical advice is on the same page: {{fact:w_evac}}. Our vie
 The JNTO page treats the forecast as something you check for each area you will visit. Our view: make a short list of the regions on your route and look at each one a few days before you leave, then again the evening before each travel day. A route that crosses several regions, such as Tokyo, Kyoto and Osaka, can still see different conditions on the same day, and a single check at the start of the trip will not catch that.
 
 Our view: pack for the season you will mostly be in, and treat the first morning as a test. If it is hot and humid, plan your outdoor sightseeing for the cooler parts of the day, and keep the afternoon for museums, department stores and long meals. If it is cool, layers are easier to adjust than one heavy coat. None of this replaces the official guidance above, but it makes the guidance easy to act on.
+
+### Reading the rain words in a Japanese forecast
+
+When a forecast says a rain is "strong" or "intense", the word is a defined step, not a mood. The Japan Meteorological Agency ties each word to an hourly amount, and the page is in Japanese, so the table gives the Japanese word too.
+
+| Word | Japanese | What JMA says |
+|---|---|---|
+| Somewhat strong | やや強い雨 | JMA says that {{fact:jmr_1}} |
+| Strong | 強い雨 | JMA says that {{fact:jmr_2}} |
+| Intense | 激しい雨 | JMA says that {{fact:jmr_3}} |
+| Very intense | 非常に激しい雨 | JMA says that {{fact:jmr_4}} |
+| Violent | 猛烈な雨 | JMA says that {{fact:jmr_5}} |
+
+JMA adds that {{fact:jmr_warn}}, so the same word can lead to different warnings in different places.
+
+Our view: plan around the third row. At "intense" the roads and the car are affected, at "very intense" an umbrella is useless, so those are the hours to be indoors, not the day to book an open-air tour. Our [earthquake and typhoon guide](earthquake-and-typhoon-safety-for-visitors-in-japan.html) covers the storm side of the same forecast.
 
 ## Choosing your season
 
@@ -100,6 +118,8 @@ For the short climbing season on Mt. Fuji, see our [climbing guide](mt-fuji-clim
 For a winter trip built around snow, see our [Niigata winter weekend itinerary](niigata-winter-weekend-itinerary.html); for a northern wilderness trip across the seasons, see our [Shiretoko itinerary](shiretoko-peninsula-3-day-itinerary.html).
 
 For a trip built around hot springs in any season, see our [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html).
+
+Last reviewed on 30 November 2026 against the JNTO and Japan Meteorological Agency pages cited in this guide.
 
 ## FAQ
 

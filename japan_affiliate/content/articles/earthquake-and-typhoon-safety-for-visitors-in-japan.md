@@ -3,7 +3,7 @@ title: Earthquakes and Typhoons in Japan: A Visitor Safety Guide
 slug: earthquake-and-typhoon-safety-for-visitors-in-japan
 description: Earthquakes and typhoons in Japan: JNTO's advice beside the Japan Meteorological Agency's alert levels, shaking scale and warning times, plus a typhoon plan.
 date: 2026-11-13
-updated: 2026-11-29
+updated: 2026-11-30
 cluster: planning
 affiliates: insurance | trip_insurance | booking
 image_queries: Tsunami evacuation route sign Japan | Japanese koban police box Tokyo | Japan disaster prevention drill emergency
@@ -100,6 +100,23 @@ The disruption is usually short. JNTO says that {{fact:typ_24h}}, and it adds th
 
 {{warn|Do not plan an outdoor day, a long train trip or a flight on the day a typhoon is forecast to pass. JNTO says that services can be suspended, so expect cancellations and move the activity to the day after.}}
 
+## Reading a typhoon forecast: JMA's size and strength words
+
+JNTO says when typhoons come. The Japan Meteorological Agency says how forecasters label them, and that is what you will hear on television and in apps. These pages are in Japanese, so the table gives the Japanese word as well.
+
+| In a forecast | Japanese word | What JMA says |
+|---|---|---|
+| Strong | 強い | JMA says that {{fact:jmt_strong}} |
+| Very strong | 非常に強い | JMA says that {{fact:jmt_vstrong}} |
+| Violent | 猛烈な | JMA says that {{fact:jmt_violent}} |
+| Large, super-large | 大型、超大型 | JMA says that {{fact:jmt_large}} |
+
+Two rules make the words easier to read. JMA says that {{fact:jmt_combo}}. And it calls an area of especially strong wind the storm area: {{fact:jmt_storm_area}}.
+
+JMA also defines the word itself: {{fact:jmt_def}}. That gives a reason for JNTO's point that storms pass quickly. JMA says that {{fact:jmt_landfall}}.
+
+Our view: the size and the strength are separate. A violent typhoon can be small and a large one can be only strong, so read both words before you decide whether to change a trip.
+
 ## If a typhoon is coming: a simple plan
 
 Our view: the visitors who cope best make decisions early. JNTO says that {{fact:typ_planb}}.
@@ -158,7 +175,7 @@ If you are visiting Okinawa in typhoon season, our [Okinawa itinerary](okinawa-c
 
 {{note|Hazard information changes quickly. Use the guide to prepare, and use the official sources on the day.}}
 
-Last reviewed on 29 November 2026 against the JNTO, Japan Meteorological Agency and Osaka Convention & Tourism Bureau pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO, Japan Meteorological Agency and Osaka Convention & Tourism Bureau pages cited in this guide.
 
 ## FAQ
 
@@ -189,3 +206,7 @@ JMA's five alert levels apply to heavy rain, floods, landslides and storm surge.
 ### How much warning will I get before an earthquake?
 
 JMA says an Earthquake Early Warning gives a matter of seconds, and that areas close to the epicentre may not receive it before strong shaking starts.
+
+### What does "large and strong typhoon" mean?
+
+JMA grades a typhoon's size by the radius of its 15 m/s winds and its strength by its maximum wind. It says "large" starts at a 500 km radius and "strong" at a maximum wind of 33 m/s.
