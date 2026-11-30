@@ -3,7 +3,7 @@ title: Tax-Free Shopping in Japan: The New Refund Method Explained
 slug: tax-free-shopping-in-japan-refund-method
 description: How tax-free shopping works from 1 November 2026, using JNTO: pay the full price, finish the customs step at departure, what is eligible and mistakes to avoid.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 cluster: shopping
 affiliates: trip_tokyo_things | klook | trip_hotels
 image_queries: tax free shopping Japan sign | department store shopping bags Japan
@@ -31,6 +31,14 @@ JNTO's guide lists the conditions. They matter before you plan a shopping day, s
 - **Consumables.** JNTO says that {{fact:txr_consumables}}.
 
 The planning page adds that {{fact:tx_conditions}}, and links the official Japan Tourism Agency pages for the full rules.
+
+### A second source on who qualifies and what to show
+
+The Tokyo Convention & Visitors Bureau (GO TOKYO) published its own page on the system, and it adds a few points on eligibility and identity. On timing, it says that {{fact:gt_tx_refund}}. On who can use the system, {{fact:gt_tx_who}}.
+
+At the till, it says that {{fact:gt_tx_passport}}. It also notes that {{fact:gt_tx_vjw}}. On finding a shop, {{fact:gt_tx_logo}}. And on what you can buy, {{fact:gt_tx_nocategory}}.
+
+The two sources agree on the main points. JNTO focuses on the departure steps, while GO TOKYO is the clearer of the two on who is eligible and why a copy of your passport will not do. Our view: carry the passport itself on shopping days, not a photo of it.
 
 {{photo:2|The bag section of a department store in Okinawa}}
 
@@ -78,7 +86,13 @@ If you want a guided shopping or culture day rather than choosing a store yourse
 
 If you buy figures, games or manga, see [Akihabara and anime pop culture in Tokyo](akihabara-and-anime-pop-culture-guide-tokyo.html) for where to shop.
 
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+
 ## FAQ
+
+### Can I use a photocopy of my passport for tax-free shopping?
+
+GO TOKYO says you present your passport and that copies are not accepted.
 
 ### How does tax-free shopping work in Japan now?
 

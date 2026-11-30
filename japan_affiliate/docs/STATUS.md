@@ -452,3 +452,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - japan-etiquette-for-first-timers：GO TOKYO「How to have a smooth visit」（場面別マナー・イラスト冊子・動画・法規・英語対応）を第2の出典として追加。FAQ1件追加。
 - japan-weather-by-season：GO TOKYO「Weather, Geography」（梅雨・夕立・暑さ対策・台風時期の見え方・Amesh）を追加。二つのGO TOKYOページの台風時期の言い方の違いを明記。気温の数値は不使用。
 - 新規fact 14件（gt_cc_*, gt_wx_*）。GO TOKYOで残るのは伝統工芸（体験施設紹介中心）など。到達可能な出典は枯渇に近い。
+
+## 2026-11-30 バッチ15（連続モード）
+- tax-free-shopping-in-japan-refund-method：GO TOKYO「Tax-Free Shopping」（対象者・パスポート原本・Visit Japan Web・還付のタイミング・ロゴ）を第2の出典として追加。金額は不使用。FAQ1件追加。新規fact 6件（gt_tx_*）。
+- 新たに到達できたGO TOKYOページは尽きた（残りは404か、既出）。次は許可ホスト追加の判断をオーナーに仰ぐ。

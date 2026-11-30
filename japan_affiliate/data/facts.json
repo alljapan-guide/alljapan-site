@@ -35669,5 +35669,93 @@
    "japan-weather-by-season"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_tx_refund",
+  "text": "the refund is processed after you pass through customs on departure, which means consumption tax must be paid at the time of purchase",
+  "claim": "GO TOKYO: refund timing",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tax-Free Shopping",
+  "source_url": "https://www.gotokyo.org/en/plan/tax-free-shopping/index.html",
+  "must_contain": [
+   "The refund will be processed after passing through customs on your departure",
+   "consumption tax must be paid at the time of purchase"
+  ],
+  "topics": [
+   "tax-free-shopping-in-japan-refund-method"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_tx_who",
+  "text": "eligible people include foreign nationals who do not live in Japan with Temporary Visitor, Diplomat or Official status, and Japanese nationals living overseas within six months of a temporary re-entry who can show proof of address",
+  "claim": "GO TOKYO: who is eligible",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tax-Free Shopping",
+  "source_url": "https://www.gotokyo.org/en/plan/tax-free-shopping/index.html",
+  "must_contain": [
+   "Foreign nationals who do not live in Japan",
+   "Japanese nationals who live overseas and are within six months of a temporary re-entry into Japan",
+   "can show proof of address"
+  ],
+  "topics": [
+   "tax-free-shopping-in-japan-refund-method"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_tx_passport",
+  "text": "you present your passport at the time of purchase and copies are not accepted",
+  "claim": "GO TOKYO: passport",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tax-Free Shopping",
+  "source_url": "https://www.gotokyo.org/en/plan/tax-free-shopping/index.html",
+  "must_contain": [
+   "present your passport (copies are not accepted)"
+  ],
+  "topics": [
+   "tax-free-shopping-in-japan-refund-method"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_tx_vjw",
+  "text": "identity verification through the Visit Japan Web Service is part of the tax-free process for foreign nationals with Temporary Visitor, Diplomat or Official status",
+  "claim": "GO TOKYO: Visit Japan Web",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tax-Free Shopping",
+  "source_url": "https://www.gotokyo.org/en/plan/tax-free-shopping/index.html",
+  "must_contain": [
+   "Identity verification through the Visit Japan Web Service"
+  ],
+  "topics": [
+   "tax-free-shopping-in-japan-refund-method"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_tx_logo",
+  "text": "stores offering tax exemption services display the tax-free logo, and you should follow the retailer's instructions for the procedure",
+  "claim": "GO TOKYO: tax-free logo",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tax-Free Shopping",
+  "source_url": "https://www.gotokyo.org/en/plan/tax-free-shopping/index.html",
+  "must_contain": [
+   "Stores with the tax-free logo",
+   "Follow the retailer's instructions"
+  ],
+  "topics": [
+   "tax-free-shopping-in-japan-refund-method"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_tx_nocategory",
+  "text": "there is no limit to the purchase amount based on product category",
+  "claim": "GO TOKYO: no category cap",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tax-Free Shopping",
+  "source_url": "https://www.gotokyo.org/en/plan/tax-free-shopping/index.html",
+  "must_contain": [
+   "There is no limit to the purchase amount based on product category"
+  ],
+  "topics": [
+   "tax-free-shopping-in-japan-refund-method"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]
