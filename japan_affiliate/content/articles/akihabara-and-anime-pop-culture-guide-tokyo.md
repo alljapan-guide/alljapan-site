@@ -3,7 +3,7 @@ title: Akihabara and Anime Pop Culture in Tokyo: A First-Timer's Guide
 slug: akihabara-and-anime-pop-culture-guide-tokyo
 description: Plan anime, manga and game shopping in Tokyo: what Akihabara, Nakano Broadway and Ikebukuro each suit, retro games, themed cafes and a simple one-day route.
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-30
 cluster: shopping
 affiliates: trip_tokyo_things | klook | viator | trip_hotels
 image_queries: Akihabara Chuo Dori Tokyo | Akihabara Animate store building | Godzilla Kabukicho Shinjuku | Nakano Broadway Tokyo
@@ -27,6 +27,18 @@ steps: Arrive at Akihabara Station in the morning | Walk the main street and the
 ## How to get there
 
 JNTO says that {{fact:ak_access}}. It adds that {{fact:ak_access2}}. Our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) shows how this district fits with the rest of the city, and our [IC card guide](japan-ic-card-guide.html) explains how to pay for the trains.
+
+## What Tokyo's tourist bureau adds
+
+JNTO names the lines. The Tokyo Convention & Visitors Bureau, which runs the GO TOKYO site, adds the times and a few specifics that help you plan the day.
+
+**How long it takes.** The bureau says that {{fact:gt_ak_times}}.
+
+**The shops.** On the big stores, the bureau says that {{fact:gt_ak_megastores}}. It also separates two small landmarks: {{fact:gt_ak_radio}}. For games, {{fact:gt_ak_games}}. And {{fact:gt_ak_gacha}}.
+
+**The people.** The bureau notes that {{fact:gt_ak_idol}}, and that {{fact:gt_ak_cosplay}}.
+
+Our view: the duty-free point is worth a few minutes before you buy electronics. Our [tax-free shopping guide](tax-free-shopping-in-japan-refund-method.html) explains the refund method, and the weekend crowd note is a reason to visit on a weekday morning if you want the shops to yourself.
 
 ## Retro games and specialist shops
 
@@ -101,7 +113,7 @@ JNTO says that {{fact:ak_allday}}. Our view: plan a long day and leave the eveni
 - **Not checking a cafe's rules.** Check the rules on each cafe's page.
 - **Skipping the old part of the district.** The arcades near the tracks show the history JNTO describes.
 
-Last reviewed on 15 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO pages and the GO TOKYO page for Akihabara cited in this guide.
 
 {{pick|For a first anime day in Tokyo, our editorial pick is Akihabara in the morning and early afternoon, a game store and one themed cafe in the middle, and a quiet stop at 2k540 before you leave. Add Nakano Broadway or Ikebukuro on another day. This is our view, built on the JNTO pages above.}}
 
@@ -130,3 +142,7 @@ JNTO describes Super Potato as a famous video game store that epitomizes the ota
 ### Are there cafes with animals?
 
 JNTO says Akihabara has animal cafes where you can hang out with owls, cats, otters, rabbits or hedgehogs, as well as anime cafes.
+
+### How long does it take to get to Akihabara from the airports?
+
+GO TOKYO says it is 45 minutes by train from Haneda Airport and about an hour and a half from Narita Airport, with four minutes from Tokyo Station on the JR Yamanote Line.

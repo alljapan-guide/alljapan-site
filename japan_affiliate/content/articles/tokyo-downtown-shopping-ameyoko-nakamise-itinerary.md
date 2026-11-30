@@ -3,7 +3,7 @@ title: Tokyo Downtown Shopping: Ameyoko, Kappabashi and Nakamise in 1 Day
 slug: tokyo-downtown-shopping-ameyoko-nakamise-itinerary
 description: A one-day Tokyo shopping itinerary from JNTO: Ameyoko market, Kappabashi Kitchen Town and Asakusa Nakamise, with what to buy, how to get there and when to go.
 date: 2026-11-10
-updated: 2026-11-15
+updated: 2026-11-30
 cluster: shopping
 affiliates: trip_tokyo_things | klook | viator | trip_hotels
 image_queries: Ameyoko Ueno night | Nakamise shutter mural | Senso-ji Asakusa night
@@ -67,6 +67,21 @@ JNTO ends with the temple. It says that {{fact:tds_sensoji}}. And on the shutter
 
 Our view: arriving after the shops close is the best reason to leave Nakamise for last, since you see the murals on the shutters and the temple without the daytime crowd.
 
+## What Tokyo's tourist bureau adds
+
+JNTO's route runs from Ameyoko to Sensoji. The Tokyo Convention & Visitors Bureau, which runs GO TOKYO, has a separate page for each end, with times and a few stops that JNTO does not list.
+
+| End of the route | Getting there, as the bureau gives it | What else it lists |
+|---|---|---|
+| Ueno and Ameyoko | The bureau says that {{fact:gt_ue_access}} | {{fact:gt_ue_ameyoko}} |
+| Asakusa | The bureau says that {{fact:gt_as_access}} | {{fact:gt_as_kappabashi}} |
+
+Three extra stops fit the route, if you drop something else. At the Ueno end, the bureau says that {{fact:gt_ue_zoo}}. At the Asakusa end, it says that {{fact:gt_as_theatre}}, and that {{fact:gt_as_rokku}}.
+
+There is also a different way to leave Asakusa. The bureau says that {{fact:gt_as_waterbus}}.
+
+Our view: the zoo is a half-day stop on its own, so adding it means dropping Kappabashi or the evening at Sensoji, not squeezing it in. The waterbus is a good swap if your feet are tired after the Ameyoko crowds.
+
 ## Choose your version of the day
 
 Our view: JNTO gives one route for one day, but the day bends to your time and your luggage. The table shows how to adapt it. Check each stop's own hours before you go.
@@ -111,7 +126,7 @@ If you want a guided food walk or a workshop in Asakusa, you can compare options
 - **Not checking the airline rules for a knife.** Ask the shop about packing and read the airline's baggage rules before you buy.
 - **Planning a tight schedule.** The day works best when you can stop for snacks and wander.
 
-Last reviewed on 15 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO pages and the GO TOKYO pages for Ueno and Asakusa cited in this guide.
 
 For another shopping day in the same city, see [Akihabara and anime pop culture in Tokyo](akihabara-and-anime-pop-culture-guide-tokyo.html).
 
@@ -144,3 +159,7 @@ JNTO's itinerary is a one-day plan. Our view: for half a day, choose Ameyoko and
 ### Should I buy a knife at Kappabashi?
 
 Our view: only if you will use it, and only after you have read the airline's baggage rules and asked the shop how it packs a knife. Our [luggage forwarding guide](japan-luggage-forwarding.html) explains how to send heavy purchases ahead.
+
+### How far is it from the airports to Ueno and Asakusa?
+
+GO TOKYO says Ueno is around 50 minutes by train from Haneda and around one hour 20 minutes from Narita, and Asakusa is 50 minutes from Haneda and one hour 25 minutes from Narita.

@@ -3,7 +3,7 @@ title: Meiji Jingu: Tokyo's Forest Shrine and How to Visit
 slug: meiji-jingu-guide
 description: How to reach Meiji Jingu from Harajuku, what the forest shrine honours, what to see in the Inner Garden and when festivals and New Year crowds fall, using JNTO.
 date: 2026-10-27
-updated: 2026-11-14
+updated: 2026-11-30
 cluster: itineraries
 affiliates: klook | viator | trip_tokyo_things
 image_queries: Meiji Jingu torii gate Tokyo | Meiji Jingu main hall Tokyo | Meiji Jingu sake barrels | Meiji Jingu Inner Garden iris
@@ -25,6 +25,14 @@ items: By JR=Take the Yamanote Line to Harajuku Station | By Metro=Chiyoda or Fu
 ```
 
 Our view: pay by IC card to keep things simple. Our [IC card guide](japan-ic-card-guide.html) explains how. If you are staying in Shinjuku or Shibuya, the shrine is a short ride away, and our [Tokyo area guide](where-to-stay-in-tokyo.html) compares the bases.
+
+### From the airports and the nearest stations
+
+JNTO tells you which station to use. The Tokyo Convention & Visitors Bureau, on its page for the Harajuku area, adds the times. It says that {{fact:gt_hj_intro}}, and that {{fact:gt_hj_access}}.
+
+On foot, the bureau says that {{fact:gt_hj_walk}}. It also notes a detail you can see on arrival: {{fact:gt_hj_oldest}}.
+
+Our view: with Shinjuku only a few minutes away on the Yamanote Line, Meiji Jingu works as a first or last stop of a Shinjuku-based day. From Tokyo Station allow a longer ride, as the figures above show.
 
 ## The forest
 
@@ -70,7 +78,7 @@ Our view: the JNTO page gives you the building blocks, and the table below turns
 | New Year | Plan access in advance, or choose another day | Nearly three million visitors swarm the area |
 | Shibuya or Harajuku already on your list | Shrine first, then the district | JNTO says the walk pairs well with a bustling district |
 
-Last reviewed on 14 November 2026 against the JNTO page cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO page and the GO TOKYO page for Harajuku cited in this guide.
 
 ```diagram
 type: flow
@@ -163,3 +171,7 @@ JNTO says there is plenty of English signage to help you take part in the tradit
 ### Can I combine it with Harajuku or Shibuya?
 
 Yes. JNTO says any trip to bustling Shibuya or Harajuku pairs well with a quiet walk to the main sanctuary, and that Yoyogi Park next to the shrine hosts modern festivals, food fairs and performances throughout the year.
+
+### How long does it take to get to Harajuku from Shinjuku and Tokyo Station?
+
+GO TOKYO says it is four minutes on the JR Yamanote Line from Shinjuku Station and 26 minutes from Tokyo Station.

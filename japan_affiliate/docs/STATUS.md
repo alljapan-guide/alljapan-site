@@ -400,3 +400,11 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト5件（nk_rapit_* 4、jw_haruka）。ラピートは日本語原文を must_contain にし、英語本文は原文の範囲の言い換え。成田のロッカー5ファクトは再利用（11/22に検証済み）。
 - ツール: default_fetch のリトライ対象に、一時的なリダイレクトのループ（HTTP 301の "infinite loop"）を追加（JR-West のページで時々出る）。通常の301は即エラーのまま。単体で確認済み。
 
+## 2026-11-30 バッチ7（GO TOKYO の地区ページ：秋葉原・浅草・上野・原宿）
+- デプロイ確認: c717d4c は成功（#181）。残りのJNTOのみの記事は86本（出典が届くのは、東京・関西・空港・鉄道・気象庁の話題が中心）。
+- akihabara-and-anime-pop-culture-guide-tokyo: 節「What Tokyo's tourist bureau adds」（空港・東京駅・新宿からの所要、ラオックス・ヨドバシ、免税、ラジオ会館とラジオセンター、東京レジャーランド、ガチャポンホール、AKB48劇場、週末のコスプレの混雑）。免税の記事へのリンク。FAQ1問、Last reviewed 更新。
+- tokyo-downtown-shopping-ameyoko-nakamise-itinerary: 節「What Tokyo's tourist bureau adds」（上野・浅草それぞれの空港・駅からの所要、アメ横の成り立ちと長さ、上野動物園は半日、花やしき、浅草演芸ホール、六区ブロードウェイ、かっぱ橋、ホタルナの水上バス）。FAQ1問、Last reviewed 更新。
+- meiji-jingu-guide: 小節「From the airports and the nearest stations」（原宿駅の所要、徒歩10分・20分、明治神宮前駅、都内最古の木造駅舎）。FAQ1問、Last reviewed 更新。
+- 新規ファクト19件（gt_*）。使った出典: gotokyo.org の destinations ページ（central-tokyo/akihabara、eastern-tokyo/asakusa、northern-tokyo/ueno、western-tokyo/harajuku）。
+- 次候補: GO TOKYO の他の地区ページ（銀座・築地、渋谷、新宿、お台場、浅草周辺）を使う東京の記事（tokyo-things-to-do-first-time、tokyo-one-day-cultural-itinerary、where-to-stay-in-tokyo、best-day-trips-from-tokyo）。
+

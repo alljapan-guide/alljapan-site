@@ -33820,5 +33820,294 @@
    "which-airport-to-fly-into-japan"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_times",
+  "text": "from Haneda Airport Akihabara is 45 minutes by train and from Narita Airport about an hour and a half, from Shinjuku Station it is 18 minutes on the JR Sobu Line, and from Tokyo Station four minutes on the JR Yamanote Line",
+  "claim": "GO TOKYO: Akihabara access times",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "From Haneda Airport: 45 minutes by train",
+   "From Narita Airport: about an hour and a half by train",
+   "From Shinjuku Station: 18 minutes on the JR Sobu Line",
+   "From Tokyo Station: Four minutes on the JR Yamanote Line"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_megastores",
+  "text": "electronics megastores such as Laox and Yodobashi Camera compete fiercely, and many stores offer duty-free shopping",
+  "claim": "GO TOKYO: Akihabara megastores and duty-free",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "electronics megastores such as Laox and Yodobashi Camera engage in fierce retail competition",
+   "Many stores offer duty-free shopping"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_radio",
+  "text": "Akihabara Radio Kaikan offers anime and character-related goods, while Akihabara Radio Centre sells amateur radio and electronic equipment",
+  "claim": "GO TOKYO: Radio Kaikan and Radio Centre",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "Akihabara Radio Kaikan offers anime and character-related goods, while Akihabara Radio Centre sells amateur radio and electronic equipment"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_games",
+  "text": "at Tokyo Leisure Land you can play a variety of games, and professional players of the BEMANI PRO LEAGUE, which combines e-sports and music, are frequent visitors",
+  "claim": "GO TOKYO: Tokyo Leisure Land",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "At Tokyo Leisure Land, you can play a variety of games",
+   "BEMANI PRO LEAGUE"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_gacha",
+  "text": "Akihabara Gachapon Hall is a popular capsule toy specialty store with toys of movie and anime characters",
+  "claim": "GO TOKYO: Gachapon Hall",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "Akihabara Gachapon Hall, a popular capsule toy specialty store"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_idol",
+  "text": "the AKB48 Theatre is the birthplace of the pop group AKB48, and fans still flock to the area hoping for a glimpse of a member",
+  "claim": "GO TOKYO: AKB48 Theatre",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "The AKB48 Theatre is the birthplace of one of the most popular musical groups of recent times, AKB48"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ak_cosplay",
+  "text": "the streets can become crowded on weekends if groups of cosplayers arrive, and costume and photo studios let you join in",
+  "claim": "GO TOKYO: weekend cosplayers",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Akihabara",
+  "source_url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+  "must_contain": [
+   "The streets can become crowded on weekends if groups of cosplayers arrive",
+   "costume and photo studios"
+  ],
+  "topics": [
+   "akihabara-and-anime-pop-culture-guide-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_as_access",
+  "text": "from Haneda Airport Asakusa is 50 minutes by train and from Narita Airport one hour 25 minutes, from Shinjuku Station 35 minutes by changing at Kanda to the Ginza Line, and from Tokyo Station 20 minutes by the same change",
+  "claim": "GO TOKYO: Asakusa access times",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Asakusa",
+  "source_url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html",
+  "must_contain": [
+   "From Haneda Airport: 50 minutes by train",
+   "From Narita Airport: one hour 25 minutes by train",
+   "Travel time: 35 minutes",
+   "Travel time: 20 minutes"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_as_waterbus",
+  "text": "the Hotaluna waterbus pier is a three-minute walk from Asakusa Station, with trips to Hinode Pier, Odaiba Marine Park and Toyosu",
+  "claim": "GO TOKYO: Hotaluna waterbus",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Asakusa",
+  "source_url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html",
+  "must_contain": [
+   "just a three-minute walk from Asakusa Station",
+   "Hinode Pier",
+   "Odaiba Marine Park"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_as_theatre",
+  "text": "beside Sensoji there is the retro theme park Asakusa Hanayashiki and the traditional arts theatre Asakusa Engei Hall, whose rakugo shows have no English",
+  "claim": "GO TOKYO: Hanayashiki and Engei Hall",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Asakusa",
+  "source_url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html",
+  "must_contain": [
+   "retro theme park of Asakusa Hanayashiki",
+   "No English is available"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_as_kappabashi",
+  "text": "Kappabashi Kitchenware Town sells professional-level kitchen utensils and surprisingly realistic plastic food models",
+  "claim": "GO TOKYO: Kappabashi",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Asakusa",
+  "source_url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html",
+  "must_contain": [
+   "Kappabashi Kitchenware Town",
+   "surprisingly realistic plastic food models"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_as_rokku",
+  "text": "Rokku Broadway is a street 300 metres long and 12 metres wide, once the most popular theatre district in Japan, now with restaurants and theatres",
+  "claim": "GO TOKYO: Rokku Broadway",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Asakusa",
+  "source_url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html",
+  "must_contain": [
+   "300- meter- long, 12- meter- wide street",
+   "once the most popular theater district in Japan"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ue_access",
+  "text": "from Haneda Airport Ueno is around 50 minutes by train and from Narita Airport around one hour 20 minutes, from Shinjuku Station 24 minutes on the JR Yamanote Line, and from Tokyo Station eight minutes",
+  "claim": "GO TOKYO: Ueno access times",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Ueno",
+  "source_url": "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html",
+  "must_contain": [
+   "From Haneda Airport: Around 50 minutes by train",
+   "From Narita Airport: Around one hour and 20 minutes by train",
+   "From Shinjuku Station: 24 minutes on the JR Yamanote Line to Ueno Station",
+   "From Tokyo Station: Eight minutes on the JR Yamanote Line to Ueno Station"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ue_zoo",
+  "text": "Ueno Zoo takes a good half a day to explore, with around 2,500 animals from 300 species, and its main gate is a five-minute walk from the JR Ueno Station park entrance",
+  "claim": "GO TOKYO: Ueno Zoo",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Ueno",
+  "source_url": "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html",
+  "must_contain": [
+   "it will take you a good half a day to explore",
+   "around 2,500 animals from 300 different species",
+   "only a five-minute walk from the JR Ueno Station Park Entrance"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ue_ameyoko",
+  "text": "Ameyoko began as a post-war black market selling products from the United States, and the commercial street is 500 metres long and often crowded",
+  "claim": "GO TOKYO: Ameyoko",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Ueno",
+  "source_url": "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html",
+  "must_contain": [
+   "Ameyoko originated as a post-war black-market selling products from the United States",
+   "500-meter long commercial street"
+  ],
+  "topics": [
+   "tokyo-downtown-shopping-ameyoko-nakamise-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hj_access",
+  "text": "from Haneda Airport Harajuku is 50 minutes by train and from Narita Airport one hour 40 minutes, from Shinjuku Station four minutes on the JR Yamanote Line, and from Tokyo Station 26 minutes",
+  "claim": "GO TOKYO: Harajuku access times",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Harajuku",
+  "source_url": "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
+  "must_contain": [
+   "From Haneda Airport: 50 minutes by train to Harajuku Station",
+   "From Narita Airport: One hour 40 minutes by train to Harajuku Station",
+   "From Shinjuku Station: Four minutes on the JR Yamanote Line to Harajuku Station",
+   "From Tokyo Station: 26 minutes on the JR Yamanote Line to Harajuku Station"
+  ],
+  "topics": [
+   "meiji-jingu-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hj_walk",
+  "text": "it takes around 10 minutes to walk from Harajuku Station to Aoyama or Omotesando and 20 minutes to the Shibuya area",
+  "claim": "GO TOKYO: walks from Harajuku",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Harajuku",
+  "source_url": "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
+  "must_contain": [
+   "It takes around 10 minutes to walk from Harajuku Station to Aoyama or Omotesando and 20 minutes to the Shibuya area"
+  ],
+  "topics": [
+   "meiji-jingu-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hj_intro",
+  "text": "many people get off the train at Harajuku Station to visit Yoyogi Park, Meiji Shrine and Omotesando, a boulevard of luxury brands",
+  "claim": "GO TOKYO: why people stop at Harajuku",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Harajuku",
+  "source_url": "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
+  "must_contain": [
+   "Many people get off the train at Harajuku Station to visit such popular spots as Yoyogi Park, Meiji Shrine and Omotesando"
+  ],
+  "topics": [
+   "meiji-jingu-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hj_oldest",
+  "text": "Harajuku has Tokyo's oldest wooden station building",
+  "claim": "GO TOKYO: Harajuku Station building",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Harajuku",
+  "source_url": "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
+  "must_contain": [
+   "oldest wooden station building"
+  ],
+  "topics": [
+   "meiji-jingu-guide"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]
