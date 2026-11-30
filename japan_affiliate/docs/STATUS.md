@@ -393,3 +393,10 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - japan-weather-by-season: 台風の定義の追記と、節「Reading the rain words in a Japanese forecast」（やや強い／強い／激しい／非常に激しい／猛烈な雨の1時間雨量と影響。傘が役に立たなくなる目安）。Last reviewed 追加。
 - 新規ファクト14件（jmt_* 8、jmr_* 6）。日本語原文を must_contain にし、英語本文は原文の範囲に限った言い換え。使った出典: www.jma.go.jp/jma/kishou/know/typhoon/1-1.html・1-3.html、www.jma.go.jp/jma/kishou/know/yougo_hp/amehyo.html（www.jma.go.jp の日本語ページは届く。data.jma.go.jp は届かない）。
 
+## 2026-11-30 バッチ6（Nankai ラピート、JR-West はるか、成田のロッカー）
+- デプロイ確認: 4f05a36 は成功（#180）。
+- which-airport-to-fly-into-japan: 関西空港の節に「Two railways from Kansai Airport」。Nankai ラピート（なんば直通、252席中54席がスーパーシート、手荷物スペース、発売は1か月前から）と JR-West はるか（天王寺・大阪・新大阪・京都）を表で比較。所要は JNTO（京都駅まで75分など）と大阪観光局（市内まで約40〜60分、変動）の差を併記。FAQ1問、Last reviewed 更新。
+- coin-lockers-and-luggage-storage-japan: 成田空港の節「A closer look at Narita」（料金は日額・時間制、日額は使用開始から零時まで、連続使用は最大8日、支払い方法、当日ホテル配送は第3ターミナルを除く）。JNTOの「空港ではより長く預けられる」を、成田の実際の上限で具体化。FAQ1問、Last reviewed 追加。
+- 新規ファクト5件（nk_rapit_* 4、jw_haruka）。ラピートは日本語原文を must_contain にし、英語本文は原文の範囲の言い換え。成田のロッカー5ファクトは再利用（11/22に検証済み）。
+- ツール: default_fetch のリトライ対象に、一時的なリダイレクトのループ（HTTP 301の "infinite loop"）を追加（JR-West のページで時々出る）。通常の301は即エラーのまま。単体で確認済み。
+

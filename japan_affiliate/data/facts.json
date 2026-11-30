@@ -33747,5 +33747,78 @@
    "japan-weather-by-season"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_rapit_route",
+  "text": "the Limited Express Rapi:t runs on the Nankai Line between Namba and Kansai Airport",
+  "claim": "Nankai: Rapi:t route",
+  "source_name": "Nankai Electric Railway: Limited Express Rapi:t (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/rapit.html",
+  "must_contain": [
+   "運行区間 南海線 なんば～関西空港"
+  ],
+  "topics": [
+   "which-airport-to-fly-into-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_rapit_direct",
+  "text": "the Rapi:t runs directly between Nankai Namba Station and Kansai Airport Station, at up to 120 km/h",
+  "claim": "Nankai: Rapi:t direct",
+  "source_name": "Nankai Electric Railway: Limited Express Rapi:t (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/rapit.html",
+  "must_contain": [
+   "南海なんば駅と関西空港駅の間をダイレクトに運行",
+   "最高時速120km/h"
+  ],
+  "topics": [
+   "which-airport-to-fly-into-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_rapit_seats",
+  "text": "the Rapi:t has 252 seats, 54 of them Super Seats, and it has hat racks for carry-on luggage",
+  "claim": "Nankai: Rapi:t seats and luggage",
+  "source_name": "Nankai Electric Railway: Limited Express Rapi:t (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/rapit.html",
+  "must_contain": [
+   "全座席252席中54席は、スーパーシートを採用",
+   "車内持込用手荷物スペース"
+  ],
+  "topics": [
+   "which-airport-to-fly-into-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "nk_rapit_buy",
+  "text": "Rapi:t express tickets go on sale one month in advance, and if seats remain on the day they can also be bought at the express-ticket vending machines",
+  "claim": "Nankai: Rapi:t tickets",
+  "source_name": "Nankai Electric Railway: Limited Express Rapi:t (Japanese)",
+  "source_url": "https://www.nankai.co.jp/traffic/express/rapit.html",
+  "must_contain": [
+   "1か月前から発売いたします",
+   "当日空席がある場合は、特急券自動販売機でもお買い求めいただけます"
+  ],
+  "topics": [
+   "which-airport-to-fly-into-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "jw_haruka",
+  "text": "JR-West lists the HARUKA one-way ticket as a direct service from Kansai Airport to Tennoji, Osaka, Shin-Osaka and Kyoto",
+  "claim": "JR-West: HARUKA destinations",
+  "source_name": "JR-West: Kansai WIDE Area Pass (HARUKA one-way ticket)",
+  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_wide/",
+  "must_contain": [
+   "Direct service from Kansai-airport to Tennoji, Osaka, Shin-Osaka, and Kyoto"
+  ],
+  "topics": [
+   "which-airport-to-fly-into-japan"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

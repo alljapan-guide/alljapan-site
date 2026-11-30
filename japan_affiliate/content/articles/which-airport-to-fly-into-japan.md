@@ -3,7 +3,7 @@ title: Which Airport to Fly Into: Narita, Haneda or Kansai
 slug: which-airport-to-fly-into-japan
 description: How to choose between Narita, Haneda and Kansai International for your first trip to Japan, using the Japan National Tourism Organization's airport guides.
 date: 2026-10-25
-updated: 2026-11-27
+updated: 2026-11-30
 cluster: planning
 affiliates: trip_airport_transfer | trip_kix_car | booking | esim | trip_trains | trip_trains_osaka | trip_esim
 image_queries: Narita Airport terminal 1 departure hall | Kansai International Airport | Narita Express train | Tokyo Monorail Haneda Airport
@@ -45,6 +45,21 @@ items: Narita=An hour-long express train ride from Tokyo, serving most global de
 ## Kansai International
 
 JNTO notes that {{fact:a_kix}}. It also says that {{fact:a_kix_times}}. Finally it points out that {{fact:a_no_tokyo}}.
+
+### Two railways from Kansai Airport
+
+JNTO gives one figure for each destination. The two railways that serve the airport add what each one is for. Nankai Railway's page is in Japanese, so its points are paraphrases.
+
+| Railway | Where it goes | Booking |
+|---|---|---|
+| Nankai Rapi:t | Nankai says that {{fact:nk_rapit_route}}, and that {{fact:nk_rapit_direct}} | Nankai says that {{fact:nk_rapit_buy}} |
+| JR-West HARUKA | JR-West says that {{fact:jw_haruka}} | See the JR-West page for the booking rules |
+
+On the train itself, Nankai says that {{fact:nk_rapit_seats}}.
+
+The times also differ by source. JNTO gives {{fact:a_kix_times}}. The Osaka tourism bureau puts the trip into the city at a range, saying that {{fact:oif_kix}}.
+
+Our view: choose by hotel, not by speed. If you are staying in Namba or the south of Osaka, the Nankai train takes you there directly. If you are going to Kyoto or to Shin-Osaka for the bullet train, JR-West's HARUKA is the one that lists those stops.
 
 Our view: if your plan centres on Kyoto, Osaka and Nara, flying into Kansai can save you a long train ride on the first day. Our [Kyoto accommodation guide](where-to-stay-in-kyoto.html) and [Nara day trip guide](nara-day-trip-from-kyoto-osaka.html) show how to build the western half of a trip.
 
@@ -88,7 +103,7 @@ For mobile data on arrival, you can compare Japan eSIM and SIM options on {{aff:
 
 Once you know the airport, our guide explains the way into the city: [Narita and Haneda Airport to Tokyo: train, bus or taxi](narita-and-haneda-airport-to-tokyo-how-to-get-to-the-city.html).
 
-Last reviewed on 27 November 2026 against the JNTO and Narita International Airport pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO, Narita International Airport, Nankai, JR-West and Osaka tourism bureau pages cited in this guide.
 
 ## FAQ
 
@@ -111,3 +126,7 @@ JNTO says it is also possible to reach Japan by sea, with ferries between cities
 ### How do I choose between airports?
 
 JNTO advises researching the airports that will offer you your most convenient path into Japan. Compare fares, transfer times and your first city.
+
+### Which train should I take from Kansai Airport?
+
+Nankai's Rapi:t goes directly to Namba, and JR-West lists its HARUKA as a direct service to Tennoji, Osaka, Shin-Osaka and Kyoto, so pick the one that serves your hotel's area.

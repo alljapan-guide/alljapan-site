@@ -3,7 +3,7 @@ title: Coin Lockers and Luggage Storage in Japan: Where to Leave Your Bags
 slug: coin-lockers-and-luggage-storage-japan
 description: Where to leave luggage in Japan: coin locker sizes and costs, IC card payment, left luggage, ecbo cloak and airport storage, based on JNTO guidance.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 cluster: planning
 affiliates: trip_hotels | trip_esim
 image_queries: coin locker Japan station | Kintetsu Tomio station FamilyMart
@@ -52,6 +52,18 @@ Our view: this kind of service is useful when the big stations are full, and it 
 
 For airports, JNTO says that {{fact:hfx_airport_store}}.
 
+### A closer look at Narita
+
+JNTO describes airport storage in general terms. Narita's own page gives the rules for its coin lockers, and they show where a locker can surprise you. JNTO says that lockers at airports like Narita can hold luggage for longer than station lockers. The airport states the actual limit and the way the day is counted:
+
+- **Two ways to pay for space.** The airport says that {{fact:nrt_locker_pricing}}.
+- **How a day is counted.** For the daily rate, {{fact:nrt_locker_midnight}}.
+- **The limit.** {{fact:nrt_locker_max}}.
+- **How you pay.** The airport says that {{fact:nrt_locker_pay}}.
+- **If you would rather not carry it.** The airport says that {{fact:nrt_hotel_sameday}}.
+
+Our view: the midnight rule matters for a late flight. A locker that you open at night can start a second day only a few hours later, so check how the day is counted before you pick the daily rate.
+
 Our view: if you have a long layover or a late flight on your last day, airport storage can be easier than a city locker. Our [airport guide](which-airport-to-fly-into-japan.html) compares the main airports.
 
 ## Which one should you choose?
@@ -74,6 +86,8 @@ Our view: storage works best when you plan the day around it. Leave the bags, se
 
 {{pick|For a day in a city, use a coin locker for small bags and staffed storage for large ones, check the opening hours, and plan a second option in case the lockers are full. This is our view, built on the JNTO guidance.}}
 
+Last reviewed on 30 November 2026 against the JNTO and Narita International Airport pages cited in this guide.
+
 ## FAQ
 
 ### Are there coin lockers in Japanese train stations?
@@ -95,3 +109,7 @@ JNTO says to use a luggage storage service for odd-sized luggage, and that airpo
 ### What if the lockers are full?
 
 JNTO warns that lockers in very busy locations fill up very quickly, so research where else to store your bags before you go.
+
+### How long can I keep a bag in a Narita locker?
+
+Narita says continuous use is limited to 8 days for the small, medium and large lockers, and that for daily-rate lockers a day runs from the start of use until midnight.

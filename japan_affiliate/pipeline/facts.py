@@ -70,7 +70,7 @@ def _text(raw):
 
 def default_fetch(url, tries=3, forbidden_retries=4):
     """GET a public page as text. Retries transient network errors; a 4xx (blocked or gone) is not retried,
-    except 403, which some sites (for example JR-West) return intermittently: retry it with a growing pause."""
+    except 403 and redirect loops, which some sites (for example JR-West) return intermittently: retry with a growing pause."""
     import time
     import urllib.error
     req = urllib.request.Request(url, headers={
@@ -83,7 +83,8 @@ def default_fetch(url, tries=3, forbidden_retries=4):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
-            if e.code == 403 and forbidden_left > 0:
+            transient = e.code == 403 or (e.code in (301, 302, 303, 307, 308) and "infinite loop" in str(e))
+            if transient and forbidden_left > 0:
                 forbidden_left -= 1
                 time.sleep(6 * (forbidden_retries - forbidden_left))
                 continue
