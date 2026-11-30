@@ -34607,5 +34607,239 @@
    "what-to-do-if-you-get-sick-in-japan"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_cards",
+  "text": "major credit cards such as American Express, Visa, Mastercard, Diners Club and JCB are accepted at many stores and facilities, but some independent shops may not accept cards, so bring cash as well",
+  "claim": "GO TOKYO: cards and cash",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "are accepted at many stores and facilities",
+   "some independent shops and establishments may not accept credit cards, so make sure to bring cash as well"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_cash",
+  "text": "Tokyo is still a relatively cash-based city: plenty of places accept credit cards, but you should not expect that everyone will",
+  "claim": "GO TOKYO: a cash-based city",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "Tokyo is still a relatively cash-based city",
+   "do not expect that everyone will"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_tip",
+  "text": "tipping is not practised in Japan, but some establishments may add a service charge",
+  "claim": "GO TOKYO: tipping",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "tipping is not practiced, but some establishments may add a service charge"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_ic",
+  "text": "the same IC cards, Suica and PASMO among them, that pay for public transport can also be used at a variety of shops, including major convenience stores",
+  "claim": "GO TOKYO: IC cards in shops",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "can also be used at a variety of shops, including major convenience stores"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_exchange",
+  "text": "both Narita and Haneda airports and most big neighbourhoods in central Tokyo have currency exchange stations that accept dozens of global currencies, and your hotel might also offer exchange",
+  "claim": "GO TOKYO: currency exchange",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "have currency exchange stations that accept dozens of global currencies",
+   "Your hotel might also offer currency exchange services"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_atm",
+  "text": "most major Japanese banks now accept international cards at their ATMs, as do the Japan Post Bank ATMs in post offices, and Seven Bank ATMs also accept a wide variety of international cards",
+  "claim": "GO TOKYO: ATMs",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "Most major Japanese banks now accept international cards at their ATMs, as do the Japan Post Bank ATMs found in post offices",
+   "Seven Bank ATMs also accept a wide variety of international cards"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_mo_seven",
+  "text": "Seven Bank ATMs can be found on practically every city block, inside 7-Eleven convenience stores",
+  "claim": "GO TOKYO: Seven Bank ATMs",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Using and Exchanging Money in Japan",
+  "source_url": "https://www.gotokyo.org/en/plan/money/index.html",
+  "must_contain": [
+   "They can be found on practically every city block, inside 7-Eleven convenience stores"
+  ],
+  "topics": [
+   "cash-cards-and-cashless-payments-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_stations",
+  "text": "most train stations have elevators, wheelchair-accessible toilets and tactile paving, and trains have spaces set aside for wheelchair users and people with strollers",
+  "claim": "GO TOKYO: station accessibility",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "Most train stations have elevators, wheelchair-accessible toilets, and tactile paving",
+   "spaces set aside for wheelchair users and people with strollers"
+  ],
+  "topics": [
+   "accessible-travel-in-japan-wheelchair-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_rush",
+  "text": "station staff can often help wheelchair users with ramps and platform access, but it is best to avoid rush hour, 07:30 to 09:00 and 17:30 to 19:30",
+  "claim": "GO TOKYO: staff help and rush hour",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "Station staff can often assist wheelchair users with ramps and platform access",
+   "avoid rush hour (07:30-09:00, and 17:30-19:30)"
+  ],
+  "topics": [
+   "accessible-travel-in-japan-wheelchair-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_daredemo",
+  "text": "Daredemo Tokyo provides accessibility information about public transport, tourist attractions, accommodation and other facilities",
+  "claim": "GO TOKYO: Daredemo Tokyo",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "Daredemo Tokyo provides accessibility information about public transportation, tourist attractions, accommodations, and other facilities"
+  ],
+  "topics": [
+   "accessible-travel-in-japan-wheelchair-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_ud",
+  "text": "non-step buses and universal design taxis are available at taxi stands at airports, major train stations and popular tourist attractions, and the taxis can be arranged by hotel staff",
+  "claim": "GO TOKYO: UD taxis",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "Non-step buses and universal design (UD) taxis are available at taxi stands at airports, major train stations, and popular tourist attractions in Tokyo",
+   "arranged by hotel staff"
+  ],
+  "topics": [
+   "accessible-travel-in-japan-wheelchair-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_wheelchair",
+  "text": "wheelchair rental is available at some stations, art museums and tourist attractions, and a delivery service brings wheelchairs to airports and hotels and lets you return them before you go home",
+  "claim": "GO TOKYO: wheelchair rental",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "wheelchair rental services are available",
+   "offers wheelchair delivery services to locations of your choice, including airports and hotels",
+   "You can return the rented wheelchairs before returning to your home country"
+  ],
+  "topics": [
+   "accessible-travel-in-japan-wheelchair-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_kids_rest",
+  "text": "Tokyo can be overwhelming and exhausting with very small children, so schedule plenty of time to rest, and jet lag can be particularly tough on young kids",
+  "claim": "GO TOKYO: resting with small children",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "important to schedule plenty of time to rest",
+   "Jet lag can be particularly tough on young kids"
+  ],
+  "topics": [
+   "traveling-to-japan-with-children"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_kids_seat",
+  "text": "with very young children you can use the designated priority seating on trains",
+  "claim": "GO TOKYO: priority seating",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "make use of the designated priority seating on trains"
+  ],
+  "topics": [
+   "traveling-to-japan-with-children"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_kids_wc",
+  "text": "most stations have bathrooms with plenty of space and diaper changing tables, and sometimes hot water for formula milk",
+  "claim": "GO TOKYO: bathrooms and diaper changing",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "Most stations will have bathrooms with plenty of space and diaper changing tables, and sometimes you can even find hot water to use for formula milk"
+  ],
+  "topics": [
+   "traveling-to-japan-with-children"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac2_kids_stroller",
+  "text": "large commercial facilities often have stroller rentals and designated play zones for young children",
+  "claim": "GO TOKYO: strollers and play zones",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo Accessibility Guide",
+  "source_url": "https://www.gotokyo.org/en/plan/accessibility/index.html",
+  "must_contain": [
+   "stroller rentals, as well as designated play zones for young children"
+  ],
+  "topics": [
+   "traveling-to-japan-with-children"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

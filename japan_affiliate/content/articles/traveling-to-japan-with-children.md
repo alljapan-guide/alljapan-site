@@ -3,7 +3,7 @@ title: Traveling to Japan with Children: Strollers, Trains, Food and Tips
 slug: traveling-to-japan-with-children
 description: Is Japan good for kids? JNTO's family tips: nursing rooms, strollers on trains, family restaurants, ryokan bedding, car seats and plans outside the cities.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 cluster: planning
 affiliates: trip_things | trip_hotels | klook | booking
 image_queries: koinobori carp streamers Japan | child kimono Shichi-go-san Japan | Gusto family restaurant Japan | Shinkansen Tokyo Station platform
@@ -62,6 +62,17 @@ JNTO is honest about the limits: {{fact:kf_infra}}. A car seat is available if y
 
 For a traditional inn, JNTO advises that {{fact:kf_ryokan}}. It adds that {{fact:kf_futon}}. Our [ryokan guide](how-to-stay-at-a-ryokan-in-japan.html) explains how a stay works, and you can compare hotels on {{aff:trip_hotels|Trip.com}} or {{aff:booking|Booking.com}}.
 
+## In Tokyo: what the city's bureau adds
+
+JNTO covers Japan in general. The Tokyo Convention & Visitors Bureau, in its accessibility and family guide, adds what you will meet in the capital.
+
+- **Pace.** It says that {{fact:gt_ac2_kids_rest}}.
+- **On the train.** For small children, {{fact:gt_ac2_kids_seat}}.
+- **Station toilets.** It says that {{fact:gt_ac2_kids_wc}}.
+- **Shopping centres.** It adds that {{fact:gt_ac2_kids_stroller}}.
+
+Our view: the first of these is the one to plan around. After a long flight, schedule a rest after each activity rather than at the end of the day.
+
 ## Crowds and timing
 
 On crowds, JNTO says that {{fact:kf_rush}}. Our view: plan your biggest sight for a weekday morning, and leave the late afternoon free for a park or a meal.
@@ -79,6 +90,8 @@ For ideas, look at our [Tokyo guide](tokyo-things-to-do-first-time.html) and our
 For stations, taxis and hotels that suit strollers and reduced mobility, our [accessible travel guide](accessible-travel-in-japan-wheelchair-guide.html) has a decision table and a stage-by-stage checklist.
 
 For a trip with an aquarium and a zoo, see our [northern Okinawa itinerary](okinawa-churaumi-yanbaru-3-day-itinerary.html), which also shows the bus and car legs.
+
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
 
 ## FAQ
 
@@ -101,3 +114,7 @@ JNTO says baby food is easy to find at most convenience stores.
 ### Are child car seats available?
 
 JNTO says rental car companies often offer child seats as an optional extra, so request one when you book.
+
+### Are there baby-care facilities at Tokyo stations?
+
+GO TOKYO says most stations have bathrooms with plenty of space and diaper changing tables, sometimes with hot water for formula milk, and that large commercial facilities often have stroller rentals and play zones.

@@ -3,7 +3,7 @@ title: Accessible Travel in Japan: Wheelchair, Trains, Taxis and Hotels
 slug: accessible-travel-in-japan-wheelchair-guide
 description: Accessible travel in Japan per JNTO: station accessibility, asking staff for help, taxi limits, hotels, wheelchair rental and where to check details.
 date: 2026-11-12
-updated: 2026-11-17
+updated: 2026-11-30
 cluster: planning
 affiliates: trip_hotels | insurance | trip_things
 image_queries: tactile paving yellow blocks Japan | Tokyo station platform elevator | Toei bus Tokyo | Yokohama Minato Mirai waterfront
@@ -64,6 +64,18 @@ JNTO says that {{fact:da_places}}. Our [Yokohama day trip](yokohama-day-trip-fro
 
 {{pick|For a first accessible trip, our editorial pick is to base yourself in Tokyo or Yokohama, check the stations on your route, book hotel details by email and arrange taxi transfers in advance. This is our view, built on the JNTO pages.}}
 
+## What Tokyo's tourist bureau adds
+
+The two JNTO pages set the baseline for Japan. The Tokyo Convention & Visitors Bureau has an accessibility guide for its own city, with specifics for stations, taxis and rentals.
+
+- **Stations.** The bureau says that {{fact:gt_ac2_stations}}.
+- **Help and timing.** It adds that {{fact:gt_ac2_rush}}.
+- **Information site.** For planning, {{fact:gt_ac2_daredemo}}.
+- **Taxis and buses.** The bureau says that {{fact:gt_ac2_ud}}.
+- **Wheelchair rental.** It says that {{fact:gt_ac2_wheelchair}}.
+
+Our view: the rush-hour times are the most useful number here. Build the first days around them, and use the delivery service if you do not want to bring your own chair on the plane.
+
 ## Decision table: what to plan for your situation
 
 Our view: this table is our own shortcut, built on the two JNTO pages. Accessibility changes by place and by day, so confirm each point with the operator or venue.
@@ -77,7 +89,7 @@ Our view: this table is our own shortcut, built on the two JNTO pages. Accessibi
 | You cannot hear or speak | Use the writing-based communication service JNTO mentions | A service lets people communicate by means of writing |
 | You plan to drive | Check the driver sign or sticker rules for your condition | Driver signs exist, and a sticker may be required depending on the condition |
 
-Last reviewed on 17 November 2026 against the two JNTO pages cited in this guide.
+Last reviewed on 30 November 2026 against the two JNTO pages and the GO TOKYO accessibility guide cited in this guide.
 
 ## A checklist by stage of the trip
 
@@ -136,3 +148,7 @@ JNTO says there is a service that lets people who cannot hear or speak communica
 ### Do I need a sticker on the car if I drive with a disability?
 
 JNTO says there are driver signs for people with disabilities, and it may be required to put a sticker on the vehicle depending on the condition. Check the rules for your own situation before you drive.
+
+### Is there wheelchair rental in Tokyo?
+
+GO TOKYO says wheelchair rental is available at some stations, art museums and attractions, and that a delivery service brings wheelchairs to airports and hotels and lets you return them before you leave.

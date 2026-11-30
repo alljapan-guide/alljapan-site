@@ -3,7 +3,7 @@ title: Cash, Cards and Cashless Payments in Japan: What Works Where
 slug: cash-cards-and-cashless-payments-in-japan
 description: How to pay in Japan, using JNTO pages: where cards work, when cash is needed, which phone payments work, how ATMs and IC cards fit, and a backup plan.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 cluster: planning
 affiliates: trip_esim | trip_hotels | trip_trains
 image_queries: Japanese yen banknotes and coins | contactless payment terminal Japan | Seven Bank ATM Japan
@@ -56,6 +56,21 @@ JNTO says that {{fact:cc_atm}}. Our view: withdraw cash soon after you arrive, w
 
 {{photo:3|Seven Bank ATMs inside a branch in Japan}}
 
+## What Tokyo's tourist bureau adds on cash and exchange
+
+JNTO tells you to bring both cash and a card. The Tokyo Convention & Visitors Bureau, on its money page, gives the same advice in a more specific form and answers the questions that follow.
+
+| Your question | What the bureau says |
+|---|---|
+| Will my card work everywhere? | The bureau says that {{fact:gt_mo_cards}}, and that {{fact:gt_mo_cash}} |
+| Do I tip? | The bureau says that {{fact:gt_mo_tip}} |
+| Where do I change money? | The bureau says that {{fact:gt_mo_exchange}} |
+| Where do I get cash from my own account? | The bureau says that {{fact:gt_mo_atm}} |
+| Which ATM is easiest to find? | The bureau says that {{fact:gt_mo_seven}} |
+| Can my transit card pay in shops? | The bureau says that {{fact:gt_mo_ic}} |
+
+Our view: the bureau and JNTO agree, so treat "both" as the rule. The bureau's table of options also shows that you have fallbacks on arrival: an exchange desk at the airport, and an ATM in a convenience store, so a missing card or a short wallet is fixable.
+
 ## IC cards: the cash alternative for transport and small shops
 
 JNTO treats IC travel cards as part of the cashless picture. It says that {{fact:cl_ic_nat}}. For visitors, it describes a tourist version: {{fact:cl_ic_tourist}}.
@@ -81,6 +96,8 @@ For a city trip, take a card for hotels, department stores and restaurants, an I
 
 For small local shops, see our [shotengai souvenir guide](shotengai-souvenir-shopping.html), and for medical costs abroad, see whether [a credit card is enough for travel insurance](is-credit-card-travel-insurance-enough-for-japan.html).
 
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+
 ## FAQ
 
 ### Do I need cash in Japan?
@@ -102,3 +119,7 @@ JNTO says you can withdraw cash at ATMs in Japan Post Bank and in Seven Bank.
 ### Can I buy an IC card with a credit card?
 
 JNTO says that only cash can be used when purchasing from a ticket vending machine. It does not say which payment methods a station counter accepts, so ask the staff.
+
+### Do I need to tip in Japan?
+
+GO TOKYO says tipping is not practised, though some establishments add a service charge.

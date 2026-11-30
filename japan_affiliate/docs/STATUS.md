@@ -424,3 +424,11 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト13件（gt_au_* 6、gt_hs_* 7）。使った出典: gotokyo.org の story/guide/autumn-leaves-forecast、plan/health-safety。
 - 年次の情報（開花予想日、その年の日程）は書いていない。
 
+## 2026-11-30 バッチ10（GO TOKYO の plan ページ：お金、バリアフリー・子連れ）
+- デプロイ確認: 4d11f9e は成功（#184）。GO TOKYO の /en/plan/ 配下に、お金、バリアフリー、荷物、Wi-Fi、アプリ、天気、visa・入国、空港アクセス、祝日、責任ある旅行、IC カードなどの一般情報ページがある（東京以外の記事にも使える）。/en/see-and-do/ と /en/story/guide/ には、温泉・銭湯、宿坊、祭り、工芸、ミシュラン、コンフォートフード、ベストシーズンなどがある。
+- cash-cards-and-cashless-payments-in-japan: 節「What Tokyo's tourist bureau adds on cash and exchange」（カードが使えない店もある、東京は比較的現金社会、チップは不要でサービス料の店はある、両替所、銀行ATM、セブン銀行、IC カードが使える店）。金額（紙幣の種類、為替、持ち歩く額）は書いていない。FAQ1問、Last reviewed 追加。
+- accessible-travel-in-japan-wheelchair-guide: 節「What Tokyo's tourist bureau adds」（駅のエレベーター・トイレ・点字ブロック、ラッシュの時間帯の目安と駅員の補助、Daredemo Tokyo、UDタクシー、車椅子の貸出と空港・ホテルへの配送）。FAQ1問、Last reviewed 更新。
+- traveling-to-japan-with-children: 節「In Tokyo: what the city's bureau adds」（休憩を入れる、優先席、駅のトイレのおむつ交換台、ベビーカー貸出と遊び場）。FAQ1問、Last reviewed 追加。
+- 新規ファクト16件（gt_mo_* 7、gt_ac2_* 9）。使った出典: gotokyo.org の plan/money、plan/accessibility。
+- 次候補: plan/luggage-storage（コインロッカー系の記事）、plan/wifi-connectivity（eSIM）、plan/visa-immigration、plan/airport-access（成田・羽田の記事）、plan/getting-around/ic-card（IC カードの記事）、see-and-do/onsen-and-bathhouses、story/guide/hot-springs-in-tokyo、story/guide/shukubo-in-tokyo。
+
