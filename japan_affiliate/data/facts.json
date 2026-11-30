@@ -34415,5 +34415,197 @@
    "where-to-stay-in-tokyo"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_au_peak",
+  "text": "Tokyo's autumn leaves usually peak from mid-November to early December, while mountain areas such as Okutama and Mt. Takao turn earlier, from late October to mid-November",
+  "claim": "GO TOKYO: Tokyo autumn leaf timing",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Autumn leaves in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/autumn-leaves-forecast/index.html",
+  "must_contain": [
+   "usually peak from mid-November to early December",
+   "Mountain areas such as Okutama and Mt. Takao turn earlier, from late October to mid-November"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_au_shift",
+  "text": "the timing shifts by a week or two each year with temperature",
+  "claim": "GO TOKYO: timing shifts",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Autumn leaves in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/autumn-leaves-forecast/index.html",
+  "must_contain": [
+   "Timing shifts a week or two each year with temperature"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_au_crowds",
+  "text": "weekends and holidays are particularly crowded, so it is worth visiting on weekdays and in the morning",
+  "claim": "GO TOKYO: autumn crowds",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Autumn leaves in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/autumn-leaves-forecast/index.html",
+  "must_contain": [
+   "Weekends and holidays are particularly crowded",
+   "Consider scheduling your visits on weekdays and mornings to avoid the crowds"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_au_weather",
+  "text": "autumn weather in Tokyo ranges from mildly warm to chilly, so pack a sweater and scarf",
+  "claim": "GO TOKYO: autumn clothing",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Autumn leaves in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/autumn-leaves-forecast/index.html",
+  "must_contain": [
+   "Autumn weather ranges from mildly warm to chilly"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_au_gaien",
+  "text": "Meiji Jingu Gaien has a long avenue, Icho Namiki, lined with bright yellow ginkgo trees, and is one of the most popular fall photo spots in the city",
+  "claim": "GO TOKYO: Meiji Jingu Gaien",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Autumn leaves in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/autumn-leaves-forecast/index.html",
+  "must_contain": [
+   "Icho Namiki, lined with bright yellow ginkgo trees",
+   "one of the most popular fall photo spots in the city"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_au_gyoen",
+  "text": "Shinjuku Gyoen is a short ten-minute walk from Shinjuku Station, and drinking alcohol, smoking, using sports equipment and musical instruments in the garden are prohibited",
+  "claim": "GO TOKYO: Shinjuku Gyoen rules",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Autumn leaves in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/autumn-leaves-forecast/index.html",
+  "must_contain": [
+   "A short ten-minute walk from Shinjuku Station",
+   "Drinking alcohol, smoking cigarettes, using sports equipment and musical instruments in the garden are prohibited"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_numbers",
+  "text": "GO TOKYO lists Tokyo Metropolitan Medical Institution Information on 03-5285-8181 from 9:00 to 20:00, and the Japan Helpline on 0570-000-911 for 24-hour all-round emergency assistance",
+  "claim": "GO TOKYO: medical information and Japan Helpline",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "Tokyo Metropolitan Medical Institution Information 03-5285-8181 (9:00-20:00)",
+   "The Japan Helpline 0570-000-911 (24-hour all round emergency assistance)"
+  ],
+  "topics": [
+   "what-to-do-if-you-get-sick-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_navii",
+  "text": "the Medical Information Net (Navii), overseen by the Ministry of Health, Labour and Welfare, lets you search in several languages for medical facilities and pharmacies",
+  "claim": "GO TOKYO: Navii",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "Medical Information Net (Navii)",
+   "search in multiple languages for medical facilities and pharmacies"
+  ],
+  "topics": [
+   "what-to-do-if-you-get-sick-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_tmedsite",
+  "text": "the Tokyo Medical Information Site for Foreign Tourists and Residents helps non-Japanese speakers visit medical institutions if they become ill or injured, in English, Chinese and Korean",
+  "claim": "GO TOKYO: Tokyo medical information site",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "Tokyo Medical Information Site for Foreign Tourists and Residents",
+   "Available in English, Chinese, and Korean"
+  ],
+  "topics": [
+   "what-to-do-if-you-get-sick-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_app",
+  "text": "the Disaster Preparedness Tokyo app works in several languages and gives earthquake and weather information",
+  "claim": "GO TOKYO: Tokyo disaster app",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "Disaster Preparedness Tokyo App",
+   "This app works in multiple languages"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_kitakon",
+  "text": "KITAKON DX lets foreign travellers who have no place to go in a disaster search online for evacuation facilities and check in to them",
+  "claim": "GO TOKYO: KITAKON DX",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "KITAKON DX",
+   "search online for, and check in to, evacuation facilities"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_guide",
+  "text": "the Tokyo Disaster Action Guide and Map is a brochure for international visitors on how to act during a disaster",
+  "claim": "GO TOKYO: disaster action guide",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "TOKYO Disaster Action Guide &amp; Map",
+   "how to act during a disaster"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hs_water",
+  "text": "Tokyo's tap water is completely safe to drink",
+  "claim": "GO TOKYO: drinking water",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Useful Disaster & Emergency Information",
+  "source_url": "https://www.gotokyo.org/en/plan/health-safety/index.html",
+  "must_contain": [
+   "tap water is completely safe to drink"
+  ],
+  "topics": [
+   "what-to-do-if-you-get-sick-in-japan"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

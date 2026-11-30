@@ -3,7 +3,7 @@ title: Autumn Foliage Spots in Japan: Five JNTO Picks and How to Plan
 slug: autumn-foliage-spots-in-japan-guide
 description: Five autumn foliage spots from JNTO: Goshikinuma, Showa Kinen Park, Nara Park, Kiyomizu-dera and Ritsurin Garden, plus how to choose and plan.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 cluster: seasonal
 affiliates: trip_kyoto_hotels | trip_hotels | trip_things | klook
 image_queries: Goshikinuma Fukushima | Showa Kinen Park | Nara Park autumn leaves | Ritsurin Garden Takamatsu autumn
@@ -70,6 +70,18 @@ steps: How many days do you have in the region? | One spare half-day in Tokyo: S
 
 Our view: do not try to see all five in one trip. They are in four different regions, and the best plan is to pick the one that is on your route already.
 
+## If your trip includes Tokyo: what the city's bureau adds
+
+The five spots above are JNTO's picks. For Tokyo, the Tokyo Convention & Visitors Bureau, which runs GO TOKYO, gives its own timing and a few rules that change how you plan a day.
+
+**Timing.** The bureau says that {{fact:gt_au_peak}}. It adds that {{fact:gt_au_shift}}, so a date from last year is only a starting point.
+
+**Two city spots.** For ginkgo, the bureau says that {{fact:gt_au_gaien}}. For a garden, it says that {{fact:gt_au_gyoen}}.
+
+**Crowds and clothes.** The bureau says that {{fact:gt_au_crowds}}. On clothing, {{fact:gt_au_weather}}.
+
+Our view: the Shinjuku Gyoen rule matters for a picnic plan. If you wanted a bottle of wine under the maples, choose a different park. Our [cherry blossom guide](japan-cherry-blossom-guide.html) shows the same pattern for the spring season.
+
 ## Planning the trip
 
 For the season in general, our [weather by season guide](japan-weather-by-season.html) explains what to pack, and our [cherry blossom guide](japan-cherry-blossom-guide.html) covers the spring counterpart. If you are basing yourself in Kyoto, you can compare hotels on {{aff:trip_kyoto_hotels|Trip.com}}, and in Tokyo you can compare stays on {{aff:trip_hotels|Trip.com}}. For guided days, look at {{aff:trip_things|Trip.com things to do}} or {{aff:klook|Klook}}. Autumn is a busy season, so read the cancellation terms before you pay.
@@ -81,6 +93,8 @@ For the season in general, our [weather by season guide](japan-weather-by-season
 For a two-day plan built around the maples of Miyajima, see our [Hiroshima in autumn: a 2-day itinerary](hiroshima-autumn-2-day-itinerary.html).
 
 For beech forests and lakes in the Tohoku mountains, see our [Shirakami and Juniko itinerary](shirakami-juniko-tohoku-2-day-itinerary.html).
+
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
 
 ## FAQ
 
@@ -103,3 +117,7 @@ JNTO says the park houses Todaiji Temple, Kasuga Taisha Shrine, the Kofukuji Nat
 ### When is the best time to see the leaves?
 
 JNTO's page does not give dates, and the timing changes each year. Check the local tourism page for the current stage of the leaves.
+
+### When are the autumn leaves at their best in Tokyo?
+
+GO TOKYO says Tokyo's leaves usually peak from mid-November to early December, with mountain areas such as Okutama and Mt. Takao turning earlier, from late October to mid-November. The timing shifts by a week or two each year.

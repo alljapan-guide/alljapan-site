@@ -139,6 +139,8 @@ If you need help, there are several routes. JNTO says that {{fact:sfe_koban}}. I
 
 {{photo:2|A koban, a small neighbourhood police box, in Kabukicho, Tokyo}}
 
+If you are in Tokyo, the city's tourism bureau lists three local tools next to the national ones. It says that {{fact:gt_hs_app}}. It also points to {{fact:gt_hs_kitakon}}, and to a printed guide: {{fact:gt_hs_guide}}. Our view: install the Tokyo app before you fly and save the guide on your phone, so the local information reaches you in a language you read.
+
 If you are in Osaka, the city's tourism bureau adds local routes to the national ones. It says that {{fact:oid_desk}}. On the practical side, {{fact:oid_app}}, and {{fact:oid_med}}. It also lists a scheme in which {{fact:oid_hotel}}. Our view: if your trip is based in the Kansai area, install the Osaka app before you fly, so that local information reaches you alongside the national sources.
 
 Our [emergency numbers guide](japan-emergency-numbers-for-tourists.html) lists what to save on your phone, and our [guide to getting sick in Japan](what-to-do-if-you-get-sick-in-japan.html) explains what to do after an injury.
@@ -175,7 +177,7 @@ If you are visiting Okinawa in typhoon season, our [Okinawa itinerary](okinawa-c
 
 {{note|Hazard information changes quickly. Use the guide to prepare, and use the official sources on the day.}}
 
-Last reviewed on 30 November 2026 against the JNTO, Japan Meteorological Agency and Osaka Convention & Tourism Bureau pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO, Japan Meteorological Agency, Osaka Convention & Tourism Bureau and GO TOKYO pages cited in this guide.
 
 ## FAQ
 

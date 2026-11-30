@@ -416,3 +416,11 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト21件（gt_sm_* 7、gt_hn_* 5、gt_ac_* 9）。使った出典: gotokyo.org の story/guide/beginners-guide-to-sumo、story/guide/hanami-guide、plan/accommodations。
 - 次候補: 歌舞伎（tokyo-cultural-experiences-classes）、紅葉予報（autumn-foliage-spots-in-japan-guide）、花火・イルミネーション、マナー（japan-etiquette-for-first-timers）、健康・安全（what-to-do-if-you-get-sick など）。
 
+## 2026-11-30 バッチ9（GO TOKYO の紅葉ガイドと防災・緊急ページ）
+- デプロイ確認: d66fe7d は成功（#183）。GitHub MCP は廃止されたため、以後は `gh api repos/alljapan-guide/alljapan-site/actions/runs?per_page=3&branch=main` で確認する。
+- autumn-foliage-spots-in-japan-guide: 節「If your trip includes Tokyo: what the city's bureau adds」（東京の紅葉は11月中旬〜12月上旬、奥多摩・高尾山は10月下旬〜11月中旬、年ごとに1〜2週間ずれる、明治神宮外苑のイチョウ並木、新宿御苑は飲酒・喫煙・球技・楽器が禁止、週末と祝日は混む）。FAQ1問、Last reviewed 追加。
+- what-to-do-if-you-get-sick-in-japan: 小節「If you are in Tokyo: three more places to look」（東京都医療機関案内 03-5285-8181 は 9:00〜20:00、Japan Helpline 0570-000-911 は24時間、Navii、東京の医療情報サイト、水道水は安全）。FAQ1問、Last reviewed 追加。
+- earthquake-and-typhoon-safety-for-visitors-in-japan: 「If you are in Tokyo」（Disaster Preparedness Tokyo アプリ、KITAKON DX の避難施設検索、Tokyo Disaster Action Guide & Map）。大阪の段落と対にした。Last reviewed 更新。
+- 新規ファクト13件（gt_au_* 6、gt_hs_* 7）。使った出典: gotokyo.org の story/guide/autumn-leaves-forecast、plan/health-safety。
+- 年次の情報（開花予想日、その年の日程）は書いていない。
+
