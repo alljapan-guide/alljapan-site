@@ -35460,5 +35460,214 @@
    "japan-onsen-etiquette"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_cc_scenes",
+  "text": "etiquette can differ between scenarios such as around town, in commercial facilities and at tourist spots",
+  "claim": "GO TOKYO: etiquette differs by scene",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): How to have a smooth visit to Tokyo",
+  "source_url": "https://www.gotokyo.org/en/plan/customs-culture/index.html",
+  "must_contain": [
+   "etiquette may differ in different scenarios, such as around town, in commercial facilities, or tourist spots"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_cc_handbook",
+  "text": "the bureau publishes an illustrated manners handbook covering six everyday travel scenes: transportation, lodgings and bathing, dining out, shopping, cultural facilities and shrines and temples, and public places",
+  "claim": "GO TOKYO: manners handbook",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): How to have a smooth visit to Tokyo",
+  "source_url": "https://www.gotokyo.org/en/plan/customs-culture/index.html",
+  "must_contain": [
+   "introduces Japanese manners and customs through six everyday travel scenes",
+   "Dining Out",
+   "Shrines and Temples"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_cc_videos",
+  "text": "short manner videos cover train manners, public bath manners and restaurant manners",
+  "claim": "GO TOKYO: manner videos",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): How to have a smooth visit to Tokyo",
+  "source_url": "https://www.gotokyo.org/en/plan/customs-culture/index.html",
+  "must_contain": [
+   "Short video Train Manner",
+   "Short video Public Bath Manner",
+   "Short video Restaurant Manner"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_cc_laws",
+  "text": "visitors should be aware of legal restrictions on drinking, smoking and drone operation, as well as local manners on trains and etiquette at shrines and temples",
+  "claim": "GO TOKYO: laws and customs",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): How to have a smooth visit to Tokyo",
+  "source_url": "https://www.gotokyo.org/en/plan/customs-culture/index.html",
+  "must_contain": [
+   "awareness of legal restrictions on drinking, smoking, and drone operation"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_cc_english",
+  "text": "the official language is Japanese, but many people can speak some English in the major tourist areas of Tokyo",
+  "claim": "GO TOKYO: English",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): How to have a smooth visit to Tokyo",
+  "source_url": "https://www.gotokyo.org/en/plan/customs-culture/index.html",
+  "must_contain": [
+   "many people can speak some English in the major tourist areas of Tokyo"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_rainy",
+  "text": "in Tokyo the rainy season runs from June to mid-July, with relentless drizzle rather than monsoon, and a breathable rain jacket is a good idea because a heavy coat makes the humidity feel more oppressive",
+  "claim": "GO TOKYO: Tokyo rainy season",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "June to mid-July can be a wet and humid time of year",
+   "Think relentless drizzle rather than monsoon",
+   "A heavy coat will make the humidity feel more oppressive"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_umbrella",
+  "text": "many people in Japan carry an umbrella in the rainy season, and convenience stores sell affordable umbrellas",
+  "claim": "GO TOKYO: umbrellas",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "Many Japanese people will carry an umbrella with them during this season",
+   "convenience stores sell affordable umbrellas"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_yudachi",
+  "text": "sudden evening showers called yudachi generally happen in the afternoon or evening, and if torrential rain occurs you should move to a safe area and wait until it passes",
+  "claim": "GO TOKYO: yudachi",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "Evening showers, or yudachi, generally happen in the afternoon or evening",
+   "evacuate to a safe area, and wait until the rain passes"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_typhoon_aug",
+  "text": "in Tokyo the typhoon season begins in August, with strong winds and heavy rain that can affect traffic and public transport",
+  "claim": "GO TOKYO: typhoon from August",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "Typhoon season begins in August in Tokyo",
+   "affect traffic and public transport"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_heat",
+  "text": "heat stroke is a real risk in the Tokyo summer, so drink plenty of water, replenish sodium, get out of the sun and take frequent breaks before you feel feverish or lightheaded",
+  "claim": "GO TOKYO: heat advice",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "Heat stroke is a real risk",
+   "replenish sodium and get out of the sun and take a break frequently"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_fan",
+  "text": "many people in Japan carry a hand fan or a parasol against the summer heat, both effective techniques",
+  "claim": "GO TOKYO: fan and parasol",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "carry a hand fan to fend off the heat or a parasol to block out the sun"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_september",
+  "text": "heat can linger into September and the autumn is punctuated by typhoons that can disrupt travel and outdoor events, before the weather turns crisp and comfortable",
+  "claim": "GO TOKYO: September",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "Heat exceeding 30",
+   "punctuated by typhoons",
+   "travel and outdoor events can be disrupted"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_amesh",
+  "text": "Tokyo Amesh charts the weather in real time to help you plan your activities",
+  "claim": "GO TOKYO: Tokyo Amesh",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "Tokyo Amesh charts the weather in real time"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_wx_winter",
+  "text": "in Tokyo January and February call for sweaters, a coat and accessories like gloves, scarves and a hat, while heavier winter wear is probably unnecessary unless you spend a lot of time outdoors in rural western Tokyo",
+  "claim": "GO TOKYO: winter clothes",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Weather, Geography",
+  "source_url": "https://www.gotokyo.org/en/plan/weather/index.html",
+  "must_contain": [
+   "pack some sweaters, a coat",
+   "Heavier winter wear will probably not be necessary"
+  ],
+  "topics": [
+   "japan-weather-by-season"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

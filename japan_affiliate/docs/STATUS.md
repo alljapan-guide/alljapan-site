@@ -447,3 +447,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - tokyo-things-to-do-first-time / japan-weather-by-season：GO TOKYO「Best time to visit Tokyo」（季節別の見どころ・梅雨・台風・冬の服装）を第2の出典として追加。気温の数値は2020年版のため不使用。
 - japan-onsen-etiquette：GO TOKYO（温泉の語義・かけ湯の原則・銭湯とリゾート型）を追加。2021年版のため一般論のみ。
 - 新規fact 16件（gt_bt_*, gt_sento_vs_resort, gt_onsen_*）。onsen/sentoページは施設紹介が中心で、これ以上の抽出は水増しになるため終了。
+
+## 2026-11-30 バッチ14（連続モード）
+- japan-etiquette-for-first-timers：GO TOKYO「How to have a smooth visit」（場面別マナー・イラスト冊子・動画・法規・英語対応）を第2の出典として追加。FAQ1件追加。
+- japan-weather-by-season：GO TOKYO「Weather, Geography」（梅雨・夕立・暑さ対策・台風時期の見え方・Amesh）を追加。二つのGO TOKYOページの台風時期の言い方の違いを明記。気温の数値は不使用。
+- 新規fact 14件（gt_cc_*, gt_wx_*）。GO TOKYOで残るのは伝統工芸（体験施設紹介中心）など。到達可能な出典は枯渇に近い。

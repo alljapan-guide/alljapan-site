@@ -3,7 +3,7 @@ title: Japan Etiquette for First-Timers: Manners That Matter
 slug: japan-etiquette-for-first-timers
 description: The manners JNTO highlights for first-time visitors: greetings, public places, chopsticks, noodles, tipping and ryokan etiquette, with a simple rule for doubt.
 date: 2026-10-26
-updated: 2026-10-26
+updated: 2026-11-30
 cluster: culture
 affiliates: booking | klook
 image_queries: Ramen Japanese noodle bowl | Ryokan Japan room tatami futon | Yukata ryokan Japan
@@ -70,6 +70,14 @@ Our view: ask at check-in about the yukata, the slippers and the dinner time. JN
 
 JNTO explains that {{fact:cm_smooth}}. Our view: that is a helpful way to read the rules. They are not tests for visitors. They are the habits that keep crowded places calm, and a visitor who is quiet, patient and willing to ask is already doing most of what is needed. Mistakes are normal, and a polite apology and a smile usually settle them. If you want one habit to take with you, make it the one JNTO opens with: ask when you are unsure.
 
+## Where to learn the rules in pictures
+
+The Tokyo Convention & Visitors Bureau (GO TOKYO) makes a similar point to JNTO from a different angle. It says that {{fact:gt_cc_scenes}}. To help, {{fact:gt_cc_handbook}}.
+
+It also publishes video guides. On format, {{fact:gt_cc_videos}}. These are the three situations where first-timers most often feel unsure: the train, the bath and the restaurant.
+
+Two practical points from the same page are easy to miss. First, {{fact:gt_cc_laws}}. Second, {{fact:gt_cc_english}}. Our view: this is a reason to learn a few words of Japanese, but not a reason to worry, since gestures and a polite tone carry a long way.
+
 ## A short checklist
 
 - **Ask when unsure.** Staff will be happy to help.
@@ -91,7 +99,13 @@ For how sharing plates, ordering and drinks work at a Japanese pub, see our [iza
 
 For the manners of one specific meal, see our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html), and for a ritual setting, our [Japanese tea ceremony for visitors](japanese-tea-ceremony-guide-etiquette-and-where-to-try.html).
 
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+
 ## FAQ
+
+### Where can I find a manners guide with pictures?
+
+GO TOKYO publishes an illustrated handbook of local manners and customs and short videos on train, public bath and restaurant manners.
 
 ### Do I have to bow in Japan?
 

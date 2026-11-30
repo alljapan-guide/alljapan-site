@@ -96,6 +96,16 @@ For summer it says that {{fact:gt_bt_summer}}. For autumn, {{fact:gt_bt_typhoon}
 
 Our view: this fits the national picture above. Spring and autumn are the easy seasons, but the weeks inside them vary, so check the specific dates of your trip rather than a season label.
 
+### Rain, heat and typhoons in Tokyo, in more detail
+
+GO TOKYO's weather page is more specific about what a wet or hot day feels like. On the rainy season, it says that {{fact:gt_wx_rainy}}. On umbrellas, {{fact:gt_wx_umbrella}}. It also warns that {{fact:gt_wx_yudachi}}.
+
+For the heat, it says that {{fact:gt_wx_heat}}. And on how locals cope, {{fact:gt_wx_fan}}.
+
+The two GO TOKYO pages describe typhoons from slightly different angles, and the difference is worth knowing. The weather page says that {{fact:gt_wx_typhoon_aug}}, while the seasonal guide quoted above mentions September and October. Read together, they suggest planning for storms from late summer into autumn. On autumn, the weather page adds that {{fact:gt_wx_september}}. For winter clothing, it says that {{fact:gt_wx_winter}}.
+
+{{tip|Tokyo has a live rain chart. GO TOKYO says that {{fact:gt_wx_amesh}}.}}
+
 ## Choosing your season
 
 | If you want | Look at |
