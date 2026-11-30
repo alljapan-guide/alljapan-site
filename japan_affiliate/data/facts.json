@@ -34109,5 +34109,311 @@
    "meiji-jingu-guide"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_months",
+  "text": "the Ryogoku Kokugikan is home to Japan's national sumo tournaments three times a year, in January, May and September",
+  "claim": "GO TOKYO: sumo tournament months",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "three times a year, in January, May and September"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_loc",
+  "text": "the Ryogoku Kokugikan is in Ryogoku, just southeast of Asakusa across the Sumida River",
+  "claim": "GO TOKYO: Kokugikan location",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "in Ryogoku just southeast of Asakusa across the Sumida River"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_day",
+  "text": "a tournament day is a full-day affair, starting in the morning with lower-ranked contenders and finishing in early evening with the highest-ranked wrestlers",
+  "claim": "GO TOKYO: a day at the tournament",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "Tournaments are a full-day affair, starting in the morning with matches between lower-ranked contenders and finishing in early evening with battles between the highest-ranked sumo wrestlers"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_seats",
+  "text": "box seats are generally box seating for a group of four with small cushions, likely cramped by Western standards, and for a full day a table seat with chairs is perhaps more comfortable",
+  "claim": "GO TOKYO: sumo seating",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "generally box seating for a group of four, with small cushions to sit on",
+   "a table seat with chairs is perhaps more comfortable"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_book",
+  "text": "sumo is very popular, tickets should be reserved well in advance, and there are several ways to reserve in English",
+  "claim": "GO TOKYO: sumo tickets",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "tickets should be reserved well in advance",
+   "reservations in English"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_arena",
+  "text": "there are no TVs inside the arena, and the crowd gets rowdy and loud during big matches",
+  "claim": "GO TOKYO: atmosphere in the arena",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "there aren't any TVs inside the arena",
+   "the crowd gets rowdy and loud"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sm_chanko",
+  "text": "the sumo stew chanko nabe can be enjoyed at many establishments around the Ryogoku Kokugikan",
+  "claim": "GO TOKYO: chanko nabe",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Sumo guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/beginners-guide-to-sumo/index.html",
+  "must_contain": [
+   "can be enjoyed at many establishments around the Ryogoku Kokugikan arena"
+  ],
+  "topics": [
+   "tokyo-traditional-and-contemporary-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hn_bloom",
+  "text": "in Tokyo it normally takes about one week to 10 days from flowering to full bloom",
+  "claim": "GO TOKYO: from flowering to full bloom",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cherry blossom guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hanami-guide/index.html",
+  "must_contain": [
+   "It normally takes about one week to 10 days from flowering to full bloom"
+  ],
+  "topics": [
+   "japan-cherry-blossom-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hn_naka",
+  "text": "at the Nakameguro Cherry Blossom Festival the blossoms are lit with lanterns for 15 days after blooming, from 17:00 to 20:00",
+  "claim": "GO TOKYO: Nakameguro",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cherry blossom guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hanami-guide/index.html",
+  "must_contain": [
+   "For 15 days after blossoming, the cherry blossoms will be illuminated with lanterns from 17:00-20:00"
+  ],
+  "topics": [
+   "japan-cherry-blossom-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hn_yozakura",
+  "text": "yozakura means night sakura, blossoms lit up at night, and the weeping cherry at Rikugien is one of the best examples",
+  "claim": "GO TOKYO: yozakura and Rikugien",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cherry blossom guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hanami-guide/index.html",
+  "must_contain": [
+   "yozakura",
+   "One of the best examples is the weeping cherry at Rikugien"
+  ],
+  "topics": [
+   "japan-cherry-blossom-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hn_nihonbashi",
+  "text": "Sakura Fes Nihonbashi runs from mid-March to early April, with special sakura menus and goods in restaurants and shops, and historic buildings lit in soft pink at night",
+  "claim": "GO TOKYO: Nihonbashi",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cherry blossom guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hanami-guide/index.html",
+  "must_contain": [
+   "held from mid-March to early April",
+   "Sakura Menus &amp; Goods",
+   "illuminated in soft pink light"
+  ],
+  "topics": [
+   "japan-cherry-blossom-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hn_sumida",
+  "text": "on the Sumida River a kilometre-long sakura boulevard runs from Azumabashi Bridge to Sakurabashi Bridge, and you can charter a traditional yakatabune boat to see the blossoms",
+  "claim": "GO TOKYO: Sumida River",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cherry blossom guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hanami-guide/index.html",
+  "must_contain": [
+   "kilometer-long sakura boulevard running from Azumabashi Bridge to Sakurabashi Bridge",
+   "charter a yakatabune"
+  ],
+  "topics": [
+   "japan-cherry-blossom-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_hn_chidori",
+  "text": "the Chidorigafuchi Green Way becomes a 700-metre-long cherry tree tunnel in spring",
+  "claim": "GO TOKYO: Chidorigafuchi",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Cherry blossom guide",
+  "source_url": "https://www.gotokyo.org/en/story/guide/hanami-guide/index.html",
+  "must_contain": [
+   "it becomes a 700-meter-long cherry tree tunnel"
+  ],
+  "topics": [
+   "japan-cherry-blossom-guide"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_minpaku",
+  "text": "private lodging, or minpaku, means accommodation run in individual apartments or detached houses, and many are run without the necessary permits and notifications",
+  "claim": "GO TOKYO: private lodging",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "accommodation facilities operated in individual apartments or detached houses",
+   "many illegal private accommodations are run without the necessary permits and notifications"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_listed",
+  "text": "illegal private lodgings may look appealing and may even be listed on reputable booking sites",
+  "claim": "GO TOKYO: illegal lodging on booking sites",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "you may even find them listed on reputable booking sites"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_risks",
+  "text": "the risks of illegal private lodging include sudden cancellation before arrival or during the stay, inadequate fire safety equipment, safety or hygiene issues, no contact for help in an emergency, and conflicts with local residents",
+  "claim": "GO TOKYO: risks of illegal lodging",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "sudden cancellations before arrival or even during your stay, inadequate fire safety equipment",
+   "a lack of contact information to turn to for help in an emergency"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_check",
+  "text": "before booking private lodging, check that the terms of use and house rules are provided in advance and that a registration or permit number is listed",
+  "claim": "GO TOKYO: what to check",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "Are the terms of use (cancellation policy, etc.) and house rules provided in advance?",
+   "Is a registration or permit number listed?"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_m13",
+  "text": "in Tokyo a registration number begins with M13, and a permit number combines numbers with characters such as kanji or hiragana",
+  "claim": "GO TOKYO: Tokyo registration numbers",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "A registration number beginning with",
+   "M13",
+   "A permit number that combines numbers with characters such as kanji or hiragana"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_ask",
+  "text": "the number is not always listed on websites, so if in doubt you should contact the facility directly to check",
+  "claim": "GO TOKYO: contact the facility",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "This information is not always listed on websites, so if in doubt, contact the facility directly to check"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_tax",
+  "text": "in Tokyo an accommodation tax may be levied when the room charge reaches a set amount per person per night",
+  "claim": "GO TOKYO: accommodation tax",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "an Accommodation Tax may be levied if the room charge is"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_ac_lux",
+  "text": "most of Tokyo's luxury hotels are concentrated around the Imperial Palace, Nihonbashi, Roppongi and Asakusa",
+  "claim": "GO TOKYO: where luxury hotels are",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Accommodations and Accommodation Tax",
+  "source_url": "https://www.gotokyo.org/en/plan/accommodations/index.html",
+  "must_contain": [
+   "luxury hotels are concentrated around the Tokyo Imperial Palace, Nihonbashi, Roppongi and Asakusa areas"
+  ],
+  "topics": [
+   "where-to-stay-in-tokyo"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

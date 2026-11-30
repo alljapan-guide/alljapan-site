@@ -3,7 +3,7 @@ title: Where to Stay in Tokyo: Best Areas for First-Time Visitors
 slug: where-to-stay-in-tokyo
 description: How to choose a Tokyo base for your first trip: Shinjuku, Asakusa, Tokyo Station or Shibuya, with the official facts and our own editorial view.
 date: 2026-10-18
-updated: 2026-11-13
+updated: 2026-11-30
 cluster: hotels
 affiliates: booking | agoda | trip_hotels
 references: tokyo_station_area
@@ -127,7 +127,23 @@ Our view: these are the points that cost visitors the most time, in our reading 
 - **Ignoring the last train.** If you plan an evening out, check the last train to your station before you book. Our [opening hours guide](japan-opening-hours-and-holidays.html) explains train hours.
 - **Booking near Tokyo Station when you plan a late night in Shibuya.** Match the base to where your evenings will be.
 
-Last reviewed on 13 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO pages and the GO TOKYO accommodation page cited in this guide.
+
+## Booking safely: private lodging and the accommodation tax
+
+JNTO helps you choose an area. The Tokyo Convention & Visitors Bureau adds a warning that matters before you pay. It explains that {{fact:gt_ac_minpaku}}. It also says that {{fact:gt_ac_listed}}, and lists the risks: {{fact:gt_ac_risks}}.
+
+The bureau gives a short check you can do from the booking page:
+
+1. **Read the terms.** The bureau says that {{fact:gt_ac_check}}.
+2. **Look at the number.** The bureau says that {{fact:gt_ac_m13}}.
+3. **If it is missing, ask.** The bureau says that {{fact:gt_ac_ask}}.
+
+On cost, the bureau notes that {{fact:gt_ac_tax}}. Our [Tokyo budget advice](japan-budget-travel-tips.html) explains how to read the final price on a booking.
+
+For hotels, the bureau says that {{fact:gt_ac_lux}}. That fits the areas above: Asakusa is on both lists.
+
+Our view: if a listing has no number, treat that as a reason to book a hotel instead, however good the photos look.
 
 ## Practical tips that save headaches
 
@@ -186,3 +202,7 @@ Only for a very early flight or a late arrival. JNTO says Narita is an hour-long
 ### How many nights should I stay in one area?
 
 Our view: stay in one area for up to six nights. For a longer stay, a second base can add variety, but it costs a transfer day.
+
+### How do I check that a Tokyo private lodging is legal?
+
+GO TOKYO says to check that the terms and house rules are given in advance and that a registration or permit number is listed, which in Tokyo begins with M13 for a registration. If it is not shown, contact the facility directly.

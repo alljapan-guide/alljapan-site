@@ -3,7 +3,7 @@ title: When and Where to See Cherry Blossoms in Japan
 slug: japan-cherry-blossom-guide
 description: How the sakura season moves across Japan, how to plan around it, and where to go for early, peak and late blooms, from official tourism sources.
 date: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-30
 cluster: seasonal
 affiliates: booking | klook
 image_queries: Nakameguro cherry blossoms | Cherry blossoms Ueno Park hanami | Chidorigafuchi cherry blossoms Tokyo | Himeji Castle sakura
@@ -39,6 +39,20 @@ The JNTO page on Shinjuku Gyoen says that {{fact:tokyo_sakura_window}}. A JNTO h
 On timing within a single place, the Shinjuku Gyoen page notes that {{fact:tokyo_full_bloom}}. That matters for your plan: a bloom is not a day, it is a short period, and weather can shorten it.
 
 For evening viewing, the JNTO Rikugien page describes one example: {{fact:tokyo_rikugien}}. Our view: if you are in Tokyo, check whether an evening opening is running during your dates, since these events are scheduled by the park each year.
+
+### Tokyo's festivals, by what you want
+
+JNTO names the parks. The Tokyo Convention & Visitors Bureau, which runs GO TOKYO, adds the events and how each one works. It also gives a timing rule that the JNTO pages do not: {{fact:gt_hn_bloom}}.
+
+| If you want | Event or place | What the bureau says |
+|---|---|---|
+| Evening blossoms by a canal | Nakameguro Cherry Blossom Festival | {{fact:gt_hn_naka}} |
+| The night-time tradition | Rikugien | {{fact:gt_hn_yozakura}} |
+| Shopping and food with a spring theme | Sakura Fes Nihonbashi | {{fact:gt_hn_nihonbashi}} |
+| A walk under a tunnel of trees | Chidorigafuchi | {{fact:gt_hn_chidori}} |
+| The river and the old east side | Sumida River | {{fact:gt_hn_sumida}} |
+
+Our view: pick one of these rather than trying all five. The bureau's rule of about a week to ten days from first flowers to full bloom is the reason to keep two or three days free around your target date, not to fix a single evening. Dates, hours and boat bookings are set by the organisers each year, so confirm them on the day.
 
 If you are choosing where to sleep in Tokyo, our [Tokyo area guide](where-to-stay-in-tokyo.html) compares the main bases.
 
@@ -86,6 +100,8 @@ Blossom time is a popular time to travel, so your base matters. Our [Kyoto area 
 
 For the autumn colour spots JNTO recommends, including Goshikinuma, Showa Kinen Park, Nara Park, Kiyomizu-dera and Ritsurin Garden, see our [autumn foliage guide](autumn-foliage-spots-in-japan-guide.html).
 
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+
 ## FAQ
 
 ### When is the cherry blossom season in Japan?
@@ -107,3 +123,7 @@ The national tourism organisation points to late-blooming places in Aomori and H
 ### Which trees will I see most often?
 
 According to the national tourism organisation, Somei-Yoshino is the most common tree in Japan, and weeping cherry trees are often found in parks and along riverbanks.
+
+### How long do the cherry blossoms last in Tokyo?
+
+GO TOKYO says it normally takes about one week to 10 days from the first flowers to full bloom, and JNTO says the viewing season is short and hard to predict.

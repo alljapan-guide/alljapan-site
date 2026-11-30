@@ -3,7 +3,7 @@ title: Tokyo in One Day: Tsukiji, Asakusa, Skytree, Akihabara and Shibuya
 slug: tokyo-traditional-and-contemporary-itinerary
 description: A one-day Tokyo itinerary from JNTO mixing old and new: Tsukiji Outer Market, Sumo, Sensoji, Skytree, Akihabara and the Shibuya crossing, with the train links.
 date: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-30
 cluster: itineraries
 affiliates: trip_hotels | trip_things | klook | viator
 image_queries: Tsukiji Outer Market | Tokyo Skytree Sumida River | Tokyo Skytree | Shibuya Crossing
@@ -39,6 +39,18 @@ Our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) covers other 
 JNTO's next stop is east of the river. On the museum, it says that {{fact:ttc_museum}}.
 
 For sumo, JNTO adds that {{fact:ttc_sumo}}.
+
+### If you want to see a tournament
+
+JNTO gives the tournament months. The Tokyo Convention & Visitors Bureau, on its beginner's guide, adds how a tournament day works. It says that {{fact:gt_sm_months}}, and that {{fact:gt_sm_loc}}.
+
+- **Plan the whole day.** The bureau says that {{fact:gt_sm_day}}.
+- **Choose the seat.** It warns that {{fact:gt_sm_seats}}.
+- **Book early.** It says that {{fact:gt_sm_book}}.
+- **Expect noise.** In the arena, {{fact:gt_sm_arena}}.
+- **Eat nearby.** The bureau adds that {{fact:gt_sm_chanko}}.
+
+Our view: a tournament is a half-day or a day, not a stop in the middle of this route, so choose one or the other. On a non-tournament day, the museum is the Ryogoku stop JNTO describes.
 
 {{note|JNTO flags that the Edo Tokyo Museum was under a major renovation when its page was written, and asks visitors to check the official website. Our view is to confirm opening status before you plan around it.}}
 
@@ -96,6 +108,8 @@ If you want a quieter shrine walk to pair with this route, see our [Meiji Jingu 
 
 Two more Tokyo days built from JNTO routes: [Cultural experiences in Tokyo: classes](tokyo-cultural-experiences-classes.html) and [Tokyo downtown shopping: Ameyoko, Kappabashi and Nakamise](tokyo-downtown-shopping-ameyoko-nakamise-itinerary.html).
 
+Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+
 ## FAQ
 
 ### Is one day enough for Tokyo?
@@ -117,3 +131,7 @@ JNTO says the observation deck is 450 meters off the ground.
 ### What is Akihabara known for?
 
 JNTO says it has transformed into a center for anime, video games and J-pop.
+
+### Which months are the sumo tournaments in Tokyo?
+
+GO TOKYO says the Ryogoku Kokugikan hosts the national tournaments three times a year, in January, May and September, and that tickets should be reserved well in advance.

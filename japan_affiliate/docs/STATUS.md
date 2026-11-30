@@ -408,3 +408,11 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト19件（gt_*）。使った出典: gotokyo.org の destinations ページ（central-tokyo/akihabara、eastern-tokyo/asakusa、northern-tokyo/ueno、western-tokyo/harajuku）。
 - 次候補: GO TOKYO の他の地区ページ（銀座・築地、渋谷、新宿、お台場、浅草周辺）を使う東京の記事（tokyo-things-to-do-first-time、tokyo-one-day-cultural-itinerary、where-to-stay-in-tokyo、best-day-trips-from-tokyo）。
 
+## 2026-11-30 バッチ8（GO TOKYO の特集ページ：桜、宿泊と民泊、相撲）
+- デプロイ確認: f4e3ad5 は成功（#182）。GO TOKYO には /en/story/guide/（花見、紅葉予報、歌舞伎、相撲、月別ガイド、花火、イルミネーション）、/en/plan/（宿泊、マナー、健康・安全）があり、東京以外の記事にも使える一般情報が多い。
+- japan-cherry-blossom-guide: 小節「Tokyo's festivals, by what you want」（中目黒の提灯、六義園の夜桜、日本橋、千鳥ヶ淵、隅田川の屋形船）と、開花から満開まで約1週間〜10日の目安。2026年の開花予想日などの年次情報は書いていない。FAQ1問、Last reviewed 追加。
+- where-to-stay-in-tokyo: 節「Booking safely: private lodging and the accommodation tax」（民泊は許可のない違法施設が多く、予約サイトにも載ること、リスク、東京の登録番号は M13 で始まること、確認手順、宿泊税の有無、高級ホテルの集まる地区）。宿泊税の金額は書いていない。FAQ1問、Last reviewed 更新。
+- tokyo-traditional-and-contemporary-itinerary: 小節「If you want to see a tournament」（場所、場所の月、1日がどう進むか、桝席は4人用で窮屈、椅子席、早めの予約、館内にテレビがない、ちゃんこ）。FAQ1問、Last reviewed 追加。
+- 新規ファクト21件（gt_sm_* 7、gt_hn_* 5、gt_ac_* 9）。使った出典: gotokyo.org の story/guide/beginners-guide-to-sumo、story/guide/hanami-guide、plan/accommodations。
+- 次候補: 歌舞伎（tokyo-cultural-experiences-classes）、紅葉予報（autumn-foliage-spots-in-japan-guide）、花火・イルミネーション、マナー（japan-etiquette-for-first-timers）、健康・安全（what-to-do-if-you-get-sick など）。
+
