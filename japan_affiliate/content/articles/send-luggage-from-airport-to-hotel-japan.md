@@ -3,7 +3,7 @@ title: How to Send Luggage from the Airport to Your Hotel in Japan
 slug: send-luggage-from-airport-to-hotel-japan
 description: How to send luggage from Narita, Haneda or Kansai airport to your hotel in Japan, and back: counters, booking times, same-day delivery and what JNTO says.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 cluster: planning
 affiliates: trip_airport_transfer | trip_hotels | trip_esim
 image_queries: Haneda Airport | hotel lobby Japan
@@ -37,6 +37,16 @@ JNTO describes the process in a few lines. {{fact:hfx_form}}. On where it arrive
 JNTO says that {{fact:hf_sameday}}. For Haneda, {{fact:hfx_sagawa}}.
 
 Our view: do not rely on same-day delivery on the day you land. Ask the counter what time the bags will arrive, and carry what you need for the first evening, such as medicine, a charger and a change of clothes.
+
+## A second source: what Tokyo's tourism bureau says
+
+The Tokyo Convention & Visitors Bureau (GO TOKYO) describes the same service from the visitor's side. It says that {{fact:gt_lg_counters}}. On timing it is more cautious than a same-day promise: {{fact:gt_lg_nextday}}.
+
+The two sources fit together. JNTO describes a cut-off for same-day delivery, while GO TOKYO says the normal expectation is the next day, so treat same-day as a bonus that depends on the carrier and the time you hand the bags over.
+
+For people not staying in a typical hotel, GO TOKYO notes that {{fact:gt_lg_hotel_cvs}}. It also says that {{fact:gt_lg_children}}.
+
+Our view: if your plans for the first day are tight, pack a day bag as if the suitcase will not arrive until tomorrow.
 
 ## From the hotel back to the airport
 
@@ -79,7 +89,17 @@ For how the new tax-free refund method works at departure, see our [tax-free sho
 
 For the trains, buses and taxis you can use if you carry your bags yourself, see [Narita and Haneda Airport to Tokyo: train, bus or taxi](narita-and-haneda-airport-to-tokyo-how-to-get-to-the-city.html).
 
+Last reviewed on 30 November 2026 against the JNTO pages and the GO TOKYO luggage page cited in this guide.
+
 ## FAQ
+
+### How soon does sent luggage arrive?
+
+GO TOKYO says luggage generally arrives a day later and that same-day delivery is sometimes possible. JNTO describes same-day delivery for bags sent before a cut-off time, so check the counter.
+
+### Can I send luggage from a place that is not a hotel?
+
+GO TOKYO says you can take your bags to a designated convenience store for delivery if you are not staying at a hotel.
 
 ### Can I send my luggage from the airport to my hotel in Japan?
 

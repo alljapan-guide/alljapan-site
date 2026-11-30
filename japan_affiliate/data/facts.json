@@ -34841,5 +34841,223 @@
    "traveling-to-japan-with-children"
   ],
   "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_counters",
+  "text": "Haneda and Narita both have luggage delivery counters where you can drop off bags and suitcases and have them sent on to your accommodation",
+  "claim": "GO TOKYO: airport luggage delivery counters",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "both have luggage delivery service counters where you can drop off your bags and suitcases and have them sent on to your place of accommodation"
+  ],
+  "topics": [
+   "send-luggage-from-airport-to-hotel-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_nextday",
+  "text": "luggage generally arrives a day later, so keep enough clothes with you for the first day, and in some cases same-day delivery is an option",
+  "claim": "GO TOKYO: next-day delivery",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "Your luggage will generally arrive a day later, so make sure to keep enough clothes with you for the first day",
+   "In some cases, same-day baggage delivery is an option"
+  ],
+  "topics": [
+   "send-luggage-from-airport-to-hotel-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_hotel_cvs",
+  "text": "hotel front desks can often arrange for bags to go to an onward destination or back to the airport, and if you are not staying at a hotel you can take bags to a designated convenience store for delivery",
+  "claim": "GO TOKYO: hotel and convenience store delivery",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "they can often arrange for your bags to be taken to an onward destination, or back to the airport for your return journey",
+   "take your bags to a designated convenience store"
+  ],
+  "topics": [
+   "send-luggage-from-airport-to-hotel-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_children",
+  "text": "sending luggage ahead is especially helpful if you are travelling with children",
+  "claim": "GO TOKYO: luggage and children",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "this is especially helpful if you are traveling with children"
+  ],
+  "topics": [
+   "send-luggage-from-airport-to-hotel-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_fill",
+  "text": "major Tokyo stations have walls of lockers of various sizes, but they can fill up very quickly",
+  "claim": "GO TOKYO: lockers fill up",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "have walls of lockers of various sizes, but be aware that they can fill up very quickly"
+  ],
+  "topics": [
+   "coin-lockers-and-luggage-storage-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_coins",
+  "text": "some lockers accept only certain coins, so it is recommended to carry some of those coins",
+  "claim": "GO TOKYO: locker coins",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "can be used to pay for some lockers, so it is recommended to have some of these coins on you"
+  ],
+  "topics": [
+   "coin-lockers-and-luggage-storage-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_ic",
+  "text": "at many stations, including the big transit hubs, you can pay for a locker with a transport IC card such as Suica or PASMO",
+  "claim": "GO TOKYO: locker IC payment",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "you can use a transport IC card such as a Suica or PASMO to pay for your locker"
+  ],
+  "topics": [
+   "coin-lockers-and-luggage-storage-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_lock",
+  "text": "some coin lockers are locked by removing a key, and others by entering a password on the touch panel",
+  "claim": "GO TOKYO: how lockers lock",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "Some coin lockers are locked by removing a key after putting the luggage in the locker, but others are locked by entering a password on the touch panel"
+  ],
+  "topics": [
+   "coin-lockers-and-luggage-storage-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_lg_ic_howto",
+  "text": "for an IC card locker you rent it on the screen, choose Suica/PASMO payment and later tap the same card on the pad to open it, and even if only one name is shown both card types work",
+  "claim": "GO TOKYO: IC card locker steps",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Luggage & Storage",
+  "source_url": "https://www.gotokyo.org/en/plan/luggage-storage/index.html",
+  "must_contain": [
+   "tap your same Suica/PASMO card on the pad, and your locker will open",
+   "Even if only one of the names is displayed, you can use both types of cards"
+  ],
+  "topics": [
+   "coin-lockers-and-luggage-storage-japan"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sk_what",
+  "text": "shukubo are lodgings at temples and shrines that were originally used to accommodate pilgrims, and a number of them now welcome ordinary visitors",
+  "claim": "GO TOKYO: what a shukubo is",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Shukubo in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/shukubo-in-tokyo/index.html",
+  "must_contain": [
+   "Shukubo are lodgings at temples and shrines that were originally used to accommodate pilgrims",
+   "a number of them welcome ordinary visitors"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sk_rooms",
+  "text": "shukubo lodgings tend to have tatami floors, futons and shared bathing facilities, and temples in particular tend to serve vegetarian meals",
+  "claim": "GO TOKYO: rooms and meals",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Shukubo in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/shukubo-in-tokyo/index.html",
+  "must_contain": [
+   "tatami floors, futons, and shared bathing facilities",
+   "Temples in particular tend to serve vegetarian meals"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sk_practices",
+  "text": "at a shukubo you might try waterfall meditation, or shakyo, the copying of a Buddhist sutra by hand",
+  "claim": "GO TOKYO: practices",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Shukubo in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/shukubo-in-tokyo/index.html",
+  "must_contain": [
+   "waterfall meditation",
+   "shakyo, the copying of a Buddhist sutra by hand"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sk_tips",
+  "text": "amenities at a shukubo are usually more basic than at hotels, so bring comfort items and an extra layer in colder months, and wear comfortable clothes for sitting cross-legged on the floor",
+  "claim": "GO TOKYO: shukubo tips",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Shukubo in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/shukubo-in-tokyo/index.html",
+  "must_contain": [
+   "Amenities are usually more basic than those provided by hotels",
+   "Wear comfortable clothes for sitting cross-legged on the floor"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sk_times",
+  "text": "dinner and breakfast at temple stays are often served at fixed times, so plan your trip accordingly and bring snacks",
+  "claim": "GO TOKYO: meal times",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Shukubo in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/shukubo-in-tokyo/index.html",
+  "must_contain": [
+   "Dinner and breakfast at temple stays are often served at fixed times, so plan your trip accordingly, and bring snacks"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
+ },
+ {
+  "id": "gt_sk_activities",
+  "text": "ask in advance what experiences a shukubo offers, since some hold meditation and other activities in the middle of the afternoon that you can join if you arrive early enough",
+  "claim": "GO TOKYO: afternoon activities",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Shukubo in Tokyo",
+  "source_url": "https://www.gotokyo.org/en/story/guide/shukubo-in-tokyo/index.html",
+  "must_contain": [
+   "Ask what experiences are available at the shukubo ahead of time",
+   "some offer meditation and other activities in the middle of the afternoon"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-11-30"
  }
 ]

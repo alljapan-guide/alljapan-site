@@ -77,6 +77,10 @@ On the names, JNTO says that {{fact:kys_warlords}}. And on manners, {{fact:kys_b
 JNTO suggests ending the day in a lodging. It says that {{fact:kys_shukubo}}. On what to expect, {{fact:kys_shukubo_range}}.
 
 
+GO TOKYO, which covers temple stays in Tokyo, explains the idea in general terms. It says that {{fact:gt_sk_what}}. On the rooms, {{fact:gt_sk_rooms}}. It also says that {{fact:gt_sk_practices}}, although what a given lodging offers differs, so ask ahead: {{fact:gt_sk_activities}}.
+
+On preparation, GO TOKYO says that {{fact:gt_sk_tips}}. And on timing, {{fact:gt_sk_times}}.
+
 Our view: book a shukubo as early as you can, and read the check-in time and the meal times, since temple routines are strict. Our [Shinto shrine etiquette guide](shinto-shrine-etiquette.html) and our [Japan etiquette guide](japan-etiquette-for-first-timers.html) explain the manners that apply in a temple as well.
 
 ## How to adapt the plan
@@ -145,7 +149,7 @@ Our view: these are the ones worth avoiding.
 - **Underestimating the journey.** JNTO says {{fact:kys_nankai}}. Plan arrival with the cable car and bus in mind.
 - **Expecting a menu to suit everyone.** The simple lodgings serve vegan meals, which fits our [vegetarian and vegan travel guide](vegetarian-and-vegan-travel-in-japan.html), but tell the lodging about any needs when you book.
 
-Last reviewed on 30 November 2026 against the JNTO itinerary and the Nankai Electric Railway pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO itinerary, the Nankai Electric Railway pages and the GO TOKYO temple-stay guide cited in this guide.
 
 ## FAQ
 
@@ -172,6 +176,10 @@ JNTO says Kongobuji has the largest stone garden in the country, with two dragon
 ### Can I visit Koyasan as a day trip from Osaka?
 
 JNTO gives 3 hours from Osaka in one direction and plans 2 days. Our view: a day trip is possible but leaves little time at Okunoin, so a night in a shukubo suits the plan better.
+
+### What should I bring to a shukubo?
+
+GO TOKYO says amenities are usually more basic than at hotels, so bring comfort items and an extra layer in colder months, and wear clothes that are comfortable for sitting on the floor. It also suggests bringing snacks, since meals are at fixed times.
 
 ### Are shukubo meals vegetarian?
 

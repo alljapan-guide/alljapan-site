@@ -32,6 +32,8 @@ For payment, JNTO says that {{fact:hfx_locker_ic}}. Our [IC card guide](japan-ic
 
 JNTO warns that {{fact:hf_lockers}}. In busy locations the lockers fill up very quickly, so plan an alternative before you arrive.
 
+GO TOKYO, the Tokyo tourism bureau, gives the same warning for the capital. It says that {{fact:gt_lg_fill}}. It also says that {{fact:gt_lg_coins}}.
+
 Our view: at big stations at the weekend, arrive at the lockers early, or go straight to a staffed storage counter. A busy morning is the worst time to be looking.
 
 ## Left luggage services
@@ -86,13 +88,23 @@ Our view: storage works best when you plan the day around it. Leave the bags, se
 
 {{pick|For a day in a city, use a coin locker for small bags and staffed storage for large ones, check the opening hours, and plan a second option in case the lockers are full. This is our view, built on the JNTO guidance.}}
 
-Last reviewed on 30 November 2026 against the JNTO and Narita International Airport pages cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO, GO TOKYO and Narita International Airport pages cited in this guide.
+
+## How the locking works
+
+Lockers are not all operated the same way, so read the screen before you put anything in. GO TOKYO says that {{fact:gt_lg_lock}}. For payment, it says that {{fact:gt_lg_ic}}. On opening an IC card locker, it says that {{fact:gt_lg_ic_howto}}.
+
+{{note|Remember which locker number and which card or key you used. With an IC card locker the same card must be tapped to open it.}}
 
 ## FAQ
 
 ### Are there coin lockers in Japanese train stations?
 
 JNTO says coin lockers of various sizes are available at most stations and tourist facilities.
+
+### How do I lock and open a locker with an IC card?
+
+GO TOKYO says you rent the locker on the screen, choose Suica or PASMO payment, and later tap the same card on the pad to open it.
 
 ### How much does a coin locker cost?
 

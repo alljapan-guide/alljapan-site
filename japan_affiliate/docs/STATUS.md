@@ -432,3 +432,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 新規ファクト16件（gt_mo_* 7、gt_ac2_* 9）。使った出典: gotokyo.org の plan/money、plan/accessibility。
 - 次候補: plan/luggage-storage（コインロッカー系の記事）、plan/wifi-connectivity（eSIM）、plan/visa-immigration、plan/airport-access（成田・羽田の記事）、plan/getting-around/ic-card（IC カードの記事）、see-and-do/onsen-and-bathhouses、story/guide/hot-springs-in-tokyo、story/guide/shukubo-in-tokyo。
 
+
+## 2026-11-30 バッチ11（連続モード）
+- send-luggage-from-airport-to-hotel-japan：GO TOKYO（荷物配送カウンター・翌日着・コンビニ配送）を第2の出典として追加、JNTOの当日配送との違いを明記。FAQ2件追加。
+- coin-lockers-and-luggage-storage-japan：GO TOKYO（満杯・硬貨・ICカード・施錠方式）の節とFAQを追加。
+- koyasan-mt-koya-2-day-itinerary：GO TOKYO（宿坊の特徴・持ち物・食事時間）を追加、FAQ1件追加。
+- 新規fact 15件（gt_lg_*, gt_sk_*）。次候補：plan/wifi-connectivity, visa-immigration, airport-access, ic-card, see-and-do/onsen-and-bathhouses。
