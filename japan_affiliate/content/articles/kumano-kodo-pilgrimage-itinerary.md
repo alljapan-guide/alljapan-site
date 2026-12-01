@@ -90,6 +90,16 @@ Some of this overlaps with the JNTO page, but the emphasis differs. JNTO present
 
 If you carry a pack, the bureau suggests that {{fact:kmt_shuttle}}. On language, {{fact:kmt_english}}.
 
+## The two hot-spring villages in detail
+
+The night at Kawayu is the highlight of day 1, and the bureau's pages describe it and its neighbour Yunomine in more detail than a national overview.
+
+**Kawayu.** The bureau says that {{fact:kw_kawa_river}}. In winter, {{fact:kw_sennin}}. On what to wear, {{fact:kw_sennin_wear}}. And if you are curious, {{fact:kw_kawa_dig}}.
+
+**Yunomine.** The bureau says that {{fact:kw_yun_old}}. For walkers, {{fact:kw_yun_trail}}. On the baths, {{fact:kw_yun_baths}}. And for a small local treat, {{fact:kw_yun_egg}}.
+
+Our view: Kawayu suits a winter visit and Yunomine suits a night on a walking trip. If you can only stay in one, choose by what you want to do the next morning.
+
 ## Buses in more detail
 
 The buses are the weak point of any Kumano plan, and the bureau's bus page is blunt about why. It says that {{fact:kg_bus_companies}}. It also warns that {{fact:kg_bus_change}}.

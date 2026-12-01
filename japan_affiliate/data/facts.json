@@ -36848,5 +36848,178 @@
    "kumano-kodo-pilgrimage-itinerary"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_yun_old",
+  "text": "Yunomine Onsen was discovered about 1,800 years ago and is thought to be one of the oldest hot springs in Japan, and pilgrims performed hot water purification rituals there before worshipping at Kumano Hongu Taisha",
+  "claim": "Kumano bureau: Yunomine history",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Yunomine Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/yunomine/",
+  "must_contain": [
+   "discovered about 1,800 years ago",
+   "one of the oldest hot springs in Japan",
+   "hot water purification rituals"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_yun_trail",
+  "text": "two sections of the Kumano Kodo, Akagi-goe and Dainichi-goe, have trailheads at Yunomine, making it a popular place for walkers to stay",
+  "claim": "Kumano bureau: Yunomine trailheads",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Yunomine Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/yunomine/",
+  "must_contain": [
+   "have trailheads here",
+   "making it a popular place to stay for walkers"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_yun_egg",
+  "text": "at Yunomine you can cook eggs in the public hot spring cooking basin called Yuzutsu, known as onsen tamago",
+  "claim": "Kumano bureau: onsen eggs",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Yunomine Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/yunomine/",
+  "must_contain": [
+   "cook eggs in the public hot spring cooking basin called Yuzutsu"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_tsuboyu",
+  "text": "Tsuboyu is a small stone-lined private bath by the creek, used for up to 30 minutes by one or two people on a first-come, first-served basis with no reservations, and registered as UNESCO World Heritage",
+  "claim": "Kumano bureau: Tsuboyu",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Yunomine Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/yunomine/",
+  "must_contain": [
+   "People can privately bath in this small stone-lined Onsen for up to 30 minutes",
+   "registered as UNESCO World Heritage",
+   "first-come-first-serve bath with no reservations"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_tsuboyu_rules",
+  "text": "at Tsuboyu no swimming suits, soap or shampoo are allowed, shoes are left outside, you rinse before entering, and if the water is too hot you add cold water from the green tap",
+  "claim": "Kumano bureau: Tsuboyu rules",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Yunomine Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/yunomine/",
+  "must_contain": [
+   "No swimming suits, soap or shampoo allowed",
+   "Leave shoes outside of Tsuboyu bath house",
+   "Please rinse your body before entering bath",
+   "add cold water from the green tap"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_yun_baths",
+  "text": "every lodge in Yunomine has its own onsen bath and there are also three public baths, with tickets for the public baths sold at the ticket counter beside Toko-ji Temple",
+  "claim": "Kumano bureau: Yunomine baths",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Yunomine Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/yunomine/",
+  "must_contain": [
+   "Onsen baths in every lodge in Yunomine Onsen as well as three public baths",
+   "ticket counter beside Toko-ji Temple"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_kawa_river",
+  "text": "at Kawayu Onsen, whose name means river hot water, hot spring water bubbles to the surface of a clear river",
+  "claim": "Kumano bureau: Kawayu river",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Kawayu Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/kawayu/",
+  "must_contain": [
+   "hot spring water bubbles to the surface of the crystal clear river",
+   "“Kawa” means “river” and “yu” means “hot water”"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_kawa_dig",
+  "text": "at Kawayu you can dig your own bath in the gravel river bed, regulate the temperature by diverting cold river water, and many lodgings lend shovels, or you can use a pre-dug basin",
+  "claim": "Kumano bureau: dig your own",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Kawayu Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/kawayu/",
+  "must_contain": [
+   "dig your bath out of the river bank",
+   "regulate the temperature by diverting cold water from the river",
+   "Many of the accommodations in Kawayu have shovels for guests use"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_sennin",
+  "text": "from December to February a giant river bath called Sennin-buro is created at Kawayu, and sennin means one thousand people",
+  "claim": "Kumano bureau: Sennin-buro",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Kawayu Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/kawayu/",
+  "must_contain": [
+   "From December to February",
+   "giant bath in the river called Sennin-buro",
+   "one thousand people"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_sennin_wear",
+  "text": "in the river baths at Kawayu it is OK to wear bathing suits, sandals are useful because some rocks are sharp, and most lodgings have swimming suits and sandals for guests, which may cost extra",
+  "claim": "Kumano bureau: Sennin-buro dress",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Kawayu Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/kawayu/",
+  "must_contain": [
+   "It is OK to wear bathing suits in the river baths",
+   "some of the rocks may be sharp",
+   "Most accommodations in Kawayu Onsen have swimming suits and sandals for guests"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kw_sennin_rules",
+  "text": "at the Sennin-buro bath you should not bring glass objects, pets or soap and shampoo, the bath may be closed on rainy days, and you should keep the area clean",
+  "claim": "Kumano bureau: Sennin-buro rules",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Kawayu Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/kawayu/",
+  "must_contain": [
+   "Please refrain from bringing glass objects",
+   "On rainy days the bath may be closed",
+   "No pets allowed",
+   "No soap or shampoo allowed"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]

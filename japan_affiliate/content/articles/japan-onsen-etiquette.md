@@ -106,6 +106,18 @@ The Tanabe City Kumano Tourism Bureau, which looks after one of Japan's best-kno
 
 Where sources differ in emphasis, it helps to know why. JNTO and GO TOKYO give the short version: wash first, keep the towel out of the water, check on tattoos. The Kumano bureau gives the detailed version and adds practical risks such as dehydration, minerals and fainting. Our view: the short version is enough to avoid offending anyone, but the detailed version is what keeps a first onsen comfortable and safe.
 
+## Where the usual rules change: river baths and a tiny cabin
+
+The rules above apply to most baths, but two famous places in the Kumano region show how settings differ, and the local tourism bureau spells out both.
+
+**A private cabin bath at Yunomine.** The bureau says that {{fact:kw_tsuboyu}}. The rules there are strict: {{fact:kw_tsuboyu_rules}}. The same village has more ordinary options, as {{fact:kw_yun_baths}}.
+
+**A river bath at Kawayu.** Here the bureau reverses a rule you may have just read. It says that {{fact:kw_sennin_wear}}. The river bath is seasonal, as {{fact:kw_sennin}}. And some of the usual manners still apply: {{fact:kw_sennin_rules}}.
+
+At the same village, hot water comes up through the river bed. The bureau says that {{fact:kw_kawa_dig}}.
+
+Our view: the swimsuit rule is a good example of why one source is not enough. The tourism organisations in the main guides describe the norm, which is no clothes in the bath, while this bureau describes two specific baths that are exceptions. Ask at the place, and do not assume that one rule covers every bath.
+
 ## Where to try an onsen on your trip
 
 The onsen rules above apply everywhere, but the setting changes. Near Tokyo, the [Hakone trip](hakone-trip-from-tokyo.html) and the [Yamanashi hot springs itinerary](yamanashi-hot-springs-2-day-itinerary.html) combine a bath with a short journey. In the north, see the [Hokkaido hot springs itinerary](hokkaido-hot-springs-3-day-itinerary.html) and the [Nagano snow monkeys trip](nagano-snow-monkeys-hot-springs-2-day-itinerary.html). In Kyushu, the [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html) and the [Kumamoto to Kagoshima itinerary](kumamoto-to-kagoshima-by-rail-itinerary.html) are built around baths, and our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html) compares the routes.
@@ -114,7 +126,7 @@ A second source, the Tokyo Convention & Visitors Bureau (GO TOKYO), makes two po
 
 If a full onsen trip is not practical, a public bath in the city is another way to try the same routine. GO TOKYO says that {{fact:gt_sento_vs_resort}}.
 
-Last reviewed on 30 November 2026 against the Japan National Tourism Organization, GO TOKYO and Tanabe City Kumano Tourism Bureau pages cited in this guide.
+Last reviewed on 1 December 2026 against the Japan National Tourism Organization, GO TOKYO and Tanabe City Kumano Tourism Bureau pages cited in this guide.
 
 ## Before you go: a short checklist
 
@@ -151,6 +163,10 @@ The tourism organisation says the majority of onsen prohibit tattooed guests, th
 ### What is the difference between an onsen and a sento?
 
 GO TOKYO describes onsen as hot springs and the places that use them, and sento as traditional public baths. It says Tokyo still has many public baths, from traditional ones to modern resort-style facilities.
+
+### Can I wear a swimsuit in an onsen?
+
+In most baths, no. The Kumano tourism bureau says swimsuits are not allowed in most baths, but that river baths such as the winter Sennin-buro at Kawayu are an exception where bathing suits are fine. Check with the place first.
 
 ### Is it dangerous to stay in too long?
 

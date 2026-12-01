@@ -480,3 +480,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - how-to-stay-at-a-ryokan-in-japan：田辺市熊野観光協会「Lodging」から宿泊タイプ比較表（ホテル・旅館・民宿・ペンション・ゲストハウス・宿坊）を追加。
 - kumano-kodo-pilgrimage-itinerary：同「Bus」から路線・時刻表の注意（会社が複数で停留所共通、時刻と料金は変わる、最長路線、田辺→本宮、那智、コミュニティバスは要予約）を追加。
 - 新規fact 17件（kg_*）。#195（434c824）のCIは can-tourists-buy-suica の icw_* が90日以内未検証で一時失敗、#196は成功（CI側の一時的な取得失敗とみられる）。
+
+## 2026-12-01 バッチ21（連続モード）
+- japan-onsen-etiquette：熊野観光協会（湯の峰・川湯）から、つぼ湯（30分・先着・水着石鹸不可）と川湯の仙人風呂（水着可＝通常ルールの例外）を追加。FAQ「水着は着られるか」を追加。
+- kumano-kodo-pilgrimage-itinerary：川湯・湯の峰の節（河原の温泉、仙人風呂、湯の峰の歴史・登山口・温泉卵）を追加。
+- 新規fact 11件（kw_*）。#197（64739b7）成功を確認。
