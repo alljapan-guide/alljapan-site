@@ -485,3 +485,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - japan-onsen-etiquette：熊野観光協会（湯の峰・川湯）から、つぼ湯（30分・先着・水着石鹸不可）と川湯の仙人風呂（水着可＝通常ルールの例外）を追加。FAQ「水着は着られるか」を追加。
 - kumano-kodo-pilgrimage-itinerary：川湯・湯の峰の節（河原の温泉、仙人風呂、湯の峰の歴史・登山口・温泉卵）を追加。
 - 新規fact 11件（kw_*）。#197（64739b7）成功を確認。
+
+## 2026-12-01 バッチ22（連続モード）
+- ise-jingu-guide：熊野観光協会「Iseji」（伊勢から熊野へ約170km、全行程1〜2週間、駅近の短い峠は日帰り可、北は平坦で舗装路、中部が最も人気）を追加。FAQ1件。
+- koyasan-mt-koya-2-day-itinerary：龍神温泉（龍神スカイラインで高野山と熊野を結ぶ、泉質、歴史、季節運行の限定バス）を追加。FAQ1件。
+- 新規fact 8件（ki_*, kr_*）。#198（b7f8abb）成功を確認。

@@ -37021,5 +37021,124 @@
    "japan-onsen-etiquette"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ki_iseji",
+  "text": "the Iseji is a trail of about 170 km on the east coast of the Kii peninsula connecting Ise Jingu with the Kumano Sanzan, with north, central and south sections",
+  "claim": "Kumano bureau: Iseji",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Iseji",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/iseji/",
+  "must_contain": [
+   "The Iseji is ~170 km long trail on the east coast of the Kii peninsula connecting Ise Jingu with the Kumano Sanzan"
+  ],
+  "topics": [
+   "ise-jingu-guide"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ki_iseji_time",
+  "text": "trekking the full Iseji can take one to two weeks, but many shorter passes can be enjoyed as day hikes because trailheads are often near train stations",
+  "claim": "Kumano bureau: Iseji time",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Iseji",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/iseji/",
+  "must_contain": [
+   "To trek the full length can take one to two weeks",
+   "shorter passes can be enjoyed as shorter day hikes because trailheads are often located near train stations"
+  ],
+  "topics": [
+   "ise-jingu-guide"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ki_iseji_north",
+  "text": "the northern Iseji section of about 70 km begins at the Ise shrines and is mostly flat on paved roads through inhabited areas",
+  "claim": "Kumano bureau: Iseji north",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Iseji",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/iseji/",
+  "must_contain": [
+   "The ~70 km northern section begins at the Ise shrines",
+   "mostly flat on paved roads"
+  ],
+  "topics": [
+   "ise-jingu-guide"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ki_iseji_central",
+  "text": "the central Iseji section of about 75 km is a series of passes, many lined with cobblestones, linking small coastal fishing villages, and it is the core of the UNESCO World Heritage property and the most popular section for hikers",
+  "claim": "Kumano bureau: Iseji central",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Iseji",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/iseji/",
+  "must_contain": [
+   "series of passes (many lined with cobblestones) connecting small coastal fishing villages",
+   "most popular section for hikers"
+  ],
+  "topics": [
+   "ise-jingu-guide"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kr_ryujin_link",
+  "text": "Ryujin Onsen is at the southern entrance of the Ryujin-Koya Skyline highway that links Koyasan and the Kumano area, and is a good place to stop between those two sacred sites",
+  "claim": "Kumano bureau: Ryujin link",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Ryujin Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/ryujin/",
+  "must_contain": [
+   "southern entrance of the Ryujin-Koya Skyline highway that links Koyasan and the Kumano area",
+   "a perfect place to stop and relax between these two sacred sites"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kr_ryujin_water",
+  "text": "Ryujin Onsen waters are clear with a high quantity of sodium bicarbonate and are one of Japan's three famous Bijin-no-yu, or Beautiful Women Hot Spring",
+  "claim": "Kumano bureau: Ryujin water",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Ryujin Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/ryujin/",
+  "must_contain": [
+   "clear with a high quantity of sodium bicarbonate",
+   "three famous Bijin-no-yu"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kr_ryujin_history",
+  "text": "Ryujin Onsen was discovered by Ennogyoja, the founder of Shugendo, legend links it to Kobo Daishi, and in the Edo era it was a resort for the Tokugawa rulers of the Kii domain",
+  "claim": "Kumano bureau: Ryujin history",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Ryujin Onsen",
+  "source_url": "https://www.tb-kumano.jp/en/places/ryujin/",
+  "must_contain": [
+   "discovered by Ennogyoja, the founder of Shugendo",
+   "Kobo Daishi",
+   "resort area for the Tokugawa ruling family of the Kii-shu domain"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kr_bus_koya",
+  "text": "a limited bus runs from Koyasan to the Hongu area via Ryujin Onsen, and the bureau's bus page gives the seasonal operating period",
+  "claim": "Kumano bureau: Koyasan to Hongu bus",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "there is a limited bus that runs from Koyasan to the Hongu area via Ryujin Onsen"
+  ],
+  "topics": [
+   "koyasan-mt-koya-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]

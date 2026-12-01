@@ -3,7 +3,7 @@ title: Ise Jingu: How to Visit and Pray at Japan's Most Sacred Shrine
 slug: ise-jingu-guide
 description: Visit Ise Jingu in the right order: outer shrine first, which side to walk on, how to pray, and the station and bus for each shrine (JNTO and Kintetsu).
 date: 2026-10-28
-updated: 2026-11-25
+updated: 2026-12-01
 cluster: itineraries
 affiliates: klook | booking
 image_queries: Ise Jingu Naiku main shrine | Uji Bridge Ise Jingu | Meoto Iwa Futami Ise | Ise Jingu Geku outer shrine
@@ -85,6 +85,14 @@ Kintetsu also lists a street worth a stop on the way: {{fact:kti_okage_shops}}. 
 
 Our view: for a first visit, the two main shrines plus one or two betsugu is plenty. If you want two days with the food and the coast, our [Ise food and culture itinerary](ise-food-and-culture-2-day-itinerary.html) builds them around the same shrine order. Add the coast if you have an extra half day.
 
+## The old pilgrim road from Ise
+
+Ise Jingu is the northern end of a long pilgrimage route. The Tanabe City Kumano Tourism Bureau, which promotes the Kumano region, describes it from the other end. It says that {{fact:ki_iseji}}.
+
+If you only have a day or two, the bureau's description of the sections helps you choose. On the first stretch, {{fact:ki_iseji_north}}. On the best-known part, {{fact:ki_iseji_central}}. And on time, {{fact:ki_iseji_time}}.
+
+Our view: for most visitors this is an extension, not a replacement for the shrine visit. Finish the shrines first, then decide whether a short pass from a train station suits your legs and your schedule. For the region at the other end of the road, see our [Kumano Kodo itinerary](kumano-kodo-pilgrimage-itinerary.html).
+
 ## Rituals and festivals
 
 JNTO notes that {{fact:is_rituals}}. It also describes a regular event: {{fact:is_shinme}}.
@@ -107,13 +115,17 @@ If you are visiting as part of a longer route, our [7-day itinerary](tokyo-kyoto
 
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
-Last reviewed on 25 November 2026 against the JNTO and Kintetsu Railway pages cited in this guide.
+Last reviewed on 1 December 2026 against the JNTO, Kumano tourism bureau and Kintetsu Railway pages cited in this guide.
 
 ## FAQ
 
 ### Which shrine should I visit first at Ise?
 
 JNTO says to visit the outer shrine first, then the inner one, the same order the imperial family follows.
+
+### Is there a pilgrimage walk that starts at Ise?
+
+Yes. The Kumano tourism bureau describes the Iseji, a trail of about 170 km that connects Ise Jingu with the Kumano Sanzan. The full length can take one to two weeks, but many shorter passes work as day hikes.
 
 ### Which side of the path should I walk on?
 

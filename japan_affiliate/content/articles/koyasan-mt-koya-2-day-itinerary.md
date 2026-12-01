@@ -3,7 +3,7 @@ title: Koyasan Itinerary: A 2-Day Mt. Koya Trip with a Temple Stay
 slug: koyasan-mt-koya-2-day-itinerary
 description: A 2-day Koyasan itinerary from JNTO and Nankai: getting there from Osaka, Daimon Gate, Danjo Garan, Kongobuji, Okunoin cemetery and a shukubo temple stay.
 date: 2026-11-11
-updated: 2026-11-30
+updated: 2026-12-01
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_osaka_hotels
 image_queries: Okunoin Koyasan | Koyasan Daimon | Koyasan Danjo Garan Konpon Daito | Kongobuji Banryutei
@@ -117,6 +117,14 @@ The trip is long, and the last part is slow, so the route matters. This table co
 | Gokurakubashi to Mt. Koyasan Station | Koyasan Cable Car | 5 minutes |
 | Koyasan Station to Daimon Bus Stop | Nankai Rinkan Bus | 10 minutes |
 
+## Onward to Kumano via Ryujin Onsen
+
+Koyasan and the Kumano region are two of Japan's best-known sacred areas, and the local tourism bureau for Kumano describes a way to link them. It says that {{fact:kr_ryujin_link}}.
+
+Ryujin is worth a stop in its own right. On the water, the bureau says that {{fact:kr_ryujin_water}}. On the history, {{fact:kr_ryujin_history}}.
+
+For public transport, {{fact:kr_bus_koya}}. Because that bus is seasonal, check the current timetable on the bureau's bus page before you plan around it. Our [Kumano Kodo itinerary](kumano-kodo-pilgrimage-itinerary.html) covers the shrines at the other end.
+
 ## Day trip or a night in a temple?
 
 Our view: the stay is a large part of the point. JNTO's itinerary has a recommended length of 2 days and includes the shukubo and the morning prayers.
@@ -149,7 +157,7 @@ Our view: these are the ones worth avoiding.
 - **Underestimating the journey.** JNTO says {{fact:kys_nankai}}. Plan arrival with the cable car and bus in mind.
 - **Expecting a menu to suit everyone.** The simple lodgings serve vegan meals, which fits our [vegetarian and vegan travel guide](vegetarian-and-vegan-travel-in-japan.html), but tell the lodging about any needs when you book.
 
-Last reviewed on 30 November 2026 against the JNTO itinerary, the Nankai Electric Railway pages and the GO TOKYO temple-stay guide cited in this guide.
+Last reviewed on 30 November 2026 against the JNTO itinerary, the Nankai Electric Railway pages, the GO TOKYO temple-stay guide and the Kumano tourism bureau pages cited in this guide.
 
 ## FAQ
 
@@ -176,6 +184,10 @@ JNTO says Kongobuji has the largest stone garden in the country, with two dragon
 ### Can I visit Koyasan as a day trip from Osaka?
 
 JNTO gives 3 hours from Osaka in one direction and plans 2 days. Our view: a day trip is possible but leaves little time at Okunoin, so a night in a shukubo suits the plan better.
+
+### Can I continue from Koyasan to Kumano?
+
+The Kumano tourism bureau says Ryujin Onsen sits at the southern entrance of the Ryujin-Koya Skyline, which links Koyasan and the Kumano area, and that a limited bus runs from Koyasan to the Hongu area via Ryujin Onsen. Check the seasonal timetable first.
 
 ### What should I bring to a shukubo?
 
