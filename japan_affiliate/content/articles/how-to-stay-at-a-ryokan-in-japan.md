@@ -50,6 +50,23 @@ A hot-spring region's tourism bureau adds two details that matter at an inn. On 
 
 {{tip|Ask at check-in when the baths are open and whether any are private and bookable. Many inns have a shared bath and a smaller family bath, and the rules differ between them.}}
 
+## Ryokan among the other kinds of lodging
+
+If you are choosing between a ryokan and something else, a regional tourism bureau's lodging guide is a useful comparison, because it lays out the types side by side. The Tanabe City Kumano Tourism Bureau says that {{fact:kg_types}}.
+
+| Type | What the bureau says |
+|---|---|
+| Hotel | {{fact:kg_hotel}} |
+| Ryokan | {{fact:kg_ryokan_rooms}} |
+| Minshuku | {{fact:kg_minshuku}} |
+| Pension | {{fact:kg_pension}} |
+| Guesthouse or B&B | {{fact:kg_guesthouse}} |
+| Shukubo | {{fact:kg_shukubo}} |
+
+On meals at a ryokan, it adds that {{fact:kg_ryokan_meals}}. Two other types appear in rural areas: {{fact:kg_kokumin}}, and for a more local experience, {{fact:kg_homestay}}.
+
+Our view: the line between a small ryokan and a minshuku is blurry, as the bureau itself says, so read the inn's own page for meals, bath arrangements and check-in times instead of relying on the label. If you want a hotel-style bed with a local feel, a pension may be closer to what you want than a ryokan.
+
 ## Pricing and what is included
 
 JNTO explains that {{fact:ry_price}}. On cost, the guide says that {{fact:ry_avg}}, and that high-end places charge more. It is also an old page, so treat the figure as a starting point rather than a quote.

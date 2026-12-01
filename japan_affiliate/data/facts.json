@@ -36595,5 +36595,258 @@
    "japan-luggage-forwarding"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_types",
+  "text": "lodging in the Kumano region includes hotels, ryokan inns and minshuku guesthouses, and staying in a Japanese-style place has a different set of rules than a western-style hotel",
+  "claim": "Kumano bureau: lodging types",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "including hotels, Ryokan inns, and Minshuku guesthouses",
+   "has a different set of rules than a western style hotel"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_hotel",
+  "text": "hotels are usually western-style rooms with beds and ensuite bathrooms, and business hotels are usually in the lower price bracket",
+  "claim": "Kumano bureau: hotels",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Hotels are usually western style rooms with beds and ensuite bathrooms"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_ryokan_rooms",
+  "text": "most ryokan have Japanese-style rooms with tatami mats, shoji sliding doors and futons, and some ryokan hotels also have rooms with beds",
+  "claim": "Kumano bureau: ryokan rooms",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Most Ryokan have Japanese-style rooms with tatami mats, shoji sliding doors, and futons for sleeping on",
+   "Some Ryokan Hotels also have rooms with beds"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_ryokan_meals",
+  "text": "ryokan meals can be served in the guestroom or a dining area, a traditional kaiseki set meal is often included, and baths and toilets may or may not be ensuite",
+  "claim": "Kumano bureau: ryokan meals",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Meals can be served in the guestroom or a dining area",
+   "A traditional Kaiseki set meal is often included",
+   "Baths and toilets may or may not be ensuite"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_minshuku",
+  "text": "minshuku are family-run guesthouses often found in rural Japan, there is a fine line between a minshuku and some smaller ryokan, and baths and toilets are often shared",
+  "claim": "Kumano bureau: minshuku",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Minshuku are family-run guesthouses and are often found in rural Japan",
+   "There is a fine line between a Minshuku and some smaller Ryokans",
+   "Baths and toilets are often shared"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_pension",
+  "text": "a pension is like a minshuku but with western-style beds and often western meals",
+  "claim": "Kumano bureau: pension",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Pensions are like Minshuku except they have western-style beds and often have western meals"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_guesthouse",
+  "text": "guesthouses and B&Bs are a newer style of accommodation in Japan, mostly lower-budget, often without meals, and kitchen facilities may be available",
+  "claim": "Kumano bureau: guesthouses",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "are a newer style of accommodation to Japan",
+   "do not often include meals",
+   "Kitchen facilities may be available for use"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_shukubo",
+  "text": "shukubo are temple lodgings whose facilities can sometimes be on par with higher-end ryokan, with meals usually shojin ryori, Buddhist vegetarian cuisine, and the possibility of joining morning services",
+  "claim": "Kumano bureau: shukubo",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Shukubo are temple lodgings",
+   "Shojin ryori, Buddhist vegetarian cuisine",
+   "participate in morning services"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_kokumin",
+  "text": "kokuminshukusha, or people's lodges, are government or privately run facilities that lean towards a Japanese style of stay",
+  "claim": "Kumano bureau: people's lodges",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "Kokuminshukusha",
+   "government or privately run facilities and lean towards a Japanese style of stay"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_homestay",
+  "text": "a homestay lets you stay in a family's home, eat together and learn about each other's culture",
+  "claim": "Kumano bureau: homestays",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Lodging",
+  "source_url": "https://www.tb-kumano.jp/en/lodging/",
+  "must_contain": [
+   "eat together, and learn about each other"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_companies",
+  "text": "the Kii peninsula has many bus companies whose routes sometimes overlap, they almost always use the same bus stops, and the bureau's timetables include all the companies on each route",
+  "claim": "Kumano bureau: bus companies",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "there are many bus companies and sometimes their routes overlap",
+   "The bus companies almost always use the same bus stops"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_change",
+  "text": "bus timetables and prices are subject to change, so double-check the page before you travel",
+  "claim": "Kumano bureau: timetables change",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "Bus timetables and prices are subject to change"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_longest",
+  "text": "the Shingu to Kumano Hongu Taisha to Totsukawa to Gojo route is the longest public bus route in Japan, and not all buses run the entire route",
+  "claim": "Kumano bureau: longest bus route",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "This is the longest public bus route in Japan",
+   "Not all of the buses run the entire route"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_tanabe",
+  "text": "buses from Kii-Tanabe to Kumano Hongu Taisha stop at Yunomine Onsen and Kawayu Onsen and serve the pilgrimage route at Takijiri-oji and Hosshinmon-oji",
+  "claim": "Kumano bureau: Tanabe to Hongu",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "Busses leaving from Kii-Tanabe make stops at Yunomine Onsen and Kawayu Onsen",
+   "stops at Takijiri-oji and Hosshinmon-oji"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_koguchi",
+  "text": "the Hongu, Koguchi and Shingu timetable is a good one to carry if you need to skip a day of walking",
+  "claim": "Kumano bureau: Koguchi",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "If you are walking the pilgrimage route this is a good timetable to take with you in case you need to skip a day of walking"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_nachi",
+  "text": "buses between Kii-Katsuura or Nachi Station and Nachisan serve Kumano Nachi Taisha and Nachi waterfall, with stops near Daimonzaka",
+  "claim": "Kumano bureau: Nachisan buses",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "visit Kumano Nachi Taisha and Nachi waterfall",
+   "Stops are also made near Daimonzaka"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kg_bus_community",
+  "text": "the community bus to Sanyukan, Oto Holiday Village and nearby places needs a reservation at least one day before",
+  "claim": "Kumano bureau: community bus",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Bus",
+  "source_url": "https://www.tb-kumano.jp/en/transport/bus/",
+  "must_contain": [
+   "This is a community bus route. Reservations are needed at least one day before"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]

@@ -475,3 +475,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - japan-luggage-forwarding：田辺市熊野観光協会「Luggage Shuttle & Storage」を出典に、毎日シャトルと翌日以降配送の違い、ヤマト・ゆうパック・佐川、支払い、保管を追加。FAQ1件。
 - luggage-forwarding-limits-japan：重量上限の違い（JNTOは25〜30kg、観光協会は多くの地域で25kg）を明記、外側に物を付けない・タグを外さない等の梱包ルールを追加。金額は未掲載。
 - 新規fact 12件（kl_*）。
+
+## 2026-12-01 バッチ20（連続モード）
+- how-to-stay-at-a-ryokan-in-japan：田辺市熊野観光協会「Lodging」から宿泊タイプ比較表（ホテル・旅館・民宿・ペンション・ゲストハウス・宿坊）を追加。
+- kumano-kodo-pilgrimage-itinerary：同「Bus」から路線・時刻表の注意（会社が複数で停留所共通、時刻と料金は変わる、最長路線、田辺→本宮、那智、コミュニティバスは要予約）を追加。
+- 新規fact 17件（kg_*）。#195（434c824）のCIは can-tourists-buy-suica の icw_* が90日以内未検証で一時失敗、#196は成功（CI側の一時的な取得失敗とみられる）。

@@ -90,6 +90,19 @@ Some of this overlaps with the JNTO page, but the emphasis differs. JNTO present
 
 If you carry a pack, the bureau suggests that {{fact:kmt_shuttle}}. On language, {{fact:kmt_english}}.
 
+## Buses in more detail
+
+The buses are the weak point of any Kumano plan, and the bureau's bus page is blunt about why. It says that {{fact:kg_bus_companies}}. It also warns that {{fact:kg_bus_change}}.
+
+Three routes matter most for this itinerary:
+- **From the coast to Hongu.** {{fact:kg_bus_tanabe}}.
+- **To Nachi.** {{fact:kg_bus_nachi}}.
+- **A long north-south line.** {{fact:kg_bus_longest}}.
+
+If you plan to walk and might need to cut a day short, the bureau says that {{fact:kg_bus_koguchi}}. And for out-of-the-way lodging, {{fact:kg_bus_community}}.
+
+Our view: print or save the timetables for the sections you plan to use, and treat any date or price on a guide, ours included, as a prompt to check the live page.
+
 ## Who this trip suits
 
 Our view: the Kumano Kodo suits travellers who like walking, quiet places and slow travel, and it is a poor fit for a tight schedule. The shrines are far from the main rail lines, so the real cost of the trip is time, not distance. If you can only spare two days, treat it as a taste of the route rather than a full pilgrimage. Book your accommodation before you go, because the choices in small villages are limited, and keep the first and last bus times in your phone so that you always know your fallback if a walk takes longer than planned.
