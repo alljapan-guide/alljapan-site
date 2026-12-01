@@ -490,3 +490,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - ise-jingu-guide：熊野観光協会「Iseji」（伊勢から熊野へ約170km、全行程1〜2週間、駅近の短い峠は日帰り可、北は平坦で舗装路、中部が最も人気）を追加。FAQ1件。
 - koyasan-mt-koya-2-day-itinerary：龍神温泉（龍神スカイラインで高野山と熊野を結ぶ、泉質、歴史、季節運行の限定バス）を追加。FAQ1件。
 - 新規fact 8件（ki_*, kr_*）。#198（b7f8abb）成功を確認。
+
+## 2026-12-01 バッチ23（連続モード）
+- kumano-kodo-pilgrimage-itinerary：熊野観光協会「Suggested Walks」を追加（滝尻王子〜本宮の2日間、本宮〜那智の2日間の距離・所要時間、初日の宿泊地、バスで分割可、連結）。比較表と FAQ1件。新規fact 9件（kwk_*）。#199/#200（aa6f2ef）成功を確認。
+- 熊野観光協会の model-itineraries ページは一覧のみで事実化できる本文が乏しく見送り。

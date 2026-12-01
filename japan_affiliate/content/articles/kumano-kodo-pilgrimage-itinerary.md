@@ -90,6 +90,19 @@ Some of this overlaps with the JNTO page, but the emphasis differs. JNTO present
 
 If you carry a pack, the bureau suggests that {{fact:kmt_shuttle}}. On language, {{fact:kmt_english}}.
 
+## If you want to walk instead of ride
+
+JNTO's itinerary moves between the shrines by bus. The local bureau's suggested walks show what the other version looks like, with distances and times you can plan around. It says that {{fact:kwk_range}}.
+
+| Walk | Day 1 | Day 2 |
+|---|---|---|
+| Takijiri-oji to Kumano Hongu Taisha | {{fact:kwk_t_day1}} | {{fact:kwk_t_day2}} |
+| Hongu to Kumano Nachi Taisha | {{fact:kwk_n_day1}} | {{fact:kwk_n_day2}} |
+
+Three points from the bureau decide whether these walks fit your trip. First, the start: {{fact:kwk_t_night}}. Second, flexibility: {{fact:kwk_t_bus}}, and {{fact:kwk_n_bus}}. Third, combining them: {{fact:kwk_link}}.
+
+Our view: the second day of the Takijiri walk is the long one, so treat the day-1 stop at Chikatsuyu as the sensible place to decide. Choose the walk that matches the hours you can really keep, because the bureau's own timings assume a steady pace without long stops.
+
 ## The two hot-spring villages in detail
 
 The night at Kawayu is the highlight of day 1, and the bureau's pages describe it and its neighbour Yunomine in more detail than a national overview.
@@ -130,6 +143,10 @@ If you prefer to drive, our [car rental guide](renting-a-car-in-japan-driving-pe
 Last reviewed on 1 December 2026 against the JNTO pages and the Tanabe City Kumano Tourism Bureau pages cited in this guide.
 
 ## FAQ
+
+### Can I walk part of the Kumano Kodo in one day?
+
+Yes. The local bureau says buses stop at Chikatsuyu-oji, so you can do one or both days of the Takijiri walk, and the Hongu to Nachi walk can be split into single-day walks because buses serve Koguchi.
 
 ### Is the Kumano Kodo hard to walk?
 

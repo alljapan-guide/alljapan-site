@@ -37140,5 +37140,142 @@
    "koyasan-mt-koya-2-day-itinerary"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_range",
+  "text": "walks on the Kumano Kodo range from a few minutes to a week-long trek, walking times vary with pace and rests, and you should allow plenty of time and be prepared for rain",
+  "claim": "Kumano bureau: walk range",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "You can do a few minutes walk to a week-long trek through the mountains",
+   "Walking times can vary depending on walking pace and rest times",
+   "be prepared for rain"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_t_day1",
+  "text": "on the two-day Takijiri-oji to Kumano Hongu Taisha walk, day 1 is a bus from Tanabe or Shirahama to Takijiri-oji then about 16 km and around 6 hours to Chikatsuyu-oji",
+  "claim": "Kumano bureau: Takijiri day 1",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "Walk Takijiri-oji to Chikatsuyu-oji in Nakahechi town",
+   "approx. 16 kms, walking time around 6 hours"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_t_day2",
+  "text": "day 2 of that walk is about 24.5 km and around 9 hours from Chikatsuyu-oji to Kumano Hongu Taisha, with the night in the Hongu area",
+  "claim": "Kumano bureau: Takijiri day 2",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "Walk from Chikatsuyu-oji to Kumano Hongu Taisha",
+   "approx. 24.5 kms, walking time around 9 hours"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_t_night",
+  "text": "for the Takijiri walk you should spend the first night in Tanabe, or in Takahara if coming from Osaka or Kyoto, because even the earliest train and bus from Osaka or Kyoto leaves too little time to complete the walk",
+  "claim": "Kumano bureau: first night",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "you will need to stay the first night in Tanabe",
+   "Even if you take the earliest train and bus from Osaka or Kyoto, you will not have sufficient time"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_t_bus",
+  "text": "buses stop at Chikatsuyu-oji, so you can choose to do one or both days of the Takijiri walk",
+  "claim": "Kumano bureau: Chikatsuyu bus",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "Buses stop at Chikatsuyu-oji, so you can choose to do one or both days"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_n_day1",
+  "text": "on the Hongu to Nachi walk, day 1 is about 13 km and around 5 hours 30 minutes from Hongu to Koguchi, with an overnight in Koguchi",
+  "claim": "Kumano bureau: Hongu to Koguchi",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "Walk from Hongu to Koguchi",
+   "approx 13 kms, walking time around 5 hrs 30min",
+   "Overnight in Koguchi"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_n_day2",
+  "text": "day 2 is about 14.5 km and around 7 to 8 hours from Koguchi to Kumano Nachi Taisha",
+  "claim": "Kumano bureau: Koguchi to Nachi",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "Walk from Koguchi to Kumano Nachi Taisha",
+   "approx 14.5 kms, walking time around 7~8 hrs"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_n_bus",
+  "text": "bus service to and from Koguchi from Hongu or Shingu makes it possible to break the two-day Hongu to Nachi walk into single-day walks, and the walk can be done in either direction",
+  "claim": "Kumano bureau: Koguchi bus",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "Bus service is available to and from Koguchi from either Hongu or Shingu",
+   "break this 2 day walk into single day walks",
+   "This walk is good in either direction"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kwk_link",
+  "text": "the Hongu to Nachi walk can be linked with the Takijiri to Hongu walk, and a rest day in Hongu is recommended to enjoy the onsen",
+  "claim": "Kumano bureau: linking walks",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Suggested Walks",
+  "source_url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+  "must_contain": [
+   "It can also be easily linked up with the walk from Takijiri-oji to Kumano Hongu Taisha",
+   "nice to have a rest day in Hongu"
+  ],
+  "topics": [
+   "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]
