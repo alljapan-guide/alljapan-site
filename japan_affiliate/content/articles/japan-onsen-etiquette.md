@@ -3,7 +3,7 @@ title: Onsen Etiquette for First-Timers, Including Tattoo Rules
 slug: japan-onsen-etiquette
 description: How to use a Japanese onsen: washing first, towel rules, nudity, tattoo policies and private baths, using the Japan National Tourism Organization's guidance.
 date: 2026-10-20
-updated: 2026-11-30
+updated: 2026-12-01
 cluster: culture
 affiliates: booking | klook
 image_queries: Japanese onsen outdoor bath | Kurokawa Onsen Kumamoto | Ryokan kaiseki dinner | Yukata onsen town Japan
@@ -86,6 +86,26 @@ steps: Check the facility's website or ask your accommodation before you travel 
 - **Leaving the towel by the showers.** The guide advises you to dry off before you go back to the changing area.
 - **Assuming a day visit includes a large towel.** Check what the facility provides, and bring your own if you are unsure.
 
+## A detailed routine from a hot-spring region
+
+The Tanabe City Kumano Tourism Bureau, which looks after one of Japan's best-known onsen regions, publishes a long bath guide for visitors. It is more specific than most overviews, so here is what it adds, in the order you will meet it.
+
+**Before you go in.** On the door, the bureau says that {{fact:kb_noren}}. And one point catches many first-timers: {{fact:kb_switch}}. It also says that {{fact:kb_toilet}}. On footwear, {{fact:kb_shoes}}.
+
+**Your belongings.** {{fact:kb_minerals}}. For long hair, {{fact:kb_hair}}. And on food and drink, {{fact:kb_alcohol}}.
+
+**Washing.** On the layout, the bureau says that {{fact:kb_rinse_outside}}. It adds that {{fact:kb_stool}}. On supplies, {{fact:kb_soap}}. When you finish, {{fact:kb_tidy}}. And on the floor, {{fact:kb_slippery}}.
+
+**In the water.** {{fact:kb_enter_slowly}}. On what to keep out of the bath, {{fact:kb_no_head}}. If it happens by accident, {{fact:kb_towel_fell}}.
+
+{{warn|The bureau gives a safety warning that is easy to skip. {{fact:kb_stand_slowly}}. It also says that {{fact:kb_feel_ill}}.}}
+
+**Rules about the room.** On dress, {{fact:kb_swimsuit}}. On devices and smoking, {{fact:kb_photos}}.
+
+**Afterwards.** {{fact:kb_dry_off}}. And {{fact:kb_rehydrate}}. On frequency, {{fact:kb_three}}.
+
+Where sources differ in emphasis, it helps to know why. JNTO and GO TOKYO give the short version: wash first, keep the towel out of the water, check on tattoos. The Kumano bureau gives the detailed version and adds practical risks such as dehydration, minerals and fainting. Our view: the short version is enough to avoid offending anyone, but the detailed version is what keeps a first onsen comfortable and safe.
+
 ## Where to try an onsen on your trip
 
 The onsen rules above apply everywhere, but the setting changes. Near Tokyo, the [Hakone trip](hakone-trip-from-tokyo.html) and the [Yamanashi hot springs itinerary](yamanashi-hot-springs-2-day-itinerary.html) combine a bath with a short journey. In the north, see the [Hokkaido hot springs itinerary](hokkaido-hot-springs-3-day-itinerary.html) and the [Nagano snow monkeys trip](nagano-snow-monkeys-hot-springs-2-day-itinerary.html). In Kyushu, the [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html) and the [Kumamoto to Kagoshima itinerary](kumamoto-to-kagoshima-by-rail-itinerary.html) are built around baths, and our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html) compares the routes.
@@ -94,7 +114,7 @@ A second source, the Tokyo Convention & Visitors Bureau (GO TOKYO), makes two po
 
 If a full onsen trip is not practical, a public bath in the city is another way to try the same routine. GO TOKYO says that {{fact:gt_sento_vs_resort}}.
 
-Last reviewed on 30 November 2026 against the Japan National Tourism Organization and GO TOKYO pages cited in this guide.
+Last reviewed on 30 November 2026 against the Japan National Tourism Organization, GO TOKYO and Tanabe City Kumano Tourism Bureau pages cited in this guide.
 
 ## Before you go: a short checklist
 
@@ -131,6 +151,10 @@ The tourism organisation says the majority of onsen prohibit tattooed guests, th
 ### What is the difference between an onsen and a sento?
 
 GO TOKYO describes onsen as hot springs and the places that use them, and sento as traditional public baths. It says Tokyo still has many public baths, from traditional ones to modern resort-style facilities.
+
+### Is it dangerous to stay in too long?
+
+The Kumano tourism bureau warns that fainting in the bath is dangerous, with many injuries reported every year, especially for first-timers who soak too long. It advises standing up slowly and getting out if you feel ill.
 
 ### Do I wash before getting in?
 

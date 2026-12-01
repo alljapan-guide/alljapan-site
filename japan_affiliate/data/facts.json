@@ -36073,5 +36073,342 @@
    "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_noren",
+  "text": "bath entrances are often marked by noren curtains, blue for male and red for female, and the characters 男 and 女 mark the male and female entrances",
+  "claim": "Kumano bureau: noren colours",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "The entrance to baths are often marked by",
+   "blue for male and red for female",
+   "男",
+   "女"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_switch",
+  "text": "some accommodations switch the baths between evening and next morning, so the bath for men in the evening may be for women the next morning, and you should confirm the correct one before entering",
+  "claim": "Kumano bureau: baths switch",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Sometimes accommodations switch baths",
+   "may be for women the next morning"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_toilet",
+  "text": "many onsen have no toilets inside the changing room, so go to the toilet before entering the bath, and drink some water beforehand to prevent dehydration",
+  "claim": "Kumano bureau: toilet and water",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Go to the toilet before entering the bath as many onsens do not have toilets inside the changing room",
+   "Drink some water, etc. beforehand to prevent dehydration"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_shoes",
+  "text": "footwear is most often not allowed in the change room, so watch where you need to take off your shoes or slippers",
+  "claim": "Kumano bureau: footwear",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Footwear is most often not allowed in the change room"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_minerals",
+  "text": "jewellery, accessories and watches can be discolored by the minerals in the water, and glasses can also be damaged, especially the lens coating",
+  "claim": "Kumano bureau: jewellery and glasses",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Remove jewellery, accessories, and watches, as these can be discolored by the minerals in the water",
+   "Glasses can also be damaged by the minerals in the water"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_hair",
+  "text": "if your hair is long, tie it up before entering the bath",
+  "claim": "Kumano bureau: hair",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Tie your hair up if it is long"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_alcohol",
+  "text": "do not drink too much alcohol or eat too much before entering the bath",
+  "claim": "Kumano bureau: alcohol",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Do not drink too much alcohol or eat to much before entering the bath"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_slippery",
+  "text": "the floor of the bath can be slippery, so walk slowly",
+  "claim": "Kumano bureau: slippery",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Walk slowly, the floor of the bath can be slippery"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_rinse_outside",
+  "text": "the washing area and bathing area are separate, you rinse outside the bath, and the water you rinse yourself with should not go back into the bath",
+  "claim": "Kumano bureau: rinse outside",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "The washing area and bathing areas are separate",
+   "The water that you rinse yourself with should not go back into the bath"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_stool",
+  "text": "sit on the stools while washing, because standing lets water splash onto people nearby or into the bath",
+  "claim": "Kumano bureau: stool",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Sit on the stools when you are washing"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_soap",
+  "text": "most facilities supply soap and shampoo, but some public baths do not, so you may need to bring your own",
+  "claim": "Kumano bureau: soap",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Most facilities supply soap and shampoo, but some public baths do not"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_tidy",
+  "text": "tidy up your washing space after you finish by rinsing your stool and washbowl",
+  "claim": "Kumano bureau: tidy up",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Tidy up your washing space after you finish",
+   "Rinse your stool and washbowl"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_enter_slowly",
+  "text": "enter the water slowly to allow your body to adjust to the temperature, which can be hot, and greet others politely without loud talking",
+  "claim": "Kumano bureau: entering",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Enter the water slowly to allow your body to adjust to the temperature",
+   "Avoid yelling or talking in a loud voice"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_no_head",
+  "text": "do not put your head under the water, do not put soap or shampoo in the bath and do not put your towel in the bath",
+  "claim": "Kumano bureau: keep bath clean",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Do not put your head under the water in the bath",
+   "Do not put soap or shampoo in the bath",
+   "Do not put your towel in the bath"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_towel_fell",
+  "text": "if your towel falls into the bath, wring it out outside the bath",
+  "claim": "Kumano bureau: fallen towel",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "If your towel accidentally falls into the bath, wring it out outside the bath"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_stand_slowly",
+  "text": "stand up slowly in the bath, because standing too quickly could make you faint, and fainting in the bath is dangerous with many injuries reported every year, especially for first-timers who soak too long",
+  "claim": "Kumano bureau: stand slowly",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Stand up slowly in the bath",
+   "Fainting in the bath is dangerous"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_feel_ill",
+  "text": "watch your body temperature and, if you start feeling ill, get out of the bath",
+  "claim": "Kumano bureau: feel ill",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Watch your body temperature and try not to get too hot",
+   "If you start feeling ill, get out of the bath"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_swimsuit",
+  "text": "swimming suits are not allowed in most baths, a few outdoor baths allow them, and you should check with the accommodation first",
+  "claim": "Kumano bureau: swimsuits",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "No swimming suits are allowed",
+   "Please double check with the accommodation"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_photos",
+  "text": "in most baths taking photographs and videos is not allowed, and smoking in the bathing area is not allowed",
+  "claim": "Kumano bureau: photos",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "In most baths taking photographs and videos are not allowed",
+   "No smoking in bathing area"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_rehydrate",
+  "text": "drink something after you bathe, because it is important to rehydrate",
+  "claim": "Kumano bureau: rehydrate",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Drink something after you bath, it is important to rehydrate"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_tatami",
+  "text": "do not place a wet towel on tatami flooring mats",
+  "claim": "Kumano bureau: tatami",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Do not place your wet towel on tatami flooring mats"
+  ],
+  "topics": [
+   "how-to-stay-at-a-ryokan-in-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_three",
+  "text": "it is often recommended to bathe no more than three times a day",
+  "claim": "Kumano bureau: three times",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "It is often recommended to bathe no more than three times a day"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kb_dry_off",
+  "text": "dry off as much as you can before returning to the change room to keep it as dry as possible",
+  "claim": "Kumano bureau: dry off",
+  "source_name": "Tanabe City Kumano Tourism Bureau: How to Enjoy a Japanese Bath",
+  "source_url": "https://www.tb-kumano.jp/en/onsen/how-to-enjoy-a-japanese-bath/",
+  "must_contain": [
+   "Dry off as much as you can before returning to the change room"
+  ],
+  "topics": [
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]

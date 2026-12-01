@@ -3,7 +3,7 @@ title: How to Stay at a Ryokan in Japan: What to Expect and How to Book
 slug: how-to-stay-at-a-ryokan-in-japan
 description: What a ryokan stay includes, the etiquette JNTO says staff will explain, how meals and pricing work, and how to choose and book a traditional Japanese inn.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-01
 cluster: hotels
 affiliates: trip_kyoto_hotels | trip_hotels | booking | klook
 image_queries: ryokan room Japan futon | kaiseki cuisine Kyoto | Japanese garden ryokan
@@ -46,6 +46,8 @@ According to the guide, {{fact:ry_onsen}}. At the more deluxe places, {{fact:ry_
 
 {{photo:3|A stone lantern in the inner garden of a ryokan}}
 
+A hot-spring region's tourism bureau adds two details that matter at an inn. On the baths themselves, it says that {{fact:kb_switch}}. And on the room, {{fact:kb_tatami}}.
+
 {{tip|Ask at check-in when the baths are open and whether any are private and bookable. Many inns have a shared bath and a smaller family bath, and the rules differ between them.}}
 
 ## Pricing and what is included
@@ -78,7 +80,13 @@ For cheaper alternatives such as minshuku and pensions, see our [guide to budget
 
 If you want a tea experience during your trip, see our [Japanese tea ceremony for visitors](japanese-tea-ceremony-guide-etiquette-and-where-to-try.html).
 
+Last reviewed on 1 December 2026 against the JNTO pages and the Tanabe City Kumano Tourism Bureau bath guide cited in this guide.
+
 ## FAQ
+
+### Can the men's and women's baths change at a ryokan?
+
+Yes. The Kumano tourism bureau says some accommodations switch the baths between evening and next morning, so check which one you are entering each time.
 
 ### What is a ryokan?
 

@@ -465,3 +465,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - tohoku-travel-guide-sendai-aizu-aomori-and-beyond：東北観光推進機構（tohokukanko.jp）のホーム・交通ページを第2の出典として追加（東北の定義＝7県、東京から90分、函館から60分、新幹線・航空・高速バスの概算時間）。JNTOの時刻表ベースの時間との違いを明記。FAQ2件追加。新規fact 7件（tkn_*）。
 - aizukanko.com は英語ページが 401/404 で本文が取得できず見送り。
 - 2026-12-01 訂正：JR-Westの Kansai Area Pass ページが404になり fact jwk_area_ended を検証できなくなったため、事実を削除し、is-japan-rail-pass-worth-it（表の行とFAQ）と nara-day-trip-from-kyoto-osaka から該当の断定を外した。（直前の push ab10d98 はビルドの品質ゲート失敗のまま公開されたため、このコミットで修復。以後、push 前にビルドの終了コードを確認する。）
+
+## 2026-12-01 バッチ18（連続モード）
+- japan-onsen-etiquette：田辺市熊野観光協会「How to Enjoy a Japanese Bath」（暖簾の色・入れ替え制・事前のトイレと水分・貴金属とメガネ・湯船のルール・立ちくらみの危険・水着不可・撮影不可・上がった後の水分）を第3の出典として追加。JNTO/GO TOKYOの簡易版との違いを明記。FAQ1件追加。
+- how-to-stay-at-a-ryokan-in-japan：男湯・女湯の入れ替え、濡れタオルを畳に置かない、を追加。FAQ1件追加。
+- 新規fact 23件（kb_*）。
