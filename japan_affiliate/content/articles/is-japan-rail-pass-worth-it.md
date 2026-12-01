@@ -63,15 +63,14 @@ If you decide to buy, you can check availability and prices through {{aff:railpa
 
 ## Alternatives to the nationwide pass
 
-Regional passes cover a smaller area and often suit trips that stay in one part of the country. The Japan National Tourism Organization publishes {{fact:jnto_regional_passes}}. The operator's own pages show how much the rules differ from pass to pass. These are three JR-West passes, as the operator describes them:
+Regional passes cover a smaller area and often suit trips that stay in one part of the country. The Japan National Tourism Organization publishes {{fact:jnto_regional_passes}}. The operator's own pages show how much the rules differ from pass to pass. These are two JR-West passes, as the operator describes them:
 
 | Pass | What JR-West says it is for | What it cannot use |
 |---|---|---|
-| Kansai Area Pass | JR-West says that {{fact:jwk_area_ended}} | Not applicable: no longer sold |
 | Kansai WIDE Area Pass | JR-West says that {{fact:jw_wide_dest}} | JR-West says that {{fact:jw_wide_not}} |
 | Kansai-Hiroshima Area Pass | JR-West says that {{fact:jw_kh_valid}}, and that {{fact:jw_kh_ferry}} | JR-West says that {{fact:jw_kh_not}} |
 
-Our view: two things in that table are easy to miss. The Kansai Area Pass is no longer on sale, so any older advice that names it needs checking. And neither of the two remaining passes can be used on the Tokaido Shinkansen, so a Tokyo to Osaka leg is bought separately. Check what each pass includes, what it costs and which trains it covers, because the rules differ pass by pass.
+Our view: one thing in that table is easy to miss. Neither of the two passes can be used on the Tokaido Shinkansen, so a Tokyo to Osaka leg is bought separately. Pass lists change, so confirm on the operator's current page that the pass you want is still offered. Check what each pass includes, what it costs and which trains it covers, because the rules differ pass by pass.
 
 Eligibility is the same for all of them. JR-West says that {{fact:jw_elig}}. Our [guide to visas and entry](japan-visa-and-entry-basics.html) explains the tourist status that this refers to.
 
@@ -123,6 +122,6 @@ Compare the official online price with overseas agencies, and read the terms. Th
 
 Regional passes cover less area at a lower price. Check each operator's page for what is included.
 
-### Is the JR-West Kansai Area Pass still on sale?
+### Can I rely on an older guide's list of Kansai passes?
 
-JR-West says sales of the Kansai Area Pass ended on 30 September 2026, and that passes bought by that date stay valid for their validity period. The Kansai WIDE Area Pass and the Kansai-Hiroshima Area Pass remain on its pass list.
+Not without checking. Confirm on JR-West's current pass pages that the pass you want is still offered, and what it covers, before you plan around it.

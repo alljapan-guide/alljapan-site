@@ -30500,7 +30500,7 @@
   "must_contain": [
    "specifically a plan that covers medical care"
   ],
-  "verified_on": null,
+  "verified_on": "2026-12-01",
   "topics": [
    "japan-travel-insurance"
   ]
@@ -32194,21 +32194,6 @@
    "narita-and-haneda-airport-to-tokyo-how-to-get-to-the-city"
   ],
   "verified_on": "2026-12-01"
- },
- {
-  "id": "jwk_area_ended",
-  "text": "JR-West says sales of the Kansai Area Pass ended as of 30 September 2026, and passes bought by that date remain valid for their validity period",
-  "claim": "JR-West Kansai Area Pass sales ended",
-  "source_name": "JR-West: Kansai Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai/",
-  "must_contain": [
-   "Sales ended as of September 30, 2026",
-   "Passes purchased by September 30, 2026 will remain valid throughout the specified validity period"
-  ],
-  "topics": [
-   "nara-day-trip-from-kyoto-osaka"
-  ],
-  "verified_on": null
  },
  {
   "id": "kng_castle_walk",

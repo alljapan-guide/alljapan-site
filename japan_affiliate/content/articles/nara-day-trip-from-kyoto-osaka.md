@@ -44,7 +44,7 @@ Our view: this changes how to read the plan below. Kintetsu gives its times from
 
 ## Does a rail pass make sense?
 
-Probably not for Nara alone. The official Nara guide notes that {{fact:nara_passes}}, so a pass can make sense when Nara is one part of a longer trip. Check the list against the operator's own page before you plan around it: JR-West says that {{fact:jwk_area_ended}}. The two official sources therefore disagree about the Kansai Area Pass, and the operator's dated notice is the one to trust. Our view: for a single return trip from Kyoto or Osaka, compare the pass price with the cost of the two tickets before you buy. Our [rail pass guide](is-japan-rail-pass-worth-it.html) walks through that comparison.
+Probably not for Nara alone. The official Nara guide notes that {{fact:nara_passes}}, so a pass can make sense when Nara is one part of a longer trip. Check the list against the operator's own current pass page before you plan around it, since the operator's page is the one to trust on what is still offered. Our view: for a single return trip from Kyoto or Osaka, compare the pass price with the cost of the two tickets before you buy. Our [rail pass guide](is-japan-rail-pass-worth-it.html) walks through that comparison.
 
 ## Nara Park: the main attraction
 
