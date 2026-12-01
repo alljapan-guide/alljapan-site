@@ -3,7 +3,7 @@ title: Luggage Forwarding Limits in Japan: Size, Weight and Banned Items
 slug: luggage-forwarding-limits-japan
 description: What you can and cannot send by luggage forwarding in Japan: size and weight limits, banned items, compensation, tracking and how to pack, from JNTO.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-01
 cluster: planning
 affiliates: trip_airport_transfer | trip_insurance
 image_queries: Sagawa Express truck | Narita airport baggage carousel
@@ -20,6 +20,12 @@ On odd-sized items, it adds that {{fact:hfx_odd}}.
 
 Our view: measure and weigh your bag at home. The size basis is a total of dimensions, so a bag that looks small can still be over the limit when it is full.
 
+### Where two sources differ on weight
+
+JNTO gives a range for the weight limit, as quoted above. A local tourism bureau, writing about shipping luggage on the Kumano Kodo through Yamato Transport, gives a single figure. It says that {{fact:kl_size}}. The size rule is the same: the three dimensions are added together. The weight is where they differ, because JNTO's range runs higher than the bureau's 25 kg.
+
+Our view: plan for the lower number. A bag that is within 25 kg and 160 cm should be accepted wherever you send it, while a bag in the range between the two figures depends on the carrier and the route.
+
 ## What cannot be accepted
 
 JNTO's list is short but important. It says that {{fact:hf_refused}}.
@@ -35,6 +41,10 @@ JNTO describes the protections. It says that {{fact:hf_comp}}.
 For the amount, JNTO says that {{fact:hfx_odd}}. For service quality, {{fact:hf_def}}.
 
 Our view: the compensation limit is not a substitute for travel insurance, so keep valuable items out of the bag. Our [travel insurance guide](japan-travel-insurance.html) explains what a policy should cover, and you can compare plans on {{aff:trip_insurance|Trip.com}}. Read what the plan covers, its exclusions and the claim steps before you pay.
+
+## Packing rules from a rural hand-off
+
+Where bags are handed between a hotel and a driver rather than a counter, the rules about how a bag is packed matter more. The Kumano tourism bureau says that {{fact:kl_outside}}. It also says that {{fact:kl_tags}}.
 
 ## Tracking and timing
 
@@ -78,6 +88,8 @@ For other help, our [emergency numbers page](japan-emergency-numbers-for-tourist
 Our [airport to hotel guide](send-luggage-from-airport-to-hotel-japan.html) explains the arrival process, our [cost guide](luggage-forwarding-cost-japan.html) lists sample prices, our [storage guide](coin-lockers-and-luggage-storage-japan.html) covers lockers, and our [main luggage forwarding guide](japan-luggage-forwarding.html) covers the system overall. If you prefer a transfer to a delivery for the airport leg, you can compare options on {{aff:trip_airport_transfer|Trip.com}}.
 
 {{pick|Measure and weigh the bag, keep valuables and liquids out, and send it at least a day before you need it. This is our view, built on the JNTO limits above.}}
+
+Last reviewed on 1 December 2026 against the JNTO pages and the Tanabe City Kumano Tourism Bureau luggage page cited in this guide.
 
 ## FAQ
 

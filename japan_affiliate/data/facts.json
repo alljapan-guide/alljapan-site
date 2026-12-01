@@ -36410,5 +36410,190 @@
    "japan-onsen-etiquette"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_daily",
+  "text": "on the Kumano Kodo a daily luggage shuttle runs between accommodations booked through KUMANO TRAVEL, must be booked at least 20 days in advance, and lets you walk hands-free with just a day pack",
+  "claim": "Kumano bureau: daily shuttle",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "walk hands-free with just a day pack",
+   "between accommodations booked through KUMANO TRAVEL, and at least 20 days in advance"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_nochange",
+  "text": "daily shuttle bookings cannot be changed last minute on site, and no refunds are given for a decreased number of bags after confirmation and payment",
+  "claim": "Kumano bureau: no changes",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "NO last minute changes on-site",
+   "no refunds given for a decreased number of bags after confirmation and payment"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_outside",
+  "text": "you should put everything inside your bag and attach nothing to the outside such as an umbrella or plastic bags, or fees may be charged or pickup denied",
+  "claim": "Kumano bureau: nothing outside",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Put everything inside your bag and do not attach anything to the outside such as an umbrella or plastic bags",
+   "Additional fees may be charged or denial of pickup"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_tags",
+  "text": "service providers will likely attach delivery tags to your luggage, which you should not remove during your journey in the area",
+  "claim": "Kumano bureau: delivery tags",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Service providers will likely attach delivery tags to your luggage",
+   "do not remove them"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_arrival",
+  "text": "daily shuttle cannot be arranged last minute on arrival in Tanabe, so book it when you book your accommodation",
+  "claim": "Kumano bureau: book with lodging",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Daily luggage is not possible last minute upon your arrival in Tanabe",
+   "try to book it when you book your accommodations"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_nextday",
+  "text": "for next-day or later shipping, Yamato Transport and Yu-Pack through Japan Post ship luggage all over the country and do not need to be booked in advance",
+  "claim": "Kumano bureau: next-day shipping",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Yamato Transport and Yu-Pack through Japan Post are two companies that can ship luggage all over the country",
+   "do not need to be booked in advance"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_yamato",
+  "text": "Yamato Transport, often called TA-Q-BIN, can be arranged at major hotels, convenience stores, airports and other designated establishments, and it is advisable to set the same delivery date and time as your check-in",
+  "claim": "Kumano bureau: Yamato",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "This service is often called TA-Q-BIN",
+   "Can be arranged at major hotels, convenience stores, airports",
+   "same delivery date and time as when you plan to check in"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_size",
+  "text": "package size is calculated by adding length, width and height, and for many locations the maximum size is 160 cm and the maximum weight 25 kg",
+  "claim": "Kumano bureau: size and weight",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "The size of the package is calculated by adding the length , width , and height",
+   "maximum size is 160 cm, maximum weight 25 kg"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_pay",
+  "text": "you can pay when shipping, where only cash is accepted at most places, or the recipient can pay on delivery, in which case your accommodation must be able to receive the luggage",
+  "claim": "Kumano bureau: payment",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Only cash is accepted for this service at most places",
+   "The person receiving the luggage pays upon delivery",
+   "Be sure your booked accommodation can receive the luggage"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_waybill",
+  "text": "English is acceptable on the Yamato waybill, and a multiple baggage waybill can be used when shipping 2 to 5 bags",
+  "claim": "Kumano bureau: waybill",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Using English is acceptable",
+   "The multiple baggage waybill can be used when shipping 2 to 5 bags"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_sagawa",
+  "text": "with Sagawa at participating businesses you scan a QR code, select a language, register, pay online by credit card, print the label and leave the bag at the shop",
+  "claim": "Kumano bureau: Sagawa steps",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "SCAN corresponding QR code",
+   "SELECT language",
+   "PAY online with credit card",
+   "LEAVE bag at shop"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "kl_storage",
+  "text": "for people who do not need a daily shuttle, the Tanabe Tourist Information Center next to JR Kii-Tanabe Station stores luggage without advance reservation for up to one month, while the station coin lockers keep bags only 3 days including the drop-off day",
+  "claim": "Kumano bureau: storage",
+  "source_name": "Tanabe City Kumano Tourism Bureau: Luggage Shuttle & Storage",
+  "source_url": "https://www.tb-kumano.jp/en/resources/luggage-shuttle-storage/",
+  "must_contain": [
+   "Advance reservation is not required",
+   "Bags can be held up to one month at the center",
+   "bags are only kept in the locker for 3 days, including the day they were dropped off"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]

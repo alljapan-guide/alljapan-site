@@ -470,3 +470,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - japan-onsen-etiquette：田辺市熊野観光協会「How to Enjoy a Japanese Bath」（暖簾の色・入れ替え制・事前のトイレと水分・貴金属とメガネ・湯船のルール・立ちくらみの危険・水着不可・撮影不可・上がった後の水分）を第3の出典として追加。JNTO/GO TOKYOの簡易版との違いを明記。FAQ1件追加。
 - how-to-stay-at-a-ryokan-in-japan：男湯・女湯の入れ替え、濡れタオルを畳に置かない、を追加。FAQ1件追加。
 - 新規fact 23件（kb_*）。
+
+## 2026-12-01 バッチ19（連続モード）
+- japan-luggage-forwarding：田辺市熊野観光協会「Luggage Shuttle & Storage」を出典に、毎日シャトルと翌日以降配送の違い、ヤマト・ゆうパック・佐川、支払い、保管を追加。FAQ1件。
+- luggage-forwarding-limits-japan：重量上限の違い（JNTOは25〜30kg、観光協会は多くの地域で25kg）を明記、外側に物を付けない・タグを外さない等の梱包ルールを追加。金額は未掲載。
+- 新規fact 12件（kl_*）。
