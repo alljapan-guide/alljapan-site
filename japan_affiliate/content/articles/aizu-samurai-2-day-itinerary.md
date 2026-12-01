@@ -3,7 +3,7 @@ title: Aizu Samurai Itinerary: Tsurugajo Castle, Ouchi-juku and Kitakata
 slug: aizu-samurai-2-day-itinerary
 description: A 2-day Aizu itinerary from JNTO: Tsurugajo Castle, the samurai mansion, Mt. Iimori and Sazaedo, Ashinomaki Onsen, Ouchi-juku post town and Kitakata ramen.
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-02
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Tsuruga Castle Aizuwakamatsu | Aizu Sazaedo | Ouchijuku
@@ -75,6 +75,34 @@ If you have time, JNTO suggests going north. It says that {{fact:aiz_kitakata}}.
 
 For a drink, JNTO adds that {{fact:aiz_sake}}. And for a longer trip, {{fact:aiz_yonezawa}}.
 
+## What the city's own tourism bureau adds
+
+The Aizuwakamatsu Tourism Bureau publishes a first-timer's guide in Japanese. Reading it next to JNTO's itinerary shows where the two sources overlap and where each adds something. (The translations here are ours.)
+
+**The castle.** JNTO calls the red-tiled roof unusual for a Japanese castle. The bureau goes further: {{fact:ai_redroof}}. It also points to a tea room beside the castle: {{fact:ai_rinkaku}}. And on the other sites, {{fact:ai_other_sites}}.
+
+**The old streets.** Away from the castle, the bureau suggests a different kind of walk. {{fact:ai_nanokamachi}}. {{fact:ai_noguchi}}.
+
+**The story behind the place.** On the boys' unit that JNTO mentions, the bureau says that {{fact:ai_byakko}}. It also explains a local saying: {{fact:ai_ju}}. And if you are travelling in autumn, {{fact:ai_samuraiweek}} Check the dates with the bureau before you plan around it.
+
+**Eating and drinking.** JNTO focuses on Kitakata for food. The bureau lists what to try in Aizuwakamatsu itself. It says that {{fact:ai_food}}. It adds that {{fact:ai_izakaya}}.
+
+**Crafts and souvenirs.** On things you can paint or make, {{fact:ai_crafts}}. On buying one, {{fact:ai_plusone}}.
+
+**The two hot springs.** JNTO names Ashinomaki. The bureau names a second option and compares the two. {{fact:ai_higashiyama}}. {{fact:ai_ashi_cat}}.
+
+### Getting around the city
+
+JNTO uses the name "Aizu Loop Bus". The bureau's own pages give the two routes names, which helps when you read the bus signs.
+
+| Option | What the bureau says |
+|---|---|
+| Green loop bus (Haikara-san) | {{fact:ai_buses}} |
+| Tickets | {{fact:ai_pass}} |
+| Bicycle | {{fact:ai_bike}} |
+
+Our view: for two days the two-day card is the simpler choice if you plan to ride the loop buses several times, and a bicycle suits the flat streets near the station. Check the current ticket terms on the bureau's site before you buy.
+
 ## How to adapt the plan
 
 Our view: if you only have one day, choose the castle, the mansion and Sazaedo, and take the bus back to Koriyama in the evening. If you want a slower trip, add a night in Kitakata and plan a morning for the storehouses and ramen. If you travel in winter, check bus services and road conditions, since this is a snowy region.
@@ -95,7 +123,17 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the whole region at a glance, including routes, travel times and how to link the towns, see our [Tohoku travel guide](tohoku-travel-guide-sendai-aizu-aomori-and-beyond.html).
 
+Last reviewed on 2 December 2026 against the JNTO itinerary and the Aizuwakamatsu Tourism Bureau pages (in Japanese) cited in this guide.
+
 ## FAQ
+
+### What are the two hot springs near Aizuwakamatsu?
+
+The Aizuwakamatsu Tourism Bureau names Higashiyama Onsen, with its Taisho-style inns along a river, and Ashinomaki Onsen, in a gorge, which has a cat stationmaster at its station.
+
+### How should I buy an okiagari koboshi?
+
+The bureau says the Aizu way is to buy one more than the number of people in your family, with the wish that family and good fortune keep growing.
 
 ### How many days do you need for Aizu?
 

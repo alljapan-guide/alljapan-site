@@ -494,3 +494,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-01 バッチ23（連続モード）
 - kumano-kodo-pilgrimage-itinerary：熊野観光協会「Suggested Walks」を追加（滝尻王子〜本宮の2日間、本宮〜那智の2日間の距離・所要時間、初日の宿泊地、バスで分割可、連結）。比較表と FAQ1件。新規fact 9件（kwk_*）。#199/#200（aa6f2ef）成功を確認。
 - 熊野観光協会の model-itineraries ページは一覧のみで事実化できる本文が乏しく見送り。
+
+## 2026-12-02 定期作業（連続モード・夜間）
+- aizu-samurai-2-day-itinerary：会津若松観光ビューロー（aizukanko.com の日本語「はじめての会津若松」）を第2の出典として追加。天守閣の赤瓦（国内唯一）、茶室麟閣、七日町通り、白虎隊と什の掟、郷土料理、工芸、東山・芦ノ牧温泉、周遊バス（ハイカラさん・あかべぇ）・切符・自転車。FAQ2件。新規fact 17件（ai_*）。英語版は401だが日本語版は取得可能と判明。
+- 状況：#201（2106e5c）成功。未到達：odakyu-global.com、data.jma.go.jp、nikko-jp.org、go-shimanami.jp。aizukanko.com（日本語）・tobu.co.jp トップ(200)は到達可。

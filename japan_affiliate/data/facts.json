@@ -37277,5 +37277,272 @@
    "kumano-kodo-pilgrimage-itinerary"
   ],
   "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_redroof",
+  "text": "the Aizuwakamatsu tourism bureau says Tsuruga Castle's keep with its red tiles is the only one of its kind in Japan, and that it withstood a month of attacks in the Boshin War",
+  "claim": "Aizu bureau: red-tiled keep",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "赤瓦を纏った天守閣は国内唯一の姿",
+   "1ヶ月もの猛攻に耐え抜いた"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_rinkaku",
+  "text": "after the keep you can visit the Rinkaku tea room, where the tea culture preserved here by Shoan, the son of Sen no Rikyu, can be experienced",
+  "claim": "Aizu bureau: Rinkaku tea room",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "茶室「麟閣（りんかく）」",
+   "千利休の子・少庵がこの地で守り伝えた「抹茶文化」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_other_sites",
+  "text": "the city also has the wooden double-helix Sazaedo, the Nisshinkan domain school and the Aizu Buke Yashiki samurai residence",
+  "claim": "Aizu bureau: other history sites",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "木造の二重らせん構造を持つ「さざえ堂」",
+   "會津藩校日新館",
+   "会津武家屋敷"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_samuraiweek",
+  "text": "in November the Aizu SAMURAI WEEK samurai festival offers martial arts demonstrations and experiences",
+  "claim": "Aizu bureau: Samurai Week",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "11月に行われる「會津 SAMURAI WEEK（サムライフェス）」",
+   "迫力ある武術の演舞"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_nanokamachi",
+  "text": "Nanokamachi Street has western-style buildings and storehouses from the Meiji to early Showa era, select shops and retro cafes, and you can rent a kimono to walk it",
+  "claim": "Aizu bureau: Nanokamachi Street",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "七日町（なのかまち）通り",
+   "明治から昭和初期にかけて建てられたハイカラな洋館や蔵",
+   "着物をレンタルして散策"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_noguchi",
+  "text": "Noguchi Hideyo Seishun-dori is a cobbled street crossing Nanokamachi, and the Noguchi Hideyo Seishun-kan building houses a coffee shop on its ground floor",
+  "claim": "Aizu bureau: Noguchi Hideyo street",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "石畳の「野口英世青春通り」",
+   "野口英世青春館"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_byakko",
+  "text": "Iimoriyama is where the Byakkotai, boys of 16 to 17, took their own lives, and from the summit you look down on the castle and townscape",
+  "claim": "Aizu bureau: Iimoriyama",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "16〜17歳の少年たちで結成された「白虎隊」",
+   "鶴ヶ城と美しい城下町の全景"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_ju",
+  "text": "the saying \"Naranu mono wa naranu\" comes from the ju groups in which samurai boys aged 6 to 9 learned how to behave, and it is still passed on in Aizu",
+  "claim": "Aizu bureau: Ju no Okite",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "6〜9歳の藩士の男子が地域ごとに「什」というグループを作り",
+   "「ならぬものはならぬ」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_food",
+  "text": "local dishes include kozuyu, herring pickled with sansho, miso dengaku, Aizu soba, sauce katsudon, horse sashimi and salt ramen",
+  "claim": "Aizu bureau: local food",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "「こづゆ」",
+   "「にしんの山椒漬け」",
+   "「味噌田楽」",
+   "「会津そば」",
+   "「ソースカツ丼」",
+   "「馬刺し」",
+   "「山塩ラーメン」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_izakaya",
+  "text": "Aizuwakamatsu has a very large number of izakaya for its population",
+  "claim": "Aizu bureau: izakaya",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "人口に対する居酒屋の数が非常に多い"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_crafts",
+  "text": "traditional crafts you can try painting or making include akabeko, okiagari koboshi, Aizu painted candles, Keizan ware, Aizu lacquerware and Aizu cotton",
+  "claim": "Aizu bureau: crafts",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "赤べこ",
+   "起き上がり小法師",
+   "会津絵ろうそく",
+   "慶山焼",
+   "会津漆器",
+   "会津木綿"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_plusone",
+  "text": "the Aizu way to buy an okiagari koboshi is one more than the number of people in your family, in the hope that family and good fortune will keep growing",
+  "claim": "Aizu bureau: plus one",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "家族の人数より「＋1個」多く買うのが会津流"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_higashiyama",
+  "text": "Higashiyama Onsen has inns along the Yu River with Taisho-romance wooden buildings and a geisha culture still carried on",
+  "claim": "Aizu bureau: Higashiyama Onsen",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "東山（ひがしやま）温泉",
+   "大正ロマンの風情",
+   "芸妓（げいぎ）文化"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_ashi_cat",
+  "text": "Ashinomaki Onsen sits in the Agagawa gorge, its station is known for a cat stationmaster, and a snow park opens only in winter",
+  "claim": "Aizu bureau: Ashinomaki Onsen",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "阿賀川の渓谷に抱かれた「芦ノ牧（あしのまき）温泉」",
+   "「ねこ駅長」",
+   "冬期限定で「芦ノ牧温泉スノーパーク」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_buses",
+  "text": "two machi-naka loop bus routes run in the city: the green Haikara-san goes counterclockwise from Nanokamachi to Tsuruga Castle and Iimoriyama, and the red Akabeko goes clockwise",
+  "claim": "Aizu bureau: loop buses",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "「まちなか周遊バス」",
+   "「ハイカラさん」は七日町から鶴ヶ城、飯盛山へと「反時計回り」",
+   "「あかべぇ」は主要スポットを「時計回り」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_pass",
+  "text": "a one-day free ride ticket or the two-day Aizu Gurutto Card gives unlimited rides on the loop buses",
+  "claim": "Aizu bureau: bus tickets",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "「1日フリー乗車券」",
+   "「会津ぐるっとカード（2日間有効）」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "ai_bike",
+  "text": "rental cycles are an option, with electric bikes from the station and ordinary share bikes for getting on and off around the city",
+  "claim": "Aizu bureau: bicycles",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): first-timer guide",
+  "source_url": "https://www.aizukanko.com/feature/hajimete",
+  "must_contain": [
+   "駅からは「電動自転車」",
+   "「普通自転車」のシェアリング"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-01"
  }
 ]
