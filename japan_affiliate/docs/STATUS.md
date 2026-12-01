@@ -460,3 +460,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-01 バッチ16（連続モード・新規許可ホスト利用）
 - kumano-kodo-pilgrimage-itinerary：田辺市熊野観光協会（tb-kumano.jp）の Tips & Safety / Nakahechi を第2の出典として追加（難易度、路面、日没、天候・台風、服装・装備、予約・現金・バス、閉鎖情報の確認、荷物シャトル）。JNTOとの強調点の違いを明記。FAQ3件追加。新規fact 15件（kmt_*）。個別の閉鎖・迂回情報は日付が変わるため事実化せず、現行ページの確認を促す形にした。
 - 東北観光推進機構（tohokukanko.jp）のイベント/祭りページは年ごとに日程が変わるため見送り。東武は非JSで本文が取得できない（空）。odakyu-global.com・data.jma.go.jp・nikko-jp.org・go-shimanami.jp は引き続き未到達。aizukanko.com は英語トップが404のため要URL調査。
+
+## 2026-12-01 バッチ17（連続モード）
+- tohoku-travel-guide-sendai-aizu-aomori-and-beyond：東北観光推進機構（tohokukanko.jp）のホーム・交通ページを第2の出典として追加（東北の定義＝7県、東京から90分、函館から60分、新幹線・航空・高速バスの概算時間）。JNTOの時刻表ベースの時間との違いを明記。FAQ2件追加。新規fact 7件（tkn_*）。
+- aizukanko.com は英語ページが 401/404 で本文が取得できず見送り。

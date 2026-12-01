@@ -30500,7 +30500,7 @@
   "must_contain": [
    "specifically a plan that covers medical care"
   ],
-  "verified_on": "2026-12-01",
+  "verified_on": null,
   "topics": [
    "japan-travel-insurance"
   ]
@@ -32208,7 +32208,7 @@
   "topics": [
    "nara-day-trip-from-kyoto-osaka"
   ],
-  "verified_on": "2026-12-01"
+  "verified_on": null
  },
  {
   "id": "kng_castle_walk",
@@ -35982,6 +35982,110 @@
   ],
   "topics": [
    "kumano-kodo-pilgrimage-itinerary"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_region",
+  "text": "the Tohoku Tourism Promotion Organization defines Tohoku as the northeastern region of Honshu with seven prefectures: Aomori, Iwate, Miyagi, Akita, Yamagata, Fukushima and Niigata",
+  "claim": "Tohoku organization: seven prefectures",
+  "source_name": "Tohoku Tourism Promotion Organization: Home",
+  "source_url": "https://www.tohokukanko.jp/en/index.html",
+  "must_contain": [
+   "Tohoku refers to the northeastern region of Honshu, Japan, which consists of seven prefectures: Aomori, Iwate, Miyagi, Akita, Yamagata, Fukushima, and Niigata"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_90",
+  "text": "Miyagi and Fukushima prefectures can be reached from Tokyo in about 90 minutes by shinkansen",
+  "claim": "Tohoku organization: 90 minutes",
+  "source_name": "Tohoku Tourism Promotion Organization: Home",
+  "source_url": "https://www.tohokukanko.jp/en/index.html",
+  "must_contain": [
+   "You can reach Miyagi and Fukushima prefectures from Tokyo in just 90 minutes using the shinkansen"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_hakodate",
+  "text": "Aomori Prefecture can be reached from Hakodate in Hokkaido in about 60 minutes",
+  "claim": "Tohoku organization: from Hakodate",
+  "source_name": "Tohoku Tourism Promotion Organization: Home",
+  "source_url": "https://www.tohokukanko.jp/en/index.html",
+  "must_contain": [
+   "You can also access Aomori Prefecture from Hakodate (Hokkaido) in only 60 minutes"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_network",
+  "text": "Tohoku has a good road and public transport network, you can hire a car or use public transport according to your plan, and combined tickets such as Rail and Drive offers are available",
+  "claim": "Tohoku organization: transport network",
+  "source_name": "Tohoku Tourism Promotion Organization: Transport",
+  "source_url": "https://www.tohokukanko.jp/en/transport/index.html",
+  "must_contain": [
+   "Tohoku has a good road and public transport network",
+   "Hire a car or take public transport according to your holiday plan",
+   "Rail and Drive offers"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_train",
+  "text": "the Tohoku Shinkansen from Tokyo to Shin-Aomori takes approximately 3 hours",
+  "claim": "Tohoku organization: train time",
+  "source_name": "Tohoku Tourism Promotion Organization: Transport",
+  "source_url": "https://www.tohokukanko.jp/en/transport/index.html",
+  "must_contain": [
+   "Tokyo - Shin-Aomori",
+   "Approx. 3 hr"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_air",
+  "text": "Japan Airlines flies from Haneda to Aomori Airport and to Misawa Airport in approximately 1 hour 20 minutes",
+  "claim": "Tohoku organization: flights",
+  "source_name": "Tohoku Tourism Promotion Organization: Transport",
+  "source_url": "https://www.tohokukanko.jp/en/transport/index.html",
+  "must_contain": [
+   "Haneda Airport - Aomori Airport",
+   "Haneda Airport - Misawa Airport",
+   "Approx. 1 hr 20 min"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
+  ],
+  "verified_on": "2026-12-01"
+ },
+ {
+  "id": "tkn_bus",
+  "text": "an express bus from Tokyo to around Aomori Station takes approximately 9 hours 30 minutes",
+  "claim": "Tohoku organization: express bus",
+  "source_name": "Tohoku Tourism Promotion Organization: Transport",
+  "source_url": "https://www.tohokukanko.jp/en/transport/index.html",
+  "must_contain": [
+   "Getting to Tohoku by express bus",
+   "Approx. 9 hr 30 min"
+  ],
+  "topics": [
+   "tohoku-travel-guide-sendai-aizu-aomori-and-beyond"
   ],
   "verified_on": "2026-12-01"
  }

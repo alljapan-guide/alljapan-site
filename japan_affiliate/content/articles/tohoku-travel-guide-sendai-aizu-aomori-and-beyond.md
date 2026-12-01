@@ -3,7 +3,7 @@ title: Tohoku Travel Guide: Sendai, Aizu, Akita, Aomori and How to Link Them
 slug: tohoku-travel-guide-sendai-aizu-aomori-and-beyond
 description: A Tohoku planning hub: how to get there, which 2-5 day JNTO route suits bays, samurai history, forests or festivals, and how to link Sendai, Aizu and Aomori.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-01
 cluster: itineraries
 affiliates: trip_trains | trip_things | klook | viator
 image_queries: Sendai Tanabata festival decorations | Matsushima Bay Miyagi | Nebuta festival Aomori
@@ -21,6 +21,18 @@ type: flow
 caption: A simple way to plan a Tohoku trip
 steps: Choose how many days you have | Two days: one route, Aizu or the Shirakami forest | Three days: Sendai, Matsushima and Akiu | Three to five days in summer: the festival circuit | Book the long bus or train legs first
 ```
+
+### A second view from the regional tourism organization
+
+The Tohoku Tourism Promotion Organization, which runs the region's own visitor site, frames the same trip a little differently. It defines the region this way: {{fact:tkn_region}}. That is wider than some maps suggest, and it matters if you see Niigata listed in a Tohoku itinerary.
+
+On speed, it says that {{fact:tkn_90}}, and that {{fact:tkn_hakodate}}.
+
+Its transport page compares three ways to reach the far north. By train, {{fact:tkn_train}}. By air, {{fact:tkn_air}}. And by road, {{fact:tkn_bus}}. The figures are given as approximate, and JNTO's own timetable-based figure for the same trip is slightly longer, so treat the timings as a guide and check a live timetable.
+
+For getting around once there, the organization says that {{fact:tkn_network}}.
+
+Our view: for a trip that already uses a rail pass or reserved seats, the shinkansen is the simple choice. The flight and the overnight bus only make sense if your starting point or your budget changes the arithmetic.
 
 ## Four JNTO routes, side by side
 
@@ -71,7 +83,7 @@ Our view: the festival circuit is the most rewarding Tohoku trip, and the hardes
 | You want souvenirs | Add a stop in Sendai | Our [Tohoku souvenirs guide](tohoku-souvenirs.html) lists ideas |
 | You have only 2 days | Aizu or Shirakami | Each is a 2-day JNTO plan |
 
-Last reviewed on 12 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 1 December 2026 against the JNTO and Tohoku Tourism Promotion Organization pages cited in this guide.
 
 ## Getting around Tohoku
 
@@ -90,6 +102,14 @@ For the autumn colour spots JNTO recommends, including Goshikinuma, Showa Kinen 
 If your plan includes a hot spring, our [onsen etiquette guide](japan-onsen-etiquette.html) explains the rules, including the tattoo policy.
 
 ## FAQ
+
+### Which prefectures count as Tohoku?
+
+The Tohoku Tourism Promotion Organization lists seven: Aomori, Iwate, Miyagi, Akita, Yamagata, Fukushima and Niigata.
+
+### Can I fly to northern Tohoku instead of taking the train?
+
+The regional tourism organization lists Japan Airlines flights from Haneda to Aomori and Misawa airports, taking approximately 1 hour 20 minutes.
 
 ### How many days do you need for Tohoku?
 
