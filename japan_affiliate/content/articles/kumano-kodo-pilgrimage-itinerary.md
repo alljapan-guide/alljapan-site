@@ -3,7 +3,7 @@ title: Kumano Kodo Pilgrimage: A 2-3 Day Itinerary to Nachi Falls
 slug: kumano-kodo-pilgrimage-itinerary
 description: A 2-3 day Kumano Kodo itinerary from JNTO: getting to Hongu Taisha, Oyunohara, Kawayu Onsen, Hayatama Taisha, Nachi Taisha and Nachi Falls.
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-01
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_osaka_hotels
 image_queries: Kumano Hongu Taisha | Oyunohara torii
@@ -72,6 +72,24 @@ Our view: if you have only two days, keep Hongu Taisha, Kawayu and Nachi, and sk
 
 For a longer route that links this region with other pilgrimage sites, our [Shikoku itinerary](shikoku-6-day-itinerary.html) shows another walking-friendly region, and our [shrine etiquette guide](shinto-shrine-etiquette.html) explains how to behave at a shrine.
 
+## What the local tourism bureau adds
+
+The Tanabe City Kumano Tourism Bureau, which runs the official Kumano Kodo site, gives practical detail that a national overview leaves out. On the route itself, it says that {{fact:kmt_nakahechi_core}}.
+
+**How hard it is.** The bureau is blunt: {{fact:kmt_difficulty}}. On the ground, it says that {{fact:kmt_surface}}.
+
+**Daylight and weather.** On the light, {{fact:kmt_daylight}}. On the climate, {{fact:kmt_weather}}. And on storms, {{fact:kmt_typhoon}}.
+
+**Clothes and kit.** {{fact:kmt_clothing}}. On gear, {{fact:kmt_gear}}.
+
+**Booking, cash and buses.** The bureau stresses that {{fact:kmt_booking}}. On money, {{fact:kmt_cash}}. For transport, {{fact:kmt_bus_peak}}.
+
+{{warn|Check closures before you go. The bureau says that {{fact:kmt_closures}}. Closures change, so read the current page rather than relying on any guide, including ours.}}
+
+Some of this overlaps with the JNTO page, but the emphasis differs. JNTO presents the shrines and the bus links as the highlights of a short visit, while the local bureau treats the trail as a physically demanding mountain walk and spends its space on safety. Our view: both are right, and the difference is whether you only ride between shrines or walk part of the old route. For the walk, follow the bureau's advice that {{fact:kmt_guidelines}}.
+
+If you carry a pack, the bureau suggests that {{fact:kmt_shuttle}}. On language, {{fact:kmt_english}}.
+
 ## Who this trip suits
 
 Our view: the Kumano Kodo suits travellers who like walking, quiet places and slow travel, and it is a poor fit for a tight schedule. The shrines are far from the main rail lines, so the real cost of the trip is time, not distance. If you can only spare two days, treat it as a taste of the route rather than a full pilgrimage. Book your accommodation before you go, because the choices in small villages are limited, and keep the first and last bus times in your phone so that you always know your fallback if a walk takes longer than planned.
@@ -86,7 +104,21 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 If you prefer to drive, our [car rental guide](renting-a-car-in-japan-driving-permit-guide.html) explains the permit and the rules.
 
+Last reviewed on 1 December 2026 against the JNTO pages and the Tanabe City Kumano Tourism Bureau pages cited in this guide.
+
 ## FAQ
+
+### Is the Kumano Kodo hard to walk?
+
+The local tourism bureau says it is not technically difficult but is physically challenging, with many steep climbs that people often underestimate.
+
+### Can I pay by card along the Kumano Kodo?
+
+The bureau advises carrying enough yen in cash, since many facilities do not accept credit cards and places to exchange money are limited.
+
+### Do I need to book accommodation in advance?
+
+Yes. The bureau says walking up without a booking is not common in Japan and that places to stay along the trail are limited.
 
 ### How many days do you need for the Kumano Kodo?
 

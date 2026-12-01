@@ -456,3 +456,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-11-30 バッチ15（連続モード）
 - tax-free-shopping-in-japan-refund-method：GO TOKYO「Tax-Free Shopping」（対象者・パスポート原本・Visit Japan Web・還付のタイミング・ロゴ）を第2の出典として追加。金額は不使用。FAQ1件追加。新規fact 6件（gt_tx_*）。
 - 新たに到達できたGO TOKYOページは尽きた（残りは404か、既出）。次は許可ホスト追加の判断をオーナーに仰ぐ。
+
+## 2026-12-01 バッチ16（連続モード・新規許可ホスト利用）
+- kumano-kodo-pilgrimage-itinerary：田辺市熊野観光協会（tb-kumano.jp）の Tips & Safety / Nakahechi を第2の出典として追加（難易度、路面、日没、天候・台風、服装・装備、予約・現金・バス、閉鎖情報の確認、荷物シャトル）。JNTOとの強調点の違いを明記。FAQ3件追加。新規fact 15件（kmt_*）。個別の閉鎖・迂回情報は日付が変わるため事実化せず、現行ページの確認を促す形にした。
+- 東北観光推進機構（tohokukanko.jp）のイベント/祭りページは年ごとに日程が変わるため見送り。東武は非JSで本文が取得できない（空）。odakyu-global.com・data.jma.go.jp・nikko-jp.org・go-shimanami.jp は引き続き未到達。aizukanko.com は英語トップが404のため要URL調査。
