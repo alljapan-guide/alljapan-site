@@ -106,6 +106,23 @@ JNTO uses the name "Aizu Loop Bus". The bureau's own pages give the two routes n
 
 Our view: for two days the two-day card is the simpler choice if you plan to ride the loop buses several times. A bicycle suits the flat streets near the station in the warm months, but the rental stops for winter, so a winter trip should plan on buses. If you are staying at Higashiyama or Ashinomaki, the luggage service means you can sightsee in the city without carrying a bag. Check the current terms on the bureau's site before you buy or book.
 
+## Spot by spot: practical details from the bureau
+
+The bureau's individual spot pages (in Japanese) add timing, access and accessibility details that the JNTO itinerary does not give. Check each spot's own page for current hours, since the bureau notes that information may change.
+
+| Spot | What to know |
+|---|---|
+| Tsuruga Castle | {{fact:as_castle_origin}}. Inside, {{fact:as_castle_inside}}. Access: {{fact:as_castle_access}} |
+| Castle seasons | {{fact:as_castle_events}} |
+| Aizu Sazaedo | {{fact:as_saza_name}}. {{fact:as_saza_turns}}. Hours: {{fact:as_saza_hours}}. Access: {{fact:as_saza_access}} |
+| Iimoriyama slope | {{fact:as_slope}}. Hours: {{fact:as_slope_hours}} |
+| Byakkotai graves | {{fact:as_byakko}}. {{fact:as_byakko_rites}} |
+| Aizu Buke Yashiki | {{fact:as_yashiki}}. Access: {{fact:as_yashiki_access}}. {{fact:as_yashiki_step}} |
+
+The castle's origin story differs slightly between the two sources. JNTO gives a year for the first building, while the bureau describes it as about 640 years ago, which is consistent with the same date. The two agree that the present keep is a reconstruction, with the bureau giving 1965 as the year.
+
+Our view: the three details that most change a plan are the stairs inside the castle keep, the fact that the slope conveyor cannot carry wheelchairs or strollers, and the shorter winter hours at Sazaedo. If anyone in your group has limited mobility, plan the castle grounds and the museum shop rather than the keep, and decide about Iimoriyama on the day.
+
 ## How to adapt the plan
 
 Our view: if you only have one day, choose the castle, the mansion and Sazaedo, and take the bus back to Koriyama in the evening. If you want a slower trip, add a night in Kitakata and plan a morning for the storehouses and ramen. If you travel in winter, check bus services and road conditions, since this is a snowy region.
@@ -129,6 +146,10 @@ For the whole region at a glance, including routes, travel times and how to link
 Last reviewed on 2 December 2026 against the JNTO itinerary and the Aizuwakamatsu Tourism Bureau pages (in Japanese) cited in this guide.
 
 ## FAQ
+
+### Is Aizuwakamatsu accessible for wheelchairs and strollers?
+
+Partly. The tourism bureau says the interior of the Tsuruga Castle keep is entirely stairs, the Iimoriyama slope conveyor cannot carry wheelchairs or strollers, and the historic zones at Aizu Buke Yashiki have steps.
 
 ### What are the two hot springs near Aizuwakamatsu?
 

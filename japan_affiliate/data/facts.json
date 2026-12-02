@@ -38132,5 +38132,242 @@
    "kawagoe-day-trip-from-tokyo"
   ],
   "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_castle_origin",
+  "text": "Tsuruga Castle began about 640 years ago when Ashina Naomori built its predecessor Higashi-Kurokawa-kan, was demolished in the Meiji era and rebuilt in 1965, and the red-tiled keep recreates its appearance at the end of the Edo period",
+  "claim": "Aizu bureau: castle history",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Tsuruga Castle",
+  "source_url": "https://www.aizukanko.com/spot/134",
+  "must_contain": [
+   "約640年前",
+   "「東黒川館」",
+   "1965年に再建",
+   "幕末当時の姿を再現した「赤瓦」の天守閣"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_castle_inside",
+  "text": "the inside of the Tsuruga Castle keep is a museum on Aizu history, the top floor has views of Mt. Bandai and the Aizu basin, and the interior consists entirely of stairs",
+  "claim": "Aizu bureau: castle interior",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Tsuruga Castle",
+  "source_url": "https://www.aizukanko.com/spot/134",
+  "must_contain": [
+   "天守内部は会津の歴史に深く触れられる博物館",
+   "磐梯山や会津盆地の絶景が一望できます",
+   "天守閣内部は全て階段となっています"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_castle_events",
+  "text": "Tsuruga Castle hosts a spring cherry blossom festival, the Aizu Festival in September and a winter painted-candle festival, and the keep is lit up at night in each season",
+  "claim": "Aizu bureau: castle events",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Tsuruga Castle",
+  "source_url": "https://www.aizukanko.com/spot/134",
+  "must_contain": [
+   "鶴ヶ城さくらまつり",
+   "9月の「会津まつり」",
+   "「会津絵ろうそくまつり」",
+   "ライトアップ"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_castle_access",
+  "text": "the castle is about a 5-minute walk from the Tsuruga-jo Iriguchi stop of the loop buses Haikara-san and Akabeko",
+  "claim": "Aizu bureau: castle access",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Tsuruga Castle",
+  "source_url": "https://www.aizukanko.com/spot/134",
+  "must_contain": [
+   "「鶴ヶ城入口」下車、徒歩約5分"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_saza_name",
+  "text": "Aizu Sazaedo, formally Entsu Sanso-do, is a hexagonal three-storey building 16.5 m tall whose double spiral means that paths up and down never cross, and it is designated an Important Cultural Property",
+  "claim": "Aizu bureau: Sazaedo structure",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Sazaedo",
+  "source_url": "https://www.aizukanko.com/spot/138",
+  "must_contain": [
+   "六角三層、高さ16.5m",
+   "円通三匝堂",
+   "上りと下りが一度も交差しません",
+   "国の重要文化財"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_saza_turns",
+  "text": "the Sazaedo ramp goes around one and a half turns up and one and a half down, three turns in all, and in the old days it offered a way to complete the 33 Kannon pilgrimage in one place",
+  "claim": "Aizu bureau: Sazaedo pilgrimage",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Sazaedo",
+  "source_url": "https://www.aizukanko.com/spot/138",
+  "must_contain": [
+   "上りに一回転半、下りに一回転半と、計三回巡る道のり",
+   "一箇所で三十三観音巡礼が叶う"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_saza_hours",
+  "text": "Sazaedo is open from 8:15 to sunset from April to November and from 9:00 to 16:00 from December to March, with no regular closing day",
+  "claim": "Aizu bureau: Sazaedo hours",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Sazaedo",
+  "source_url": "https://www.aizukanko.com/spot/138",
+  "must_contain": [
+   "4月〜11月 8:15～日没",
+   "12月〜3月 9:00～16:00",
+   "休業日 無休"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_saza_access",
+  "text": "Sazaedo is about a 7-minute walk from the Iimoriyama-shita stop of the loop buses",
+  "claim": "Aizu bureau: Sazaedo access",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Sazaedo",
+  "source_url": "https://www.aizukanko.com/spot/138",
+  "must_contain": [
+   "「飯盛山下」下車、徒歩約7分"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_slope",
+  "text": "the Iimoriyama slope conveyor carries you up the steep stone steps to the Byakkotai graves, going down is on a gentle slope, and wheelchairs and strollers cannot stay on the conveyor",
+  "claim": "Aizu bureau: slope conveyor",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Iimoriyama slope conveyor",
+  "source_url": "https://www.aizukanko.com/spot/535",
+  "must_contain": [
+   "途中急な石段が待ち受けています",
+   "動く坂道・スロープコンベア",
+   "「車イス」や「ベビーカー」などに乗ったままのご利用はできません"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_slope_hours",
+  "text": "the slope conveyor runs from 8:00 to 17:00 from 21 March to 20 November and from 9:00 to 16:00 from 21 November to 20 March, and winter operation should be confirmed by phone",
+  "claim": "Aizu bureau: slope conveyor hours",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Iimoriyama slope conveyor",
+  "source_url": "https://www.aizukanko.com/spot/535",
+  "must_contain": [
+   "8:00～17:00(3月21日～11月20日)",
+   "9:00～16:00(11月21日～3月20日)",
+   "冬期間の運行については電話にてお問い合わせ下さい"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_byakko",
+  "text": "the Byakkotai were boys aged 16 to 17, the Shichu Niban-tai unit asked to go to the front, saw black smoke over the castle from Iimoriyama and took their own lives, and Iinuma Sadakichi was the only survivor to hand down their story",
+  "claim": "Aizu bureau: Byakkotai story",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Byakkotai graves",
+  "source_url": "https://www.aizukanko.com/spot/137",
+  "must_contain": [
+   "16〜17歳の少年たち",
+   "「士中二番隊」",
+   "黒煙に包まれる鶴ヶ城",
+   "唯一命を取り留めた飯沼貞吉"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_byakko_rites",
+  "text": "memorial ceremonies are held twice a year in spring and autumn at the graves, with a Byakkotai sword dance dedicated to the spirits",
+  "claim": "Aizu bureau: memorial ceremonies",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Byakkotai graves",
+  "source_url": "https://www.aizukanko.com/spot/137",
+  "must_contain": [
+   "春と秋の年2回行われる墓前祭",
+   "「白虎隊剣舞」"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_yashiki",
+  "text": "the Aizu Buke Yashiki main building faithfully reproduces the residence of the chief retainer Saigo Tanomo, with 38 rooms on a site of about 2,300 tsubo, and also has a history museum and the prefecturally designated Important Cultural Property Old Nakahata Jinya",
+  "claim": "Aizu bureau: Buke Yashiki",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Aizu Buke Yashiki",
+  "source_url": "https://www.aizukanko.com/spot/46",
+  "must_contain": [
+   "西郷頼母の邸宅を忠実に復元",
+   "2,300坪",
+   "38もの部屋",
+   "旧中畑陣屋"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_yashiki_access",
+  "text": "Aizu Buke Yashiki is about 15 minutes by the Akabeko loop bus from Aizuwakamatsu Station or about 7 minutes by taxi, and the Higashiyama hot spring is a 15-minute walk away",
+  "claim": "Aizu bureau: Buke Yashiki access",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Aizu Buke Yashiki",
+  "source_url": "https://www.aizukanko.com/spot/46",
+  "must_contain": [
+   "あかべぇで約15分",
+   "タクシーで約7分",
+   "徒歩15分ほどの場所には"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "as_yashiki_step",
+  "text": "the historic viewing zones of Aizu Buke Yashiki have steps, so wheelchair access is only partly possible, while the shop and restaurant are generally barrier-free",
+  "claim": "Aizu bureau: Buke Yashiki accessibility",
+  "source_name": "Aizuwakamatsu Tourism Bureau (Japanese site): spot page for Aizu Buke Yashiki",
+  "source_url": "https://www.aizukanko.com/spot/46",
+  "must_contain": [
+   "歴史的な観覧ゾーンについては段差がございます"
+  ],
+  "topics": [
+   "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
  }
 ]
