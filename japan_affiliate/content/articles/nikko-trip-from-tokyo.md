@@ -3,7 +3,7 @@ title: Nikko Trip from Tokyo: Toshogu, Lake Chuzenji and a 2-Day Plan
 slug: nikko-trip-from-tokyo
 description: How to visit Nikko from Tokyo using JNTO: trains and the Nikko pass, Rinnoji and Toshogu, the Iroha-zaka bus, Akechidaira, Lake Chuzenji and Kegon Falls.
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-02
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Nikko Toshogu Shrine Yomeimon | Rinno-ji Temple Nikko | Irohazaka Nikko road | Kegon Falls Nikko
@@ -27,6 +27,16 @@ type: flow
 caption: The Nikko route in the JNTO itinerary
 steps: Take a bus from JR Nikko Station to the shrine and temple area | Visit Rinnoji, Toshogu and Futarasan | Ride the Iroha-zaka bus to the Akechidaira Ropeway viewpoint | Finish at Lake Chuzenji and Kegon-no-taki Falls
 ```
+
+### What the railway's own pass list shows
+
+JNTO names one pass. Tobu's Japanese ticket page, which we have translated, shows that there are several, each for a different part of the area. It lists separate digital free passes for several zones. Specifically, {{fact:tb_nikko_list}}.
+
+For the rail alone, the railway sells a one-day ticket. It says that {{fact:tb_nikko_train}}. And on where to buy it, {{fact:tb_nikko_where}}.
+
+If you are going further, {{fact:tb_nikko_aizu}} Our [Aizu itinerary](aizu-samurai-2-day-itinerary.html) and [Tohoku guide](tohoku-travel-guide-sendai-aizu-aomori-and-beyond.html) cover that direction.
+
+Our view: choose the pass by the zone you will really visit. A day at the shrines and temples is a different pass from a day at Lake Chuzenji and Kegon Falls, so read the coverage on Tobu's page before buying. Check the current fares there, and remember that limited express tickets are separate.
 
 ## The shrines and temples
 
@@ -88,7 +98,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the whole Tokyo area at a glance, including travel times, day trips and two-day escapes, see our [Kanto travel guide](kanto-travel-guide-tokyo-day-trips-and-beyond.html).
 
+Last reviewed on 2 December 2026 against the JNTO itinerary and the Tobu Railway ticket pages (in Japanese) cited in this guide.
+
 ## FAQ
+
+### Does the one-day Tobu rail ticket include the limited express?
+
+No. Tobu says limited express tickets and SL Taiju seat tickets must be bought separately.
 
 ### How long does it take to get from Tokyo to Nikko?
 

@@ -37716,5 +37716,161 @@
    "aizu-samurai-2-day-itinerary"
   ],
   "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_koedo_what",
+  "text": "the Koedo Kawagoe Coupon is a discounted round-trip fare to Kawagoe or Kawagoeshi plus a one-day Tobu Bus pass, and you can use either Kawagoe or Kawagoeshi station",
+  "claim": "Tobu: Koedo Kawagoe Coupon",
+  "source_name": "Tobu Railway (Japanese site): Koedo Kawagoe Coupon",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+  "must_contain": [
+   "川越駅・川越市駅までの往復割引運賃と東武バスの1日乗車券がついたお得なクーポン",
+   "乗降車駅は川越駅、川越市駅どちらでも可"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_koedo_bus",
+  "text": "the coupon covers all Tobu Bus Koedo sightseeing loop bus routes and designated sections of regular route buses, with unlimited rides between Kawagoe and Kawagoeshi by train",
+  "claim": "Tobu: Koedo coupon coverage",
+  "source_name": "Tobu Railway (Japanese site): Koedo Kawagoe Coupon",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+  "must_contain": [
+   "小江戸名所めぐりバス全線",
+   "川越～川越市間は乗り降り自由"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_koedo_valid",
+  "text": "the coupon is valid for 10 days, of which you use one day",
+  "claim": "Tobu: Koedo coupon validity",
+  "source_name": "Tobu Railway (Japanese site): Koedo Kawagoe Coupon",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+  "must_contain": [
+   "有効期限",
+   "10日間（使用はうち1日）"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_koedo_blackout",
+  "text": "the coupon cannot be used on the day of the Kawagoe Festival, usually in mid-October, or from 31 December to 3 January",
+  "claim": "Tobu: Koedo coupon blackout days",
+  "source_name": "Tobu Railway (Japanese site): Koedo Kawagoe Coupon",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+  "must_contain": [
+   "「川越まつり」当日（例年10月中旬）及び、12月31日～1月3日はご利用できません"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_koedo_where",
+  "text": "the coupon is sold at stations and ticket machines on the Tojo and Ogose lines, but not at Kawagoe, Kawagoeshi, Minami-Yorii or Yorii stations",
+  "claim": "Tobu: where to buy",
+  "source_name": "Tobu Railway (Japanese site): Koedo Kawagoe Coupon",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+  "must_contain": [
+   "東上線・越生線各駅の駅窓口または自動券売機",
+   "川越、川越市、みなみ寄居、寄居の駅では発売しておりません"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_koedo_perks",
+  "text": "the coupon also gives discounts or small services at partner shops and facilities in Kawagoe, such as a 5% discount at some shops and a free drink at some restaurants",
+  "claim": "Tobu: Koedo coupon perks",
+  "source_name": "Tobu Railway (Japanese site): Koedo Kawagoe Coupon",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+  "must_contain": [
+   "対象施設での特典",
+   "5%割引"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_nikko_list",
+  "text": "Tobu lists separate digital free passes for Nikko World Heritage, Kinugawa Onsen, Oku-Nikko and Yumoto Onsen, Chuzenji and Kegon Falls, and Yunishigawa Onsen",
+  "claim": "Tobu: Nikko digital passes",
+  "source_name": "Tobu Railway (Japanese site): discount tickets",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/",
+  "must_contain": [
+   "デジタル日光世界遺産 フリーパス",
+   "デジタル鬼怒川温泉 フリーパス",
+   "デジタル奥日光・湯元温泉 フリーパス",
+   "デジタル中禅寺・華厳の滝 フリーパス",
+   "デジタル湯西川温泉 フリーパス"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_nikko_train",
+  "text": "a one-day Tobu train ticket covers unlimited rides between Shimo-Imaichi and Tobu-Nikko or Shin-Fujiwara, and you must buy limited express tickets or SL Taiju seat tickets separately",
+  "claim": "Tobu: Nikko rail ticket",
+  "source_name": "Tobu Railway (Japanese site): Nikko rail free ticket",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/nikko-kinugawa/train.html",
+  "must_contain": [
+   "下今市～東武日光・新藤原間",
+   "有効期限",
+   "1日間",
+   "特急をご利用の方は特急券を別途お求め下さい",
+   "SL大樹をご利用の方はSL座席指定券を別途お求め下さい"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_nikko_where",
+  "text": "the Nikko rail free ticket is sold at Shimo-Imaichi, Tobu-Nikko and Kinugawa-Onsen stations",
+  "claim": "Tobu: where to buy Nikko rail ticket",
+  "source_name": "Tobu Railway (Japanese site): Nikko rail free ticket",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/nikko-kinugawa/train.html",
+  "must_contain": [
+   "日光線 下今市駅",
+   "日光線 東武日光駅",
+   "鬼怒川線 鬼怒川温泉駅"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tb_nikko_aizu",
+  "text": "Tobu also sells passes that link Nikko with Oouchi-juku and Aizu",
+  "claim": "Tobu: Nikko and Ouchi-juku pass",
+  "source_name": "Tobu Railway (Japanese site): discount tickets",
+  "source_url": "https://www.tobu.co.jp/odekake/ticket/",
+  "must_contain": [
+   "日光・大内宿フリーきっぷ",
+   "ゆったり会津 東武 フリーパス"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
  }
 ]

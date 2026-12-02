@@ -3,7 +3,7 @@ title: Kawagoe Day Trip from Tokyo: Little Edo, Candy Alley, Warehouses
 slug: kawagoe-day-trip-from-tokyo
 description: How to visit Kawagoe from Tokyo using JNTO: the TJ Liner, Kurazukuri Street, Toki-no-Kane, Kashiya Yokocho, Kitain Temple and the October festival.
 date: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-02
 cluster: itineraries
 affiliates: trip_hotels | trip_things | klook | viator
 image_queries: Kawagoe Kurazukuri Street warehouses | Toki no Kane bell tower Kawagoe | Kashiya Yokocho Kawagoe | Kitain Temple Kawagoe Gohyaku Rakan
@@ -19,6 +19,14 @@ JNTO describes the town this way: {{fact:kwg_nick}}. And it gives the distance: 
 JNTO sets the length: {{fact:kwg_len}}. For the trip itself, it says that {{fact:kwg_train}}. From the station, {{fact:kwg_bus}}.
 
 Our view: it is the shortest of the cultural day trips from Tokyo, so it suits a half day as well as a full one. Our [day trips guide](best-day-trips-from-tokyo.html) compares it with Kamakura, Hakone and Nikko, and our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) covers the city side.
+
+### The railway's own day ticket
+
+JNTO describes the ride. The railway that runs it, Tobu, sells a ticket that bundles the ride with local buses, and its Japanese ticket page explains the terms. (The translations here are ours.) It says that {{fact:tb_koedo_what}}. On coverage, {{fact:tb_koedo_bus}}. On timing, {{fact:tb_koedo_valid}}.
+
+Three conditions are easy to miss. First, {{fact:tb_koedo_blackout}} Second, {{fact:tb_koedo_where}} Third, the ticket adds small extras: {{fact:tb_koedo_perks}}.
+
+Our view: whether the coupon pays off depends on how many bus rides you plan, so work that out from the current fares on Tobu's page before you buy. If you only walk the warehouse streets and take the train back, a plain ticket may be enough. Check the coupon's terms on the day, because the festival and New Year blackout dates can change your plan.
 
 ```diagram
 type: flow
@@ -82,7 +90,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the whole Tokyo area at a glance, including travel times, day trips and two-day escapes, see our [Kanto travel guide](kanto-travel-guide-tokyo-day-trips-and-beyond.html).
 
+Last reviewed on 2 December 2026 against the JNTO itinerary and the Tobu Railway ticket page (in Japanese) cited in this guide.
+
 ## FAQ
+
+### Is there a discount ticket for Kawagoe?
+
+Tobu sells the Koedo Kawagoe Coupon, which combines a discounted round-trip fare with a one-day Tobu Bus pass. It cannot be used on the day of the Kawagoe Festival or from 31 December to 3 January.
 
 ### How long does it take to get from Tokyo to Kawagoe?
 
