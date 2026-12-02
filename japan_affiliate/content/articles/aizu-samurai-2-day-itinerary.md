@@ -89,7 +89,9 @@ The Aizuwakamatsu Tourism Bureau publishes a first-timer's guide in Japanese. Re
 
 **Crafts and souvenirs.** On things you can paint or make, {{fact:ai_crafts}}. On buying one, {{fact:ai_plusone}}.
 
-**The two hot springs.** JNTO names Ashinomaki. The bureau names a second option and compares the two. {{fact:ai_higashiyama}}. {{fact:ai_ashi_cat}}.
+**The two hot springs.** JNTO names Ashinomaki. The bureau names a second option and compares the two. {{fact:ai_higashiyama}}. On the older one, {{fact:az_higashi_history}}. For the other, {{fact:ai_ashi_cat}}, and {{fact:az_ashi_phantom}}.
+
+**Local flavour at dinner.** One more local dish from the bureau: {{fact:az_horse}}.
 
 ### Getting around the city
 
@@ -99,9 +101,10 @@ JNTO uses the name "Aizu Loop Bus". The bureau's own pages give the two routes n
 |---|---|
 | Green loop bus (Haikara-san) | {{fact:ai_buses}} |
 | Tickets | {{fact:ai_pass}} |
-| Bicycle | {{fact:ai_bike}} |
+| Bicycle | {{fact:ai_bike}}. On the season, {{fact:az_bike_season}}. On booking, {{fact:az_bike_book}} |
+| Luggage | {{fact:az_handsfree}}. On limits, {{fact:az_handsfree_limits}} |
 
-Our view: for two days the two-day card is the simpler choice if you plan to ride the loop buses several times, and a bicycle suits the flat streets near the station. Check the current ticket terms on the bureau's site before you buy.
+Our view: for two days the two-day card is the simpler choice if you plan to ride the loop buses several times. A bicycle suits the flat streets near the station in the warm months, but the rental stops for winter, so a winter trip should plan on buses. If you are staying at Higashiyama or Ashinomaki, the luggage service means you can sightsee in the city without carrying a bag. Check the current terms on the bureau's site before you buy or book.
 
 ## How to adapt the plan
 

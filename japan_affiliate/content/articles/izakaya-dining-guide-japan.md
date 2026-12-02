@@ -3,7 +3,7 @@ title: Izakaya Dining Guide: How to Eat, Order and Drink at a Japanese Pub
 slug: izakaya-dining-guide-japan
 description: How an izakaya works for first-timers, based on JNTO: sharing plates, what to order and drink, how to find one near a station and chains with picture menus.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-02
 cluster: food
 affiliates: trip_tokyo_things | klook | viator | trip_hotels
 image_queries: izakaya interior Japan | karaage | nabe hot pot Japan
@@ -49,6 +49,8 @@ JNTO treats the drinks as part of the experience. The beer comes first: an ice-c
 - **Umeshu.** JNTO says that {{fact:izk_umeshu}}.
 - **Soft drinks.** If you do not drink alcohol, JNTO says that {{fact:izk_soft}}.
 
+In some regions the first drink is almost a local custom. The Aizuwakamatsu Tourism Bureau says that {{fact:az_toast}}. And for visitors in autumn, {{fact:az_sake_day}} Check the current year's details before you plan around it.
+
 {{warn|Our [local laws guide](japan-local-laws-for-visitors.html) covers the rules visitors should know. If you are heading home late, check the last train before you order another round.}}
 
 ## Where to find an izakaya
@@ -78,7 +80,13 @@ An izakaya works well as a late dinner after sightseeing. If you want a guided f
 
 For another casual meal format, with its own rules for soy sauce, hands and ginger, see our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html).
 
+Last reviewed on 2 December 2026 against the JNTO pages and the Aizuwakamatsu Tourism Bureau pages (in Japanese) cited in this guide.
+
 ## FAQ
+
+### Is there a local rule about the first toast in some towns?
+
+Yes, in some places. The Aizuwakamatsu Tourism Bureau says that Aizuwakamatsu, Kitakata and Minamiaizu have toast ordinances that promote local sake, and that cups of local sake are often poured on the table in advance for the first toast.
 
 ### What is an izakaya?
 

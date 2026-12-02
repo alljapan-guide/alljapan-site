@@ -498,3 +498,4 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-02 定期作業（連続モード・夜間）
 - aizu-samurai-2-day-itinerary：会津若松観光ビューロー（aizukanko.com の日本語「はじめての会津若松」）を第2の出典として追加。天守閣の赤瓦（国内唯一）、茶室麟閣、七日町通り、白虎隊と什の掟、郷土料理、工芸、東山・芦ノ牧温泉、周遊バス（ハイカラさん・あかべぇ）・切符・自転車。FAQ2件。新規fact 17件（ai_*）。英語版は401だが日本語版は取得可能と判明。
 - 状況：#201（2106e5c）成功。未到達：odakyu-global.com、data.jma.go.jp、nikko-jp.org、go-shimanami.jp。aizukanko.com（日本語）・tobu.co.jp トップ(200)は到達可。
+- 2026-12-02 続き：aizukanko.com の「駅から便利な観光サービス」「温泉ガイド」「グルメガイド」（日本語）を追加で出典化。aizu-samurai-2-day-itinerary（レンタサイクルは4〜11月のみ・冬季休止、手ぶら観光の荷物サービス、東山・芦ノ牧の歴史、馬刺し）、japanese-ramen-guide（会津と喜多方ラーメンの違い、山塩）、izakaya-dining-guide-japan（乾杯条例、10/1日本酒の日）。新規fact 11件（az_*）。#202（dd56c88）成功を確認。

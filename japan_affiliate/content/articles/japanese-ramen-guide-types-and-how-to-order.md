@@ -3,7 +3,7 @@ title: Japanese Ramen Guide: Types, Regional Styles and How to Order
 slug: japanese-ramen-guide-types-and-how-to-order
 description: A first-timer ramen guide based on JNTO: the four main types, regional styles from Sapporo to Hakata, ticket machines, slurping and where instant noodles began.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-02
 cluster: food
 affiliates: trip_tokyo_things | klook | viator | trip_things
 image_queries: ramen Japan | ramen restaurant Japan | Sapporo ramen | Cupnoodles Museum Yokohama
@@ -37,6 +37,8 @@ The guide gives a few examples, and they work well as a way to pick a city.
 - **Sapporo.** JNTO says that {{fact:rm_sapporo}}. Our [Hokkaido travel guide](hokkaido-travel-guide-sapporo-hakodate-and-shiretoko.html) shows how to fit Sapporo into a longer northern route.
 - **Fukuoka.** JNTO says that {{fact:rm_hakata}}. The next fact explains the last term: {{fact:rm_kaedama}}. If you are heading south, our [Fukuoka guide](fukuoka-things-to-do-first-time.html) and our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html) cover the city.
 - **Tottori.** JNTO says that {{fact:rm_tottori}}.
+
+- **Aizuwakamatsu and Kitakata.** These two Fukushima towns are often compared, and a local tourism bureau explains the difference. It says that {{fact:az_ramen_diff}}. On the rarer salt version, {{fact:az_yamashio}}. Our [Aizu itinerary](aizu-samurai-2-day-itinerary.html) shows how to fit a bowl into a visit to the castle town.
 
 {{photo:3|Sapporo Ramen Republic, a ramen food hall in Sapporo}}
 
@@ -89,7 +91,13 @@ For how sharing plates, ordering and drinks work at a Japanese pub, see our [iza
 
 For a different kind of counter meal, see our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html).
 
+Last reviewed on 2 December 2026 against the JNTO pages and the Aizuwakamatsu Tourism Bureau pages (in Japanese) cited in this guide.
+
 ## FAQ
+
+### What is the difference between Aizu ramen and Kitakata ramen?
+
+The Aizuwakamatsu Tourism Bureau says both use flat, curly, high-hydration noodles, but Kitakata is known for a rich soy sauce soup, while Aizu offers soy and a variety of other soups, including a rare salt soup made with local hot-spring salt.
 
 ### What are the main types of ramen?
 
