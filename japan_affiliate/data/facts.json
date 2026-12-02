@@ -37872,5 +37872,142 @@
    "nikko-trip-from-tokyo"
   ],
   "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_walk",
+  "text": "from Tobu-Nikko Station the Shinkyo bridge, the gateway to the Nikko shrines and temples, is about 4 minutes by bus or about 25 minutes on foot",
+  "claim": "Tobu: Tobu-Nikko to Shinkyo",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "バスで約4分、徒歩でも約25分ほどの場所にある、「神橋」"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_close",
+  "text": "the two shrines and one temple of the World Heritage Nikko site are close to each other and can all be visited on foot",
+  "claim": "Tobu: three sites on foot",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "二社一寺はそれぞれ近く、すべて徒歩でまわることができます"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_rinno",
+  "text": "Rinnoji consists of the main hall Sanbutsudo, Taiyuin, Jigendo and 15 sub-temples, and Sanbutsudo holds three large Buddha statues",
+  "claim": "Tobu: Rinnoji",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "本堂（三仏堂）、大猷院（たいゆういん）、慈眼堂などのお堂や15の支院で構成されています",
+   "千手観音・阿弥陀如来・馬頭観音という三体の大仏"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_toshogu",
+  "text": "Toshogu has 55 buildings including 8 National Treasures and 34 Important Cultural Properties, Yomeimon has over 500 carvings, and the shrine has more than 5,000 carvings in all",
+  "claim": "Tobu: Toshogu buildings",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "国宝８棟、重要文化財34棟を含む55棟の建造物",
+   "500以上の彫刻",
+   "5000点を超す彫刻"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_futarasan",
+  "text": "Futarasan Shrine takes Mt. Nantai as its sacred mountain, enshrines a deity of good fortune and matchmaking, and is said to bring blessings for good relationships",
+  "claim": "Tobu: Futarasan",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "霊峰・二荒山（男体山）を御神体山と仰ぐ神社",
+   "縁結びにご利益がある"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_hours",
+  "text": "Toshogu is open from 9:00 to 17:00 from April to October and 9:00 to 16:00 from November to March, with last admission 30 minutes before closing",
+  "claim": "Tobu: Toshogu hours",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "4月～10月9:00～17:00、11月～3月9:00～16:00（各期間とも受付は閉門30分前に終了）"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_kegon",
+  "text": "Kegon Falls drops lake water about 97 m into the basin, an elevator goes down to an observation platform about 100 m below at the same height as the pool, and operations may stop without notice because of weather",
+  "claim": "Tobu: Kegon Falls",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "97mの高さから中禅寺湖の水が一気に滝壺に落下",
+   "100m下の滝壺とほぼ同じ高さの観瀑台まで下るエレベーター",
+   "天候等の都合により告知なく休止・運休となる場合があります"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_maas",
+  "text": "the NIKKO MaaS Free Pass is a digital pass sold only through a smartphone website that covers trains and buses in designated sections, comes in five types that differ in area and validity days, and requires separate payment for limited express, SL and DL trains",
+  "claim": "Tobu: NIKKO MaaS pass",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "指定区間の電車・バスが乗り放題になるお得なフリーパス",
+   "5種類のフリーパスは対象エリアと有効日数が異なる",
+   "NIKKO MaaS WEBサイト（スマートフォン専用）",
+   "特急・SL・DLのご利用は、別途料金が必要です"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "te_maas_oku",
+  "text": "the Digital Oku-Nikko and Yumoto Onsen Free Pass is valid for 4 days and includes a round trip from Asakusa to Tobu-Nikko plus unlimited local buses and perks, so it can pay off even on a one-night, two-day trip",
+  "claim": "Tobu: Oku-Nikko pass",
+  "source_name": "Tobu Railway (Japanese site): Oku-Nikko model course",
+  "source_url": "https://www.tobu.co.jp/odekake/enjoy/nikko-kinugawa/05.html",
+  "must_contain": [
+   "4日間有効の「デジタル奥日光・湯元温泉フリーパス」",
+   "浅草～東武日光駅の往復に加えて、現地のバスの乗り放題",
+   "1泊2日からでもお得なフリーパス"
+  ],
+  "topics": [
+   "nikko-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
  }
 ]

@@ -32,6 +32,8 @@ steps: Take a bus from JR Nikko Station to the shrine and temple area | Visit Ri
 
 JNTO names one pass. Tobu's Japanese ticket page, which we have translated, shows that there are several, each for a different part of the area. It lists separate digital free passes for several zones. Specifically, {{fact:tb_nikko_list}}.
 
+On how the main pass works, {{fact:te_maas}}. And on its longest type, {{fact:te_maas_oku}}.
+
 For the rail alone, the railway sells a one-day ticket. It says that {{fact:tb_nikko_train}}. And on where to buy it, {{fact:tb_nikko_where}}.
 
 If you are going further, {{fact:tb_nikko_aizu}} Our [Aizu itinerary](aizu-samurai-2-day-itinerary.html) and [Tohoku guide](tohoku-travel-guide-sendai-aizu-aomori-and-beyond.html) cover that direction.
@@ -50,6 +52,16 @@ Next door, JNTO adds that {{fact:nik_futarasan}}.
 
 Our [shrine etiquette guide](shinto-shrine-etiquette.html) explains the routine at shrines, and our [famous shrines guide](famous-shrines-in-japan.html) compares major sites across Japan.
 
+### If you arrive at Tobu-Nikko Station instead
+
+JNTO's route starts from JR Nikko Station and a 10-minute bus. If you take the Tobu train from Asakusa, you arrive at a different station, and Tobu's own model course (in Japanese; the translations are ours) gives a different, more walkable start. It says that {{fact:te_walk}}. Once there, {{fact:te_close}}.
+
+Tobu adds a few details that JNTO leaves out. On the temple, {{fact:te_rinno}}. On the shrine, {{fact:te_toshogu}}. And next door, {{fact:te_futarasan}}.
+
+One practical point is the clock. Tobu says that {{fact:te_hours}} Other sites close at their own times, so check each one, and plan the shrines for the morning in winter.
+
+Our view: if you arrive by Tobu train, walk between the three sites instead of waiting for buses, and keep the bus for the mountain road. If you arrive at the JR station, JNTO's bus is the simpler start.
+
 ## Up to Lake Chuzenji
 
 JNTO's second half is the mountain route. On the bus, it says that {{fact:nik_iroha}}. For the viewpoint, {{fact:nik_akechidaira}}.
@@ -61,6 +73,8 @@ From the top, JNTO says that {{fact:nik_views}}.
 On the lake itself, JNTO says that {{fact:nik_lake}}. And on the season, {{fact:nik_fall}}.
 
 ## Kegon Falls and local food
+
+Tobu's course adds two details. On the drop, {{fact:te_kegon}}.
 
 JNTO describes the main waterfall: {{fact:nik_kegon}}. For food, it says that {{fact:nik_yuba}}.
 
@@ -98,9 +112,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the whole Tokyo area at a glance, including travel times, day trips and two-day escapes, see our [Kanto travel guide](kanto-travel-guide-tokyo-day-trips-and-beyond.html).
 
-Last reviewed on 2 December 2026 against the JNTO itinerary and the Tobu Railway ticket pages (in Japanese) cited in this guide.
+Last reviewed on 2 December 2026 against the JNTO itinerary and the Tobu Railway ticket and model-course pages (in Japanese) cited in this guide.
 
 ## FAQ
+
+### Is there a pass that covers both the train and the buses?
+
+Tobu sells the NIKKO MaaS Free Pass, a digital pass bought through a smartphone website. It comes in five area types with different validity, and limited express, SL and DL trains cost extra. The Oku-Nikko and Yumoto Onsen type is valid for 4 days and can pay off even on a one-night, two-day trip.
 
 ### Does the one-day Tobu rail ticket include the limited express?
 
