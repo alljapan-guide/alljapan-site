@@ -20,6 +20,14 @@ JNTO sets the length: {{fact:kwg_len}}. For the trip itself, it says that {{fact
 
 Our view: it is the shortest of the cultural day trips from Tokyo, so it suits a half day as well as a full one. Our [day trips guide](best-day-trips-from-tokyo.html) compares it with Kamakura, Hakone and Nikko, and our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) covers the city side.
 
+### Riding the TJ Liner: what the railway says
+
+JNTO names the TJ Liner. It does not explain that it is a reserved-seat train, so here is how Tobu's Japanese page describes it (the translations are ours). It says that {{fact:tj_need}}. On booking, {{fact:tj_online}}. {{fact:tj_machine}}.
+
+The timing of sales differs by direction, which matters for a day trip. Tobu says that {{fact:tj_up_down}} At the platform, {{fact:tj_ikebukuro}}. On boarding, {{fact:tj_board}}.
+
+On the way back, one point could catch you out: {{fact:tj_kawagoeshi}} Our view: if you plan to leave from the quieter station of Kawagoeshi, check which train you can board first, and treat the TJ Liner as the comfortable option for the return, not a requirement. On changes, {{fact:tj_refund}}.
+
 ### The railway's own day ticket
 
 JNTO describes the ride. The railway that runs it, Tobu, sells a ticket that bundles the ride with local buses, and its Japanese ticket page explains the terms. (The translations here are ours.) It says that {{fact:tb_koedo_what}}. On coverage, {{fact:tb_koedo_bus}}. On timing, {{fact:tb_koedo_valid}}.
@@ -90,9 +98,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the whole Tokyo area at a glance, including travel times, day trips and two-day escapes, see our [Kanto travel guide](kanto-travel-guide-tokyo-day-trips-and-beyond.html).
 
-Last reviewed on 2 December 2026 against the JNTO itinerary and the Tobu Railway ticket page (in Japanese) cited in this guide.
+Last reviewed on 2 December 2026 against the JNTO itinerary and the Tobu Railway ticket and TJ Liner pages (in Japanese) cited in this guide.
 
 ## FAQ
+
+### Do I need a reservation for the TJ Liner?
+
+Yes. Tobu says the TJ Liner needs a reserved seat ticket in addition to a ticket for your section. You can buy it on the Tobu Ticket app or at ticket machines, and for trains toward Ikebukuro it goes on sale from the day before.
 
 ### Is there a discount ticket for Kawagoe?
 

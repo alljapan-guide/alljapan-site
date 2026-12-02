@@ -38009,5 +38009,128 @@
    "nikko-trip-from-tokyo"
   ],
   "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_need",
+  "text": "riding the TJ Liner requires both a ticket for your section and a reserved seat ticket, and the ticket can be a paper ticket, commuter pass, IC card or free pass",
+  "claim": "Tobu: TJ Liner needs seat ticket",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner purchase",
+  "source_url": "https://www.tobu.co.jp/railway/tj/purchase/",
+  "must_contain": [
+   "ご乗車には、ご利用区間の乗車券のほか、座席指定券が必要になります",
+   "きっぷ、定期券、ICカード、フリーパスなどがご利用いただけます"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_online",
+  "text": "TJ Liner seat tickets can be bought on the Tobu Ticket app by registering free as a TOBU POINT member, from 4:50 to 0:20, from 9:00 a month before the travel date, paying by credit card",
+  "claim": "Tobu: online booking",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner purchase",
+  "source_url": "https://www.tobu.co.jp/railway/tj/purchase/",
+  "must_contain": [
+   "トブチケ！（東武鉄道チケットレスサービス）もしくは自動券売機",
+   "入会金・年会費無料",
+   "4:50～0:20まで",
+   "ご乗車日の1ヵ月前の午前9時から発売",
+   "クレジットカード決済"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_machine",
+  "text": "TJ Liner seat tickets are also sold at ticket machines at Ikebukuro and designated stations on the Tojo and Ogose lines",
+  "claim": "Tobu: machines",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner purchase",
+  "source_url": "https://www.tobu.co.jp/railway/tj/purchase/",
+  "must_contain": [
+   "自動券売機でTJライナー座席指定券を購入する事が出来ます",
+   "東上線池袋"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_up_down",
+  "text": "for trains toward Ikebukuro seat tickets go on sale from the day before travel, while for trains toward Morinokoen and Ogawamachi they are sold only on the day of travel",
+  "claim": "Tobu: when tickets go on sale",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner purchase",
+  "source_url": "https://www.tobu.co.jp/railway/tj/purchase/",
+  "must_contain": [
+   "乗車日前日から発売します",
+   "乗車日当日のみ発売します"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_board",
+  "text": "toward Ikebukuro you show the QR code of your seat ticket to staff at your boarding position and only the designated door opens, while toward Ogawamachi you hold the QR code to the reader at the TJ Liner gate on platform 5 at Ikebukuro",
+  "claim": "Tobu: how to board",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner purchase",
+  "source_url": "https://www.tobu.co.jp/railway/tj/purchase/",
+  "must_contain": [
+   "二次元コード読取機を携帯している係員",
+   "指定乗車位置のドアのみ開きます",
+   "池袋駅5番ホームTJライナー改札口"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_refund",
+  "text": "a TJ Liner seat ticket can be refunded before departure for a fee, and free of charge if the train is cancelled because of an accident",
+  "claim": "Tobu: refund",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner purchase",
+  "source_url": "https://www.tobu.co.jp/railway/tj/purchase/",
+  "must_contain": [
+   "払いもどしは、発車前までにお申し出いただいた場合に限り",
+   "運休となった場合は、無手数料で払いもどしの手続き"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_ikebukuro",
+  "text": "at Ikebukuro the TJ Liner has its own dedicated platform, and you should check the boarding position before sitting in the seat shown on your ticket or phone",
+  "claim": "Tobu: Ikebukuro platform",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner boarding guide",
+  "source_url": "https://www.tobu.co.jp/railway/tj/tj_station/",
+  "must_contain": [
+   "池袋駅からご乗車の場合ライナー専用ホームがございます",
+   "券面または携帯電話画面に指定された座席にご乗車ください"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "tj_kawagoeshi",
+  "text": "the upbound TJ Liner does not stop at Kawagoeshi",
+  "claim": "Tobu: Kawagoeshi",
+  "source_name": "Tobu Railway (Japanese site): TJ Liner stops",
+  "source_url": "https://www.tobu.co.jp/railway/tj/stop_station/",
+  "must_contain": [
+   "上りは、川越市には停車しません"
+  ],
+  "topics": [
+   "kawagoe-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-02"
  }
 ]
