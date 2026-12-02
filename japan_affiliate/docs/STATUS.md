@@ -503,3 +503,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 2026-12-02 続き（バッチ27）：nikko-trip-from-tokyo に東武の奥日光モデルコースページ（日本語）を追加：東武日光駅からの徒歩・バス（JR日光駅起点のJNTOと違い）、二社一寺は徒歩圏、輪王寺・東照宮・二荒山神社の詳細、東照宮の開閉門時間（冬は16:00まで）、華厳滝、NIKKO MaaS フリーパスの仕組み。金額は未掲載。新規fact 9件（te_*）。#204（bdc6a1d）成功を確認。
 - 2026-12-02 続き（バッチ28）：kawagoe-day-trip-from-tokyo に東武 TJライナー購入方法・のりば案内・停車駅（日本語）を追加。座席指定券が必要、トブチケ！の購入、発売時期が方向で違う、池袋の専用ホーム、乗車方法、上りは川越市に停車しない、払い戻し。新規fact 8件（tj_*）。#205（10356a1）はCloudflareデプロイ段階（wranglerの取得キャンセルとAPIのmalformed response）で一時失敗、ビルド・検証は成功していたため再実行を1回依頼。
 - 2026-12-02 続き（バッチ29）：aizu-samurai-2-day-itinerary に会津観光ビューローのスポット別ページ（日本語：鶴ヶ城・さざえ堂・飯盛山スロープコンベア・白虎隊墓・会津武家屋敷）から、実用情報の表を追加（天守は全て階段、スロープコンベアは車椅子・ベビーカー不可、さざえ堂の冬期の短縮時間、周遊バス停からの徒歩時間、鶴ヶ城の季節行事）。FAQ「車椅子・ベビーカー」追加。新規fact 15件（as_*）。#206（417b995）成功を確認。
+
+## 2026-12-03 定期作業（連続モード）
+- where-to-book-a-licensed-guide-in-japan / japan-licensed-tour-guides：GO TOKYO「Tour Guide Services by Tokyo Volunteer Guides」を追加（7言語、予約は3日前〜1か月前、言語・日程の制約、夏の変更、熱中症対策、都庁ツアーは予約不可、バリアフリー路線）。免許ガイドとの違いを明記。
+- tokyo-cultural-experiences-classes：GO TOKYO「Support Tradition Through Japanese Crafts」から金継ぎ・和紙・盆栽の工房と予約・服装の注意を追加。
+- 新規fact 11件（gv_*, gc_*）。#208（e974f88）成功を確認。JNTOのみの記事は残り約61本。許可ホストで届く出典が少なく、gotokyo.org の他ページ・city.kyoto.lg.jp・westjr.co.jp などを順に試す。
+- 2026-12-03 訂正：JR-West の周遊パス（Kansai-Hiroshima / Kansai WIDE）の旧URL（/global/en/ticket/pass/...）が python の取得で301ループになるようになった（サイト再編）。本文は同一のまま新URL（/travel-information/en/tickets-passes/jrwest-rail-pass/...）で取得でき、must_contain はすべて一致したため、該当8 fact の source_url を新URLに更新して再検証した。

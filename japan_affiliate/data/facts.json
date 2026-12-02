@@ -33241,7 +33241,7 @@
   "text": "the Kansai-Hiroshima Area Pass gets unlimited rides from Kansai to Hiroshima and also includes the JR West Miyajima Ferry for Miyajima Island",
   "claim": "JR-West Kansai-Hiroshima Area Pass: ferry",
   "source_name": "JR-West: Kansai-Hiroshima Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hiroshima/",
   "must_contain": [
    "Get unlimited rides from Kansai to Hiroshima",
    "It also includes the use of JR West Miyajima Ferry for Miyajima Island"
@@ -33256,7 +33256,7 @@
   "text": "the Kansai-Hiroshima Area Pass cannot be used on the Sanyo Shinkansen between Hiroshima and Hakata, the Tokaido Shinkansen or the Kyushu Shinkansen",
   "claim": "JR-West Kansai-Hiroshima Area Pass: not valid",
   "source_name": "JR-West: Kansai-Hiroshima Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hiroshima/",
   "must_contain": [
    "Trains below cannot be used",
    "(Hiroshima&#8660;Hakata)",
@@ -33273,7 +33273,7 @@
   "text": "for the Kansai-Hiroshima Area Pass only the JR West Miyajima Ferry is valid, and the Miyajima visitation tax must be paid upon boarding",
   "claim": "JR-West Kansai-Hiroshima Area Pass: visitation tax",
   "source_name": "JR-West: Kansai-Hiroshima Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hiroshima/",
   "must_contain": [
    "Only JR West Miyajima Ferry is valid",
    "visitation tax of 100 yen must be paid upon boarding the Miyajima Ferry"
@@ -33288,7 +33288,7 @@
   "text": "the Kansai-Hiroshima Area Pass is valid for reserved seats on the Sanyo Shinkansen between Shin-Osaka and Hiroshima",
   "claim": "JR-West Kansai-Hiroshima Area Pass: Sanyo Shinkansen",
   "source_name": "JR-West: Kansai-Hiroshima Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hiroshima/",
   "must_contain": [
    "SANYO SHINKANSEN\" (Shin-Osaka&#8660;Hiroshima)"
   ],
@@ -33302,7 +33302,7 @@
   "text": "JR-West rail passes can only be used by holders of a passport issued by a foreign government who enter Japan as a temporary visitor",
   "claim": "JR-West rail pass eligibility",
   "source_name": "JR-West: Kansai-Hiroshima Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_hiroshima/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hiroshima/",
   "must_contain": [
    "A rail pass user must be holding a passport issued by a foreign government",
    "(Temporary Visitor)"
@@ -33317,7 +33317,7 @@
   "text": "the Kansai WIDE Area Pass is for excursions from Kansai to Okayama, Takamatsu, Kinosaki Onsen, Amanohashidate, Tottori and Shirahama",
   "claim": "JR-West Kansai WIDE Area Pass: destinations",
   "source_name": "JR-West: Kansai WIDE Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_wide/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_wide/",
   "must_contain": [
    "Take an excursion from Kansai to Okayama, Takamatsu, Kinosaki Onsen, Amanohashidate, Tottori and Shirahama"
   ],
@@ -33331,7 +33331,7 @@
   "text": "the Kansai WIDE Area Pass cannot be used on the Tokaido Shinkansen, on the Sanyo Shinkansen between Okayama and Hakata, or on the Kyushu Shinkansen",
   "claim": "JR-West Kansai WIDE Area Pass: not valid",
   "source_name": "JR-West: Kansai WIDE Area Pass",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_wide/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_wide/",
   "must_contain": [
    "Trains below cannot be used",
    "TOKAIDO SHINKANSEN",
@@ -33797,7 +33797,7 @@
   "text": "JR-West lists the HARUKA one-way ticket as a direct service from Kansai Airport to Tennoji, Osaka, Shin-Osaka and Kyoto",
   "claim": "JR-West: HARUKA destinations",
   "source_name": "JR-West: Kansai WIDE Area Pass (HARUKA one-way ticket)",
-  "source_url": "https://www.westjr.co.jp/global/en/ticket/pass/kansai_wide/",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_wide/",
   "must_contain": [
    "Direct service from Kansai-airport to Tennoji, Osaka, Shin-Osaka, and Kyoto"
   ],
@@ -38367,6 +38367,176 @@
   ],
   "topics": [
    "aizu-samurai-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_langs",
+  "text": "Tokyo volunteer guide tours are offered in seven languages: English, French, German, Italian, Spanish, Chinese and Korean",
+  "claim": "GO TOKYO: volunteer guide languages",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "Tours are available in seven languages: English, French, German, Italian, Spanish, Chinese and Korean"
+  ],
+  "topics": [
+   "where-to-book-a-licensed-guide-in-japan"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_book",
+  "text": "reservations for the volunteer guide tours are required, must be made at least three days in advance and are accepted from one month ahead",
+  "claim": "GO TOKYO: volunteer guide booking window",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "Reservations are required and must be made at least three days in advance",
+   "The earliest they are accepted is one month in advance"
+  ],
+  "topics": [
+   "where-to-book-a-licensed-guide-in-japan"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_avail",
+  "text": "a tour in your preferred language may not always be available on the date you request, and the meeting place differs by route",
+  "claim": "GO TOKYO: availability and meeting place",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "tours in your preferred language may not always be available on the date requested",
+   "The meeting place differs depending on the route"
+  ],
+  "topics": [
+   "where-to-book-a-licensed-guide-in-japan"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_summer",
+  "text": "some routes involve long outdoor walks, so from 1 July to 30 September most routes change their departure times and routes, except the Shinjuku and Asakusa night tours",
+  "claim": "GO TOKYO: summer changes",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "Some of the routes include walking long distances outdoors",
+   "July 1 - September 30",
+   "Route 15: Shinjuku Night Tour",
+   "Route 16: Asakusa Night Tour"
+  ],
+  "topics": [
+   "japan-licensed-tour-guides"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_heat",
+  "text": "the guide service advises drinking water and replenishing salt often even if not thirsty, using a parasol or hat, walking in the shade and wearing breathable, quick-drying clothes",
+  "claim": "GO TOKYO: heat advice for tours",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "Drink water and replenish salt levels frequently even if you do not feel thirsty",
+   "Use parasols and hats",
+   "Wear breathable clothing that absorbs moisture and dries quickly"
+  ],
+  "topics": [
+   "japan-licensed-tour-guides"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_tmg",
+  "text": "tours of the Tokyo Metropolitan Government Office Building cannot be reserved in advance and are first-come, first-served from the first-floor tourist information centre, in English, Chinese and Korean, and are not offered over year-end and New Year holidays or national holidays",
+  "claim": "GO TOKYO: Metropolitan Government tours",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "cannot be reserved in advance and are offered on a first-come-first-serve basis",
+   "Tours are available in English, Chinese and Korean",
+   "not offered over the year-end and New year holidays, on national holidays"
+  ],
+  "topics": [
+   "japan-licensed-tour-guides"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gv_access",
+  "text": "one of the routes, Route 14, is an accessible tour guide service",
+  "claim": "GO TOKYO: accessible route",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tour Guide Services by Tokyo Volunteer Guides",
+  "source_url": "https://www.gotokyo.org/en/guide-services/index.html",
+  "must_contain": [
+   "Route 14: Accessible Tour Guide Service"
+  ],
+  "topics": [
+   "japan-licensed-tour-guides"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gc_tips",
+  "text": "for craft workshops, reserve beforehand and confirm details such as what to bring, and wear clothing that can get dirty",
+  "claim": "GO TOKYO: workshop tips",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Support Tradition Through Japanese Crafts",
+  "source_url": "https://www.gotokyo.org/en/story/guide/japanese-crafts/index.html",
+  "must_contain": [
+   "Reserve workshops beforehand and confirm details such as what to bring",
+   "Wear clothing that can get dirty"
+  ],
+  "topics": [
+   "tokyo-cultural-experiences-classes"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gc_kintsugi",
+  "text": "kintsugi mends broken pottery with a mixture of lacquer, gold and other materials, and because the repair needs time to cure, Tsugu Tsugu can send your finished piece to you by courier",
+  "claim": "GO TOKYO: kintsugi workshop",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Support Tradition Through Japanese Crafts",
+  "source_url": "https://www.gotokyo.org/en/story/guide/japanese-crafts/index.html",
+  "must_contain": [
+   "mending broken pottery with a mixture of lacquer, gold and other materials",
+   "As it takes time for kintsugi to cure",
+   "can arrange to send your finished piece to you by courier service"
+  ],
+  "topics": [
+   "tokyo-cultural-experiences-classes"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gc_washi",
+  "text": "Ozu Washi, in operation since 1653, lets you watch an instructor or make washi paper yourself and take it home, and a reservation in advance is recommended",
+  "claim": "GO TOKYO: washi workshop",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Support Tradition Through Japanese Crafts",
+  "source_url": "https://www.gotokyo.org/en/story/guide/japanese-crafts/index.html",
+  "must_contain": [
+   "in operation since 1653",
+   "try making washi yourself",
+   "Be sure to make a reservation in advance"
+  ],
+  "topics": [
+   "tokyo-cultural-experiences-classes"
+  ],
+  "verified_on": "2026-12-02"
+ },
+ {
+  "id": "gc_bonsai",
+  "text": "a beginner bonsai workshop covers wiring and setting the trunk and branches, a young tree is gradually shaped over ten or more years, and it is generally best not to cross wires",
+  "claim": "GO TOKYO: bonsai workshop",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Support Tradition Through Japanese Crafts",
+  "source_url": "https://www.gotokyo.org/en/story/guide/japanese-crafts/index.html",
+  "must_contain": [
+   "wiring and setting the trunk and branches",
+   "gradually shaped over the course of ten or more years",
+   "generally best not to cross wires"
+  ],
+  "topics": [
+   "tokyo-cultural-experiences-classes"
   ],
   "verified_on": "2026-12-02"
  }

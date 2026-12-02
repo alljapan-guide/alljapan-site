@@ -3,7 +3,7 @@ title: Cultural Experiences in Tokyo: Sushi, Glass, Origami and More
 slug: tokyo-cultural-experiences-classes
 description: A one-day Tokyo hands-on itinerary from JNTO: a sushi class, furin glass chimes, origami, bonsai and calligraphy, with the train links between each class.
 date: 2026-11-06
-updated: 2026-11-15
+updated: 2026-12-03
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Nigiri sushi chef Japan | Furin Japanese wind chime | Origami crane paper folding | Bonsai
@@ -68,6 +68,18 @@ For the fourth stop, JNTO says that {{fact:tcx_bonsai}}. On getting there, {{fac
 
 JNTO ends with brushwork: {{fact:tcx_calligraphy}}.
 
+## Two more hands-on options from another source
+
+JNTO's itinerary covers sushi, glass chimes, origami, bonsai and calligraphy. The Tokyo Convention & Visitors Bureau (GO TOKYO) writes about a different set of workshops, two of which are not in JNTO's plan.
+
+**Kintsugi.** On this repair craft, GO TOKYO says that {{fact:gc_kintsugi}}.
+
+**Washi paper.** {{fact:gc_washi}}.
+
+On bonsai, GO TOKYO gives more detail than JNTO's single line. It says that {{fact:gc_bonsai}}. And for any workshop, its tip is that {{fact:gc_tips}}.
+
+Our view: if the bonsai stop in JNTO's plan is too far out, kintsugi or washi in central Tokyo are easier substitutes. Check the current class schedule and language before you go.
+
 ## Which class fits you
 
 Our view: JNTO lists five classes, but they suit different travellers. The table turns the JNTO stops into a choice. Check each class's own page for the current schedule, language and age limits.
@@ -121,11 +133,15 @@ Our view: classes are small, so small mistakes cost a whole slot.
 - **Adding bonsai without checking the travel.** It needs a bus connection, which adds travel time to the day.
 - **Not asking about language.** Ask whether the class is taught in English before you pay.
 
-Last reviewed on 15 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO and GO TOKYO pages cited in this guide.
 
 For a tea-based experience, see our [Japanese tea ceremony for visitors](japanese-tea-ceremony-guide-etiquette-and-where-to-try.html).
 
 ## FAQ
+
+### What should I wear to a craft workshop?
+
+GO TOKYO advises wearing clothing that can get dirty, and reserving beforehand and confirming what to bring.
 
 ### How many days does the itinerary take?
 

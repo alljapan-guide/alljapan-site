@@ -3,7 +3,7 @@ title: Where to Book a Licensed Tour Guide in Japan: Organizations and Tips
 slug: where-to-book-a-licensed-guide-in-japan
 description: Where to hire a licensed tour guide in Japan: JNTO's list of national and regional guide organizations, how to request one, languages and what to confirm.
 date: 2026-11-12
-updated: 2026-11-15
+updated: 2026-12-03
 cluster: planning
 affiliates: trip_things | klook | viator
 image_queries: Kyoto Higashiyama Yasaka Pagoda | Asakusa rickshaw Tokyo | Kamakura Great Buddha
@@ -51,6 +51,12 @@ type: flow
 caption: A simple way to book a licensed guide
 steps: Choose your city and date | Choose a national or regional organization | Send a request with your interests and group size | Ask for the guide name and the price in writing | Confirm the meeting point and the cancellation terms
 ```
+
+## A different option in Tokyo: the city's volunteer guides
+
+JNTO describes licensed guides. Tokyo's tourism bureau (GO TOKYO) runs something different, a volunteer guide service with set routes, and its terms are a useful comparison when you decide what kind of guide you need. It says that {{fact:gv_langs}}. On booking, {{fact:gv_book}}. And on what to expect, {{fact:gv_avail}}.
+
+The practical difference is flexibility. A licensed guide can be asked to design a route, while the volunteer service offers fixed routes with fixed meeting points. Our view: for a first walk around Asakusa or the Imperial Palace gardens, a fixed route may be enough. For a custom plan or a long day, use the licensed-guide routes above.
 
 ## Which booking route fits you
 
@@ -113,9 +119,13 @@ Our view: most disappointments with a guide come from a short list of avoidable 
 - **Assuming the price covers everything.** Ask whether transport, entrance fees and meals are included.
 - **Using a guide everywhere.** A guide helps most where a place needs explaining, such as a temple district or a market. Keep open days for places you can enjoy by yourself.
 
-Last reviewed on 15 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO and GO TOKYO pages cited in this guide.
 
 ## FAQ
+
+### How far ahead must I book Tokyo's volunteer guide tours?
+
+GO TOKYO says reservations must be made at least three days in advance and are accepted from one month ahead. The tours are offered in seven languages, and your preferred language may not always be available on the date you ask for.
 
 ### Where can I hire a licensed guide in Japan?
 

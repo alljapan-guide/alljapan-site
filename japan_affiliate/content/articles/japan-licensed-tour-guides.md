@@ -3,7 +3,7 @@ title: How to Hire a Licensed Tour Guide in Japan
 slug: japan-licensed-tour-guides
 description: What JNTO says about National Government Licensed Guide Interpreters: what the licence means, which languages are covered, how to hire one and what to confirm.
 date: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-03
 cluster: planning
 affiliates: klook | viator | gyg
 image_queries: Gion Kyoto traditional street | Sensoji Kaminarimon Asakusa Tokyo | Kinkaku-ji Kyoto Golden Pavilion | Tsukiji Outer Market Tokyo
@@ -63,6 +63,9 @@ You do not always need a private guide. Some sights have their own official tour
 - **Fushimi Inari Taisha.** The Kyoto City Tourism Association lists a short English tour, which we cover in our [Fushimi Inari guide](fushimi-inari-guide.html).
 - **Nara.** Our [Nara day trip guide](nara-day-trip-from-kyoto-osaka.html) shows how far you can get on your own with a clear route.
 
+- **Tokyo.** The city's tourism bureau offers a volunteer guide service on fixed routes, including an accessible route. It says that {{fact:gv_access}}. In summer the routes change: {{fact:gv_summer}}. Its heat advice applies to any outdoor tour: {{fact:gv_heat}}.
+- **Tokyo Metropolitan Government Building.** For this one, nothing is booked in advance: {{fact:gv_tmg}}.
+
 {{tip|Before you book any tour, write down three things you want to see or learn. Send them to the guide in advance. A good guide can adjust the route, and you will find out early if the tour is the wrong fit.}}
 
 ## Booking through platforms
@@ -79,7 +82,13 @@ A guide works best inside a plan. Our [7-day itinerary](tokyo-kyoto-osaka-7-day-
 
 For a list of organizations to contact, see our guide on [where to book a licensed guide in Japan](where-to-book-a-licensed-guide-in-japan.html).
 
+Last reviewed on 3 December 2026 against the JNTO and GO TOKYO pages cited in this guide.
+
 ## FAQ
+
+### Can I book a tour of the Tokyo Metropolitan Government Building in advance?
+
+GO TOKYO says these tours cannot be reserved in advance and are first-come, first-served from the tourist information centre on the first floor. They are offered in English, Chinese and Korean, and not over the year-end and New Year holidays or on national holidays.
 
 ### What is a National Government Licensed Guide Interpreter?
 
