@@ -509,3 +509,4 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - tokyo-cultural-experiences-classes：GO TOKYO「Support Tradition Through Japanese Crafts」から金継ぎ・和紙・盆栽の工房と予約・服装の注意を追加。
 - 新規fact 11件（gv_*, gc_*）。#208（e974f88）成功を確認。JNTOのみの記事は残り約61本。許可ホストで届く出典が少なく、gotokyo.org の他ページ・city.kyoto.lg.jp・westjr.co.jp などを順に試す。
 - 2026-12-03 訂正：JR-West の周遊パス（Kansai-Hiroshima / Kansai WIDE）の旧URL（/global/en/ticket/pass/...）が python の取得で301ループになるようになった（サイト再編）。本文は同一のまま新URL（/travel-information/en/tickets-passes/jrwest-rail-pass/...）で取得でき、must_contain はすべて一致したため、該当8 fact の source_url を新URLに更新して再検証した。
+- 2026-12-03 続き：japan-souvenirs-guide に成田空港「国際線の機内持ち込み液体制限」を追加（100ml、透明袋は1人1つ・自分で用意、ミソ・漬物・缶詰・ヨーグルト・ジェリーも液体扱い、免税店購入品とSTEB、航空会社ごとの制限、缶ビールは預け荷物、ドライアイス2.5kg）。FAQ1件。新規fact 8件（nl_*）。#209（4757632）成功を確認。

@@ -3,7 +3,7 @@ title: Japan Souvenirs at the Airport: What to Buy Before You Fly Home
 slug: japan-souvenirs-guide
 description: What JNTO says about buying Japanese souvenirs at Narita, Haneda and Kansai airports, plus easy-to-pack gift ideas: sweets, tea, stationery and regional treats.
 date: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-03
 cluster: shopping
 affiliates: klook | booking
 image_queries: Narita Airport shops souvenir | Umeboshi pickled plums | Wagashi Japanese sweets | Haneda Airport Tokyo terminal
@@ -65,6 +65,18 @@ Our view: pick one category for the whole group, such as sweets for colleagues a
 
 {{warn|Do not plan to buy everything in the last hour. A late arrival at the airport, a long check-in queue or a delayed train can leave little time. Allow extra time and keep the list short.}}
 
+## Food and drink gifts: what counts as a liquid
+
+JNTO says many souvenirs suit carry-on luggage, but some food gifts count as liquids at security, and that can catch people at the checkpoint. Narita Airport's own guide explains the rules for international flights, and the same principles apply wherever you buy. It says that {{fact:nl_100}}. On how to carry small amounts, {{fact:nl_bag}}.
+
+The list is wider than you might expect. Narita says that {{fact:nl_foods}}. Larger amounts go in a suitcase: {{fact:nl_checked}}. For example, {{fact:nl_beer}}.
+
+Gifts bought after security are treated differently. Narita says that {{fact:nl_dutyfree}} The airport also notes that {{fact:nl_airline}}. If you are keeping fresh sweets cool, {{fact:nl_dryice}}
+
+Our view: if your gifts include miso, pickles, jelly, canned food or sake, pack them in your checked bag, or buy them at an airside shop after security. Check your airline's own rules the day before you fly.
+
+{{tip|Keep the transparent bag for liquids at the top of your carry-on. Narita says passengers must provide their own, and they are sold at convenience stores and other shops.}}
+
 ## Other places to buy
 
 The airport is not the only choice. If you are visiting a region known for a local sweet or craft, buy it where it is made, and use the airport for the rest. Our [Nara day trip guide](nara-day-trip-from-kyoto-osaka.html) and [Fushimi Inari guide](fushimi-inari-guide.html) describe sights with shops nearby, and our [shrine etiquette guide](shinto-shrine-etiquette.html) explains the omamori and other goods sold at shrines. You can also look at experiences and tours on {{aff:klook|Klook}}, or compare hotels near your departure airport on {{aff:booking|Booking.com}} if you have an early flight.
@@ -79,7 +91,13 @@ For a day of buying souvenirs on old market streets, see [Tokyo downtown shoppin
 
 For anime, manga and game goods, see [Akihabara and anime pop culture in Tokyo](akihabara-and-anime-pop-culture-guide-tokyo.html).
 
+Last reviewed on 3 December 2026 against the JNTO pages and the Narita International Airport page cited in this guide.
+
 ## FAQ
+
+### Can I carry Japanese food gifts such as miso or pickles in my hand luggage?
+
+Narita Airport says miso, pickles, bottled fruit and seafood, canned goods and jelly are among the items counted as liquids, so they are limited to containers of up to 100 ml in one transparent bag on international flights. Larger amounts should go in checked baggage.
 
 ### Can I buy souvenirs at the airport in Japan?
 
