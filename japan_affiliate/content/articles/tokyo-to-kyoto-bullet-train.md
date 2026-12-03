@@ -3,7 +3,7 @@ title: Tokyo to Kyoto by Bullet Train: Booking, Seats and Arriving in Kyoto
 slug: tokyo-to-kyoto-bullet-train
 description: How to take the shinkansen from Tokyo to Kyoto using JR Central and JNTO: online booking, QR tickets, changes, rail pass limits and luggage on arrival.
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-03
 cluster: transport
 affiliates: trip_trains | railpass | trip_kyoto_hotels
 image_queries: Tokaido Shinkansen N700 | Shinkansen Green Car seats | Kyoto Station building | Kyoto Tower
@@ -52,6 +52,12 @@ Not usually for a single trip. Our [rail pass guide](is-japan-rail-pass-worth-it
 
 You can see how pass prices compare on {{aff:railpass|Japan Rail Pass}}, but check the official pass pages for what is covered before you buy.
 
+## Large suitcases on the train
+
+If you are carrying a large suitcase, there is one rule to know before you book. JR-West, which publishes the baggage rules for the Tokaido and Sanyo Shinkansen, says that {{fact:jl_160}}. For larger bags, {{fact:jl_160_250}}. On the cost, {{fact:jl_nofee}}. And the seats work like this: {{fact:jl_area}}
+
+Our view: add up the three sides of your bag before you leave. If it is over 160 cm, book a seat with the baggage area, and consider sending it ahead instead. Our [luggage limits guide](luggage-forwarding-limits-japan.html) compares the two options.
+
 ## Arriving at Kyoto Station
 
 JNTO says that {{fact:tk2_lockers}}. It also points out that {{fact:tk2_bus}}.
@@ -84,7 +90,13 @@ If you want to break the journey, our [Nagoya in one day](nagoya-one-day-itinera
 
 For a slower way to reach Kyoto through Takayama, Shirakawa-go and Kanazawa, see our [five-day itinerary](hida-takayama-to-kyoto-5-day-itinerary.html).
 
+Last reviewed on 3 December 2026 against the JNTO, JR Central and JR-West pages cited in this guide.
+
 ## FAQ
+
+### Can I take a big suitcase on the Tokyo to Kyoto bullet train?
+
+Yes, with the right seat. JR-West says bags of 160 cm or less (the sum of the three sides) fit the overhead rack, bags of 160 to 250 cm need a reserved seat with an oversized baggage area, and bags over 250 cm are not allowed.
 
 ### How do I get from Tokyo to Kyoto?
 

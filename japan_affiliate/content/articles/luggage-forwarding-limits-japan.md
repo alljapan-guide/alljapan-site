@@ -3,7 +3,7 @@ title: Luggage Forwarding Limits in Japan: Size, Weight and Banned Items
 slug: luggage-forwarding-limits-japan
 description: What you can and cannot send by luggage forwarding in Japan: size and weight limits, banned items, compensation, tracking and how to pack, from JNTO.
 date: 2026-11-12
-updated: 2026-12-01
+updated: 2026-12-03
 cluster: planning
 affiliates: trip_airport_transfer | trip_insurance
 image_queries: Sagawa Express truck | Narita airport baggage carousel
@@ -45,6 +45,12 @@ Our view: the compensation limit is not a substitute for travel insurance, so ke
 ## Packing rules from a rural hand-off
 
 Where bags are handed between a hotel and a driver rather than a counter, the rules about how a bag is packed matter more. The Kumano tourism bureau says that {{fact:kl_outside}}. It also says that {{fact:kl_tags}}.
+
+## If you carry the bag yourself on the Shinkansen
+
+Forwarding is not the only place a size limit applies. JR-West publishes baggage rules for the Tokaido, Sanyo and Kyushu Shinkansen, and the threshold matches the forwarding limit: the size is the sum of the three sides. It says that {{fact:jl_160_250}}. If you go over, {{fact:jl_without}}
+
+Two details matter if you plan to carry rather than send. On the compartment, JR-West says that {{fact:jl_compart}}. And {{fact:jl_lock}} Our view: it is the same arithmetic as forwarding, so one measurement at home answers both questions.
 
 ## Tracking and timing
 
@@ -89,7 +95,7 @@ Our [airport to hotel guide](send-luggage-from-airport-to-hotel-japan.html) expl
 
 {{pick|Measure and weigh the bag, keep valuables and liquids out, and send it at least a day before you need it. This is our view, built on the JNTO limits above.}}
 
-Last reviewed on 1 December 2026 against the JNTO pages and the Tanabe City Kumano Tourism Bureau luggage page cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO, JR-West and Tanabe City Kumano Tourism Bureau pages cited in this guide.
 
 ## FAQ
 

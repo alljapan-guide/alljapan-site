@@ -38658,5 +38658,157 @@
    "japan-souvenirs-guide"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_160",
+  "text": "on the Tokaido, Sanyo, Kyushu and Nishi Kyushu Shinkansen, baggage with total dimensions (length plus width plus height) of 160 cm or less can be carried on and stored in the overhead rack",
+  "claim": "JR-West: carry-on up to 160 cm",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Baggage with total dimensions of 160 cm or less, can be stored in the overhead baggage rack",
+   "Tokaido, Sanyo, Kyushu, and Nishi Kyushu Shinkansen"
+  ],
+  "topics": [
+   "tokyo-to-kyoto-bullet-train"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_160_250",
+  "text": "baggage with total dimensions between 160 and 250 cm requires a reserved seat with an oversized baggage area or compartment, and baggage over 250 cm is not allowed",
+  "claim": "JR-West: oversized baggage rule",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Baggage with total dimensions (A+B+C) of between 160 and 250 cm requires a reservation",
+   "Over 250 cm Not allowed"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_nofee",
+  "text": "reserving a seat with an oversized baggage area or compartment needs only the standard fare for an ordinary or Green car reserved seat, with no extra charge for the baggage space",
+  "claim": "JR-West: no extra fee to reserve",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Only a standard fare for Ordinary car or Green car reserved seat is required",
+   "no extra charge"
+  ],
+  "topics": [
+   "tokyo-to-kyoto-bullet-train"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_without",
+  "text": "travelling with oversized baggage without a reservation incurs a baggage fee and you must store the baggage where a crew member designates",
+  "claim": "JR-West: no reservation penalty",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Passengers traveling with oversized baggage without a reservation will be charged a baggage fee",
+   "you will be required to store your baggage in an area designated by a crewmember"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_area",
+  "text": "a seat with an oversized baggage area is a last-row seat in some reserved cars, the baggage area is shared among such passengers, and oversized baggage is not allowed in non-reserved seats",
+  "claim": "JR-West: oversized baggage area",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Seats with an oversized baggage area are last-row seats in some reserved-seat cars",
+   "This area is shared between customers who have reserved seats with an oversized baggage area",
+   "Oversized baggage is not allowed in non-reserved seats"
+  ],
+  "topics": [
+   "tokyo-to-kyoto-bullet-train"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_compart",
+  "text": "the oversized baggage compartment on 16-car Tokaido and Sanyo Shinkansen trains is a lockable deck compartment with an upper level for baggage within 80 x 60 x 50 cm and a lower level within 80 x 60 x 40 cm",
+  "claim": "JR-West: compartment sizes",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Service limited to Tokaido and Sanyo Shinkansen, 16-car trains",
+   "80 cm × 60 cm × 50 cm",
+   "80 cm × 60 cm × 40 cm"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_lock",
+  "text": "the compartment lock needs a contactless smart card such as a transport IC card, although some cards and mobile devices cannot be used",
+  "claim": "JR-West: compartment lock",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "A contactless smart card, such as a transportation IC card, is required to use the lock",
+   "some smart cards and mobile terminals can not be used"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_book",
+  "text": "you can reserve the seat online or at ticket machines, and JR-West advises reserving early because some trains can sell out, and trying the train before or after if full",
+  "claim": "JR-West: how to reserve",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "You can reserve online",
+   "as early as possible, as some trains can be sold out"
+  ],
+  "topics": [
+   "tokyo-to-kyoto-bullet-train"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_strollers",
+  "text": "instruments, sporting goods and strollers can still be carried on without prior reservation, but the space at the end of the car is for passengers who reserved the oversized baggage area",
+  "claim": "JR-West: strollers and instruments",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "instruments, sporting goods, strollers, etc. can still be carried on without prior reservation",
+   "the space at the end of the car will be for passengers who have reserved seats with an oversized baggage area"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jl_trial",
+  "text": "from 1 July 2025 JR-West began a trial in which the oversized baggage compartment on some decks can be used as a luggage storage area without prior reservation",
+  "claim": "JR-West: trial storage",
+  "source_name": "JR-West: Oversized Luggage (Train Usage Guide)",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+  "must_contain": [
+   "Starting from July 1, 2025",
+   "without prior reservation on a trial basis"
+  ],
+  "topics": [
+   "luggage-forwarding-limits-japan"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]

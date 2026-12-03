@@ -3,7 +3,7 @@ title: Tokyo to Osaka by Bullet Train: Stations, Booking and Tips
 slug: tokyo-to-osaka-bullet-train
 description: How the Tokyo to Osaka bullet train works: which stations to use, how long it takes, how online booking and QR tickets work, and what a rail pass covers.
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-03
 cluster: transport
 affiliates: trip_trains_osaka | railpass
 image_queries: N700S Shinkansen | Shinkansen reserved seat interior | Osaka Station City | Shin-Osaka Station Shinkansen
@@ -62,6 +62,14 @@ Not usually for a single return trip. Our [rail pass guide](is-japan-rail-pass-w
 
 ## Seat choice and luggage
 
+The operator of the Sanyo end of the line, JR-West, publishes the rules for big bags on the Tokaido and Sanyo Shinkansen. It says that {{fact:jl_160}}. For anything larger, {{fact:jl_160_250}}. The good news is the price: {{fact:jl_nofee}}. If you skip the reservation, {{fact:jl_without}}.
+
+On where the bag goes, JR-West says that {{fact:jl_area}} And for the sealed storage option, {{fact:jl_compart}}. On the lock, {{fact:jl_lock}} To book, {{fact:jl_book}}
+
+Strollers and musical instruments are handled differently: {{fact:jl_strollers}}
+
+Our view: for a typical suitcase, the 160 cm total is easy to check at home by adding the three sides. If your bag is above it, choose the seat with the baggage area when you book, not at the platform, and check JR-West's page for any change to the trial storage rules, which it describes as {{fact:jl_trial}}.
+
 Our view: check the reservation screen for the current seat options, choose a seat that suits your luggage, and keep valuables with you. For long trips, buy a drink and a bento at the station. Our [IC card guide](japan-ic-card-guide.html) explains how to pay for the local trains at either end.
 
 {{photo:3|Osaka Station and the surrounding station complex}}
@@ -82,7 +90,13 @@ If your route continues to Kyoto, our [7-day itinerary](tokyo-kyoto-osaka-7-day-
 
 If you want to stop on the way, our [Nagoya in one day](nagoya-one-day-itinerary.html) fits a day between Tokyo and Osaka.
 
+Last reviewed on 3 December 2026 against the JNTO, JR Central and JR-West pages cited in this guide.
+
 ## FAQ
+
+### Do I need to reserve a seat for a large suitcase on the Shinkansen?
+
+JR-West says baggage with total dimensions between 160 and 250 cm needs a reserved seat with an oversized baggage area or compartment, and baggage over 250 cm is not allowed. Baggage of 160 cm or less can go on the overhead rack.
 
 ### How long does the bullet train from Tokyo to Osaka take?
 
