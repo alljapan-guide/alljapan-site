@@ -3,7 +3,7 @@ title: Himeji Castle Day Trip from Osaka: Tickets, Gardens and When to Go
 slug: himeji-castle-day-trip-from-osaka
 description: How to visit Himeji Castle using JNTO: from Himeji Station, free and paid areas, climbing the keep, Kokoen Garden, blossom crowds and moat boat rides.
 date: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-03
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_osaka_hotels
 image_queries: Himeji Castle | Himeji Castle main keep | Kokoen Garden Himeji | Himeji Castle moat
@@ -66,6 +66,12 @@ Our [cherry blossom guide](japan-cherry-blossom-guide.html) explains the timing,
 
 For a different view, JNTO says that {{fact:hj_moat}}. On the history, {{fact:hj_restored}}.
 
+### A second source on the restoration and the keep
+
+The railway company JR-West, which serves Himeji, gives its own description. On the history, it says that {{fact:jd_hj_form}}. On the repair, it says that {{fact:jd_hj_repair}}. That differs slightly from JNTO, which dates the project from 2010 and gives a reopening date in March 2015. The two agree on the end point and differ on the start, so treat the start year as approximate.
+
+On what you will see, {{fact:jd_hj_view}}. And on the walk from the station, {{fact:jd_hj_access}} This matches JNTO's 15-to-20-minute estimate at the upper end.
+
 {{photo:4|The moat and walls of Himeji Castle}}
 
 ## Tours and a place to stay
@@ -82,7 +88,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 If you have three days based in Osaka, our [Osaka 3-day itinerary](osaka-3-day-itinerary.html) builds a plan around this day trip and shows how to combine it with Kyoto, Nara, Kobe or Himeji.
 
+Last reviewed on 3 December 2026 against the JNTO and JR-West pages cited in this guide.
+
 ## FAQ
+
+### When was Himeji Castle restored?
+
+The sources give slightly different start years. JNTO says the project started in 2010 and the castle reopened in March 2015, while JR-West describes major repairs over five and a half years from 2009 to 2015.
 
 ### How do I get to Himeji Castle from Himeji Station?
 

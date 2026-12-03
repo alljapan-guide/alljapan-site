@@ -38810,5 +38810,188 @@
    "luggage-forwarding-limits-japan"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_hj_form",
+  "text": "JR-West says Himeji Castle was expanded over the centuries from the 1400s and reached its present form in 1609, and that its main keep is five-tiered and six stories high with a basement",
+  "claim": "JR-West: Himeji history",
+  "source_name": "JR-West: Explore West Japan, Himeji Castle",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-hyogo/himeji-castle/",
+  "must_contain": [
+   "expanded over the centuries since the 1400s, reaching its present form in 1609",
+   "five-tiered, six-story main keep with a basement"
+  ],
+  "topics": [
+   "himeji-castle-day-trip-from-osaka"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_hj_repair",
+  "text": "JR-West says Himeji Castle underwent major repairs over five and a half years from 2009 to 2015",
+  "claim": "JR-West: Himeji repair period",
+  "source_name": "JR-West: Explore West Japan, Himeji Castle",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-hyogo/himeji-castle/",
+  "must_contain": [
+   "major repairs over a five-and-a-half-year period from 2009 to 2015"
+  ],
+  "topics": [
+   "himeji-castle-day-trip-from-osaka"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_hj_access",
+  "text": "JR-West says Himeji Castle is a 20-minute walk from Himeji Station, or you can take the Shinki Bus to the Himeji-jo Otemon-mae stop",
+  "claim": "JR-West: Himeji access",
+  "source_name": "JR-West: Explore West Japan, Himeji Castle",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-hyogo/himeji-castle/",
+  "must_contain": [
+   "20-minute walk from Himeji Station",
+   "Shinki Bus",
+   "Himeji-jo Otemon-mae"
+  ],
+  "topics": [
+   "himeji-castle-day-trip-from-osaka"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_hj_view",
+  "text": "JR-West says that from the keep you can see all of Himeji City, and that the greenery around the castle is lusher in summer",
+  "claim": "JR-West: Himeji views",
+  "source_name": "JR-West: Explore West Japan, Himeji Castle",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-hyogo/himeji-castle/",
+  "must_contain": [
+   "You can view all of Himeji City from the keep",
+   "even lusher in summer"
+  ],
+  "topics": [
+   "himeji-castle-day-trip-from-osaka"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_iz_height",
+  "text": "JR-West says the Izumo Oyashiro main shrine is about 24 meters tall, built in the Taisha-zukuri style, and one of the largest wooden structures in Japan",
+  "claim": "JR-West: Izumo main shrine",
+  "source_name": "JR-West: Explore West Japan, Izumo Oyashiro Shrine",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-shimane/izumo-oyashiro-shrine/",
+  "must_contain": [
+   "approximately 24 meters",
+   "Taisha-zukuri",
+   "one of the largest wooden structures in Japan"
+  ],
+  "topics": [
+   "izumo-taisha-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_iz_rope",
+  "text": "JR-West says the giant shimenawa rope supporting the roof is more than two meters in radius and 13 meters long, and is replaced every four to eight years",
+  "claim": "JR-West: Izumo shimenawa",
+  "source_name": "JR-West: Explore West Japan, Izumo Oyashiro Shrine",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-shimane/izumo-oyashiro-shrine/",
+  "must_contain": [
+   "more than two meters in radius and 13 meters long",
+   "replaced every four to eight years"
+  ],
+  "topics": [
+   "izumo-taisha-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_iz_access",
+  "text": "JR-West says Izumo Oyashiro Shrine is approximately 25 minutes by bus from Izumoshi Station",
+  "claim": "JR-West: Izumo access",
+  "source_name": "JR-West: Explore West Japan, Izumo Oyashiro Shrine",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-shimane/izumo-oyashiro-shrine/",
+  "must_contain": [
+   "Approximately 25 minutes by bus from Izumoshi Station"
+  ],
+  "topics": [
+   "izumo-taisha-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_iz_area",
+  "text": "JR-West names the historic Shinmon-dori street, the sunsets at Inasa-no-hama Beach and Izumo soba as things to enjoy around the shrine",
+  "claim": "JR-West: Izumo area",
+  "source_name": "JR-West: Explore West Japan, Izumo Oyashiro Shrine",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-shimane/izumo-oyashiro-shrine/",
+  "must_contain": [
+   "Shinmon-dori",
+   "Inasa-no-hama Beach",
+   "Izumo Soba"
+  ],
+  "topics": [
+   "izumo-taisha-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_kr_layout",
+  "text": "JR-West says Kenrokuen has ponds such as Kasumigaike and Hisagoike, waterfalls such as Midoritaki and Shigitatsusawa, and tea houses such as Shiguretei",
+  "claim": "JR-West: Kenrokuen layout",
+  "source_name": "JR-West: Explore West Japan, Kenrokuen Garden",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-ishikawa/kenrokuen-garden/",
+  "must_contain": [
+   "Kasumigaike and Hisagoike",
+   "Midoritaki and Shigitatsusawa",
+   "Shiguretei"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_kr_yuki",
+  "text": "JR-West says that in winter the traditional yukitsuri technique ties ropes to the trees to protect them from heavy snow, and that those at Kenrokuen are known for their beauty and scale",
+  "claim": "JR-West: yukitsuri",
+  "source_name": "JR-West: Explore West Japan, Kenrokuen Garden",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-ishikawa/kenrokuen-garden/",
+  "must_contain": [
+   "yukitsukuri",
+   "ropes are tied to the tree",
+   "known for their beauty and scale"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_kr_tea",
+  "text": "JR-West says tea houses such as Shiguretei serve green tea, but tea ceremony experiences are not always available and are held during special events",
+  "claim": "JR-West: Kenrokuen tea",
+  "source_name": "JR-West: Explore West Japan, Kenrokuen Garden",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-ishikawa/kenrokuen-garden/",
+  "must_contain": [
+   "Tea ceremony experiences are not always available",
+   "held during special events"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jd_kr_access",
+  "text": "JR-West says that from Kanazawa Station you take a bus to the Kenrokuen/Kanazawa Castle Park stop, which takes about 20 minutes, and the garden entrance is about a 3-minute walk from the stop",
+  "claim": "JR-West: Kenrokuen access",
+  "source_name": "JR-West: Explore West Japan, Kenrokuen Garden",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-ishikawa/kenrokuen-garden/",
+  "must_contain": [
+   "Get off at the “Kenrokuen/Kanazawa Castle Park” bus stop after approximately 20 minutes",
+   "approximately a 3-minute walk"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]

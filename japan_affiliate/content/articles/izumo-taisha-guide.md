@@ -3,7 +3,7 @@ title: Izumo Taisha: Visiting the Shrine of Marriage and the Gods
 slug: izumo-taisha-guide
 description: How to reach Izumo Taisha, what the giant rope and Month of the Gods mean, how its four-clap prayer differs, and what else to see in Izumo, using JNTO.
 date: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-03
 cluster: itineraries
 affiliates: klook | booking
 image_queries: Izumo Taisha shrine | Izumo Taisha shimenawa Kaguraden | Izumo soba warigo | Inasa Beach Bentenjima
@@ -23,6 +23,8 @@ The history is old. JNTO says that {{fact:iz_kojiki}}. On the shrine building, i
 ## The giant shimenawa
 
 The most famous sight is the rope. JNTO says that {{fact:iz_rope}}.
+
+A third source, JR-West, gives a rounder figure. It says that {{fact:jd_iz_rope}}. So three sources give 13.5, 13.6 and 13 metres for the length, so treat the length as approximate. On the building, JR-West adds that {{fact:jd_iz_height}}
 
 {{photo:2|The giant shimenawa rope at Izumo Taisha}}
 
@@ -55,6 +57,8 @@ JNTO lists a few things to look for. On the approach, you can {{fact:iz_pines}}.
 For the story behind the rabbits, JNTO's page tells a local legend about Okuninushi helping a white rabbit. Our view: the rabbit statues are an easy way to bring the legend to life for children and for anyone who likes small details.
 
 ## Food and the approach
+
+JR-West's destination page for the shrine adds a few things to see around it. It says that {{fact:jd_iz_area}}. On the bus ride, {{fact:jd_iz_access}}
 
 JNTO says that {{fact:iz_approach}}. For food, it adds that {{fact:iz_soba}}.
 
@@ -92,7 +96,13 @@ You can compare accommodation near Izumo on {{aff:booking|Booking.com}}, and loo
 
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
+Last reviewed on 3 December 2026 against the JNTO and JR-West pages cited in this guide.
+
 ## FAQ
+
+### How long is the giant shimenawa at Izumo Taisha?
+
+The sources differ slightly. JR-West says 13 metres and that the rope is replaced every four to eight years, while the JNTO pages give about 13.5 to 13.6 metres. Treat the length as approximate.
 
 ### Who is enshrined at Izumo Taisha?
 

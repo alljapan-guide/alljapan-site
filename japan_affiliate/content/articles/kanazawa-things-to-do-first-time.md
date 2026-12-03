@@ -3,7 +3,7 @@ title: Things to Do in Kanazawa for First-Timers: Gardens, Crafts and Food
 slug: kanazawa-things-to-do-first-time
 description: What to do in Kanazawa and Ishikawa using JNTO: Kenrokuen, Higashi Chaya, Omicho Market, crafts, food, seasons and the shinkansen from Tokyo.
 date: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-03
 cluster: itineraries
 affiliates: trip_things | klook | viator
 image_queries: Kenrokuen Garden Kanazawa | Higashi Chaya District Kanazawa | Omicho Market Kanazawa | Kanazawa Castle Ishikawa Gate
@@ -39,6 +39,16 @@ Its list of trending attractions names the main targets: {{fact:kz_trending}}.
 {{photo:2|A lantern in the Higashi Chaya District, Kanazawa}}
 
 {{tip|Treat the historical centre as a walking half day and Kenrokuen Garden as a separate visit. This is our view, based on how JNTO separates the garden, the Higashi Chaya District and the market in its list.}}
+
+## Inside Kenrokuen: what the railway adds
+
+JNTO mentions the cherry trees and the autumn colour. JR-West's destination page describes the layout and the winter ritual in more detail. On the layout, it says that {{fact:jd_kr_layout}}.
+
+In winter there is a ritual worth timing your trip around. JR-West says that {{fact:jd_kr_yuki}}.
+
+For a rest, {{fact:jd_kr_tea}} And on getting there, {{fact:jd_kr_access}}
+
+Our view: the ponds and waterfalls are what make the garden worth a slow visit, and the yukitsuri ropes make winter a distinct trip from spring. Check the current dates of any tea experience before you plan around it.
 
 ## Crafts to see and buy
 
@@ -90,7 +100,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 To link Kanazawa with Takayama, Shirakawa-go and Kyoto, see our [five-day Takayama to Kyoto route](hida-takayama-to-kyoto-5-day-itinerary.html), which has a leg-by-leg table with the bus and train times.
 
+Last reviewed on 3 December 2026 against the JNTO and JR-West pages cited in this guide.
+
 ## FAQ
+
+### What is yukitsuri at Kenrokuen?
+
+JR-West says it is a traditional technique in which ropes are tied to the trees in winter to protect them from heavy snow, and that those at Kenrokuen are known for their beauty and scale.
 
 ### How long does it take to get from Tokyo to Kanazawa?
 
