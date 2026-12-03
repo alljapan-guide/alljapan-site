@@ -3,7 +3,7 @@ title: Earthquakes and Typhoons in Japan: A Visitor Safety Guide
 slug: earthquake-and-typhoon-safety-for-visitors-in-japan
 description: Earthquakes and typhoons in Japan: JNTO's advice beside the Japan Meteorological Agency's alert levels, shaking scale and warning times, plus a typhoon plan.
 date: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-03
 cluster: planning
 affiliates: insurance | trip_insurance | booking
 image_queries: Tsunami evacuation route sign Japan | Japanese koban police box Tokyo | Japan disaster prevention drill emergency
@@ -117,6 +117,22 @@ JMA also defines the word itself: {{fact:jmt_def}}. That gives a reason for JNTO
 
 Our view: the size and the strength are separate. A violent typhoon can be small and a large one can be only strong, so read both words before you decide whether to change a trip.
 
+## What JMA's visitor pages say to do
+
+JMA also runs a multilingual information service for people in Japan, and the English text behind its tsunami, volcano and typhoon pages is short, direct advice. (This is the agency's wording, translated into English by the agency itself.) It is worth knowing before a warning arrives, because the actions differ by type.
+
+**Tsunami.** For a warning, JMA says that {{fact:jm_tsu_warn}}. For a lower-level advisory, {{fact:jm_tsu_adv}}. On how the top level is classed, {{fact:jm_tsu_major}}.
+
+**Volcanoes.** Alert levels are about areas and activity. At the top, {{fact:jm_vol_5}}. For hikers, {{fact:jm_vol_climb}} And a caution: {{fact:jm_vol_note}}.
+
+**Typhoons.** JMA's pages describe the effect of wind in stages. On people, {{fact:jm_wind_people}}. Outdoors, {{fact:jm_wind_outdoor}}. On the road, {{fact:jm_wind_cars}} And in heavy rain, {{fact:jm_rain_cars}}
+
+When you read a forecast map, remember that {{fact:jm_typ_circle}} After landfall, {{fact:jm_typ_after}}
+
+**Warning levels.** For heavy rain and floods, {{fact:jm_warn_5}}. For the Nankai Trough notice, {{fact:jm_nankai}}. And in extreme heat, {{fact:jm_heat}}.
+
+Our view: the common thread is that JMA's advice is specific to the type of hazard, and none of it is "wait and see". If you are travelling in a coastal area, a mountain area or a typhoon-prone region, read the relevant paragraph above before you go, and save JMA's English page on your phone.
+
 ## If a typhoon is coming: a simple plan
 
 Our view: the visitors who cope best make decisions early. JNTO says that {{fact:typ_planb}}.
@@ -177,9 +193,13 @@ If you are visiting Okinawa in typhoon season, our [Okinawa itinerary](okinawa-c
 
 {{note|Hazard information changes quickly. Use the guide to prepare, and use the official sources on the day.}}
 
-Last reviewed on 30 November 2026 against the JNTO, Japan Meteorological Agency, Osaka Convention & Tourism Bureau and GO TOKYO pages cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO, Japan Meteorological Agency (including its multilingual information pages), Osaka Convention & Tourism Bureau and GO TOKYO pages cited in this guide.
 
 ## FAQ
+
+### What should I do if a tsunami warning is issued?
+
+JMA says to evacuate immediately from coastal regions and riverside areas to high ground or an evacuation building, and not to leave safe ground until the warning is lifted, because waves are expected to hit repeatedly. For a tsunami advisory, get out of the water and stay away from the coast until it is lifted.
 
 ### Is Japan safe for tourists?
 

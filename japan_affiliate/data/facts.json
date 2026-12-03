@@ -39332,5 +39332,229 @@
    "shimanami-kaido-cycling-itinerary"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_tsu_warn",
+  "text": "for a Tsunami Warning, JMA says to evacuate immediately from coastal regions and riverside areas to higher ground or an evacuation building, that waves are expected to hit repeatedly, and that you should not leave safe ground until the warning is lifted",
+  "claim": "JMA: tsunami warning action",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Evacuate immediately from coastal regions and riverside areas to a safer place such as high ground or an evacuation building",
+   "Tsunami waves are expected to hit repeatedly",
+   "Do not leave safe ground until the warning is lifted"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_tsu_adv",
+  "text": "for a Tsunami Advisory, JMA says to get out of the water and leave coastal regions immediately, and not to enter the sea or approach the coast until the advisory is lifted because of ongoing strong currents",
+  "claim": "JMA: tsunami advisory action",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Get out of the water and leave coastal regions immediately",
+   "do not enter the sea or approach coastal regions until the advisory is lifted"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_tsu_major",
+  "text": "Major Tsunami Warnings are issued in the classification of Emergency Warning",
+  "claim": "JMA: major tsunami warning class",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Major Tsunami Warnings are issued in the classification of Emergency Warning"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_vol_5",
+  "text": "at Volcanic Alert Level 5 evacuation from at-risk residential areas is necessary, and at Level 4 the elderly and others needing consideration must evacuate while residents prepare to evacuate",
+  "claim": "JMA: volcanic alert levels 5 and 4",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Level 5 (Evacuation)",
+   "Evacuation from at risk residential areas is necessary",
+   "Level 4 (Evacuation of the elderly, etc.)"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_vol_climb",
+  "text": "for climbers, JMA says that at Volcanic Alert Level 2 the crater area is under strict entry bans, and at Level 1 entry into the crater is restricted depending on conditions",
+  "claim": "JMA: volcano and climbers",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "the crater is subject to strict regulations which prohibits entry",
+   "regulate not to enter a volcanic crater according to situations"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_vol_note",
+  "text": "the target areas for evacuation or restriction differ depending on the regional situation and the volcanic activity",
+  "claim": "JMA: volcano target areas",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Target areas for evacuation or regulation differ depending on the regional situation and volcanic activity situation"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_typ_circle",
+  "text": "JMA typhoon forecast circles show expected centre positions with a probability of 70% and do not show changes in size, and tropical cyclones do not necessarily move along the lines joining the circle centres",
+  "claim": "JMA: probability circles",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Probability circles show expected tropical cyclone center locations with a probability of 70%",
+   "do not indicate changes in scale",
+   "do not necessarily move along the lines connecting the centers of probability circles"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_typ_after",
+  "text": "even after a typhoon weakens to a tropical depression or an extratropical low, hazards such as heavy rain, strong winds and high waves may continue, so keep checking warnings",
+  "claim": "JMA: after downgrade",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Even after transition from a typhoon to a tropical depression or an extratropical low, hazardous phenomena such as heavy rain, strong winds and high waves may be observed"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_wind_people",
+  "text": "JMA describes strong winds in stages: it becomes hard to walk against the wind, and at higher speeds it is difficult to stand without holding onto something",
+  "claim": "JMA: wind and people",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "It finds it hard to walk against the wind",
+   "difficult to stand without holding onto something"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_wind_outdoor",
+  "text": "at stronger wind speeds JMA says signs and sheet metal begin to come off, and at the strongest listed stage trees, power poles and streetlights fall",
+  "claim": "JMA: wind outdoors",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Signs and galvanized sheet irons begin to come off",
+   "Trees, power poles, and streetlights fall"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_wind_cars",
+  "text": "JMA says strong winds make it difficult to drive at normal speed, and cars driven fast can be blown off course",
+  "claim": "JMA: wind and cars",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "It becomes difficult to drive a car at normal speed",
+   "Cars travelling at speed are blown off course by strong winds"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_rain_cars",
+  "text": "in very heavy rain JMA says wipers may not give enough visibility and the brakes do not work properly when driving at high speed",
+  "claim": "JMA: rain and cars",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "It is difficult to see even if wiper is accelerated",
+   "The brakes do not work when driving at high speed"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_warn_5",
+  "text": "at the highest warning level JMA describes a life-threatening situation where you must ensure safety immediately, and at the next level all residents should evacuate from affected areas",
+  "claim": "JMA: warning level actions",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Life-threatening situation, ensure safety immediately",
+   "All residents should evacuate from affected areas"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_nankai",
+  "text": "on a Nankai Trough Earthquake Extra Information notice, JMA says to take disaster prevention measures according to any requests from the government and local authorities",
+  "claim": "JMA: Nankai Trough information",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Please take disaster prevention measures in accordance with any requests from the government and local authorities"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jm_heat",
+  "text": "in a forecast of extreme heat illness risk JMA advises avoiding going out as much as possible, keeping rooms cool with air conditioning, and avoiding exercise as a general rule",
+  "claim": "JMA: extreme heat advice",
+  "source_name": "Japan Meteorological Agency: multilingual information pages (English text)",
+  "source_url": "https://www.data.jma.go.jp/multi/data/dictionary/en.json",
+  "must_contain": [
+   "Avoid going out as much as possible and keep the room cool with an air conditioner",
+   "Avoid exercising as a general rule"
+  ],
+  "topics": [
+   "earthquake-and-typhoon-safety-for-visitors-in-japan"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]
