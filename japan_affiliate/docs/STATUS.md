@@ -524,3 +524,4 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-03 Search Console の数値（オーナーのスクリーンショット）
 - 「インデックス登録済みページ数」= 7。推移：10月下旬に36→55ページまで増加、11月上旬に27→24→18、11月20日ごろから7ページで横ばい。画像の「最終更新日」は途切れて読めず、グラフは11月下旬まで。11月25日以降の強化の反映はまだ見えない。次回は、インデックス済みの7ページの一覧（「詳細」）と、最終更新日が12月に進んだ後のグラフを依頼する。
+- 2026-12-03 検索パフォーマンス（過去28日間 11/4〜11/30、オーナーのスクリーンショット）：クリック2、表示回数402、平均CTR 0.5%、平均掲載順位45.1。表示回数は11/4〜11/8に100前後、11/9以降ほぼ0（インデックス登録済み数が減った時期と重なる）。クリックは11/4と11/7に各1。上位クエリ：japan travel insurance for visitors / travel insurance japan / japan travel insurance requirements / is travel insurance mandatory for japan / do you need travel insurance for japan（各12〜13回）、hiring a tour guide in japan（12）、takkyubin luggage forwarding（10）、japan business hours（6）、ic cards（6）。クエリ総数81。11/25以降の強化の効果はまだ見えない。次回は「ページ」タブとインデックス済み7ページの一覧を依頼。保険・ガイド・荷物・営業時間・ICカードの記事を強化の優先とする。
