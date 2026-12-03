@@ -39769,5 +39769,121 @@
    "shimanami-kaido-cycling-itinerary"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_xmas",
+  "text": "Christmas is not a public holiday in Japan, and most shops and attractions in Tokyo stay open on December 25",
+  "claim": "GO TOKYO: Christmas Day",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in December",
+  "source_url": "https://www.gotokyo.org/en/story/guide/december/index.html",
+  "must_contain": [
+   "Christmas is not a public holiday in Japan, and most shops and attractions stay open on December 25"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_nye",
+  "text": "on December 31 many Japanese celebrate the coming of a new year by visiting a shrine or temple",
+  "claim": "GO TOKYO: New Year's Eve",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in December",
+  "source_url": "https://www.gotokyo.org/en/story/guide/december/index.html",
+  "must_contain": [
+   "On December 31, many Japanese celebrate the coming of a new year by visiting a shrine or temple"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_jan1",
+  "text": "many stores in Tokyo are closed on January 1",
+  "claim": "GO TOKYO: stores on 1 January",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in January",
+  "source_url": "https://www.gotokyo.org/en/story/guide/january/index.html",
+  "must_contain": [
+   "many stores are closed on January 1"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_hatsumode",
+  "text": "hatsumode, the first shrine or temple visit of the year, is drawn out over two to three days, with some people visiting on New Year's Day, January 2 or January 3",
+  "claim": "GO TOKYO: hatsumode days",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in January",
+  "source_url": "https://www.gotokyo.org/en/story/guide/january/index.html",
+  "must_contain": [
+   "takes place over 2-3 days",
+   "January 2, or January 3"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_ippan",
+  "text": "the public can visit the grounds of the Imperial Palace at the New Year event Shinnen Ippan Sanga, held annually on January 2",
+  "claim": "GO TOKYO: Imperial Palace on 2 January",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in January",
+  "source_url": "https://www.gotokyo.org/en/story/guide/january/index.html",
+  "must_contain": [
+   "Held annually on January 2",
+   "visit the grounds of the Imperial Palace"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_sale",
+  "text": "from around January 2 department stores across the capital begin selling a range of items at their cheapest prices of the year",
+  "claim": "GO TOKYO: New Year sales",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in January",
+  "source_url": "https://www.gotokyo.org/en/story/guide/january/index.html",
+  "must_contain": [
+   "Starting from around January 2, department stores across the capital sell a range of items"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_gw",
+  "text": "the beginning of May is marked by Golden Week, one of the major holiday periods in Japan",
+  "claim": "GO TOKYO: Golden Week",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in May",
+  "source_url": "https://www.gotokyo.org/en/story/guide/may/index.html",
+  "must_contain": [
+   "The beginning of May is marked by Golden Week, one of the major holiday periods in Japan"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "hm_aug",
+  "text": "August in Tokyo brings fireworks, traditional obon dances, tanabata lantern events and the height of the water park and beach season",
+  "claim": "GO TOKYO: August",
+  "source_name": "GO TOKYO (Tokyo Convention & Visitors Bureau): Tokyo in August",
+  "source_url": "https://www.gotokyo.org/en/story/guide/august/index.html",
+  "must_contain": [
+   "traditional obon dances",
+   "tanabata lantern events",
+   "the height of official water park and beach season"
+  ],
+  "topics": [
+   "japan-opening-hours-and-holidays"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]

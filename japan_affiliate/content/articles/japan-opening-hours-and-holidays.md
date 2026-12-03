@@ -3,7 +3,7 @@ title: Japan Opening Hours and Holidays: What Is Open and When
 slug: japan-opening-hours-and-holidays
 description: Typical shop, office, train and shrine hours in Japan, plus Golden Week, Obon and New Year, using the Japan National Tourism Organization's guidance.
 date: 2026-10-26
-updated: 2026-11-23
+updated: 2026-12-03
 cluster: planning
 affiliates: booking | klook | trip_hotels | trip_kyoto_hotels | trip_trains | trip_things | trip_esim | trip_insurance
 image_queries: Lawson convenience store Japan night | Sensoji Temple Asakusa Tokyo | Tokyo commuters train rush hour | Bon Odori dance Japan
@@ -79,6 +79,23 @@ Our view: these are the periods to avoid for a first trip if you can, since tran
 
 {{note|JNTO also publishes a list of national holidays on the same page. Check it against your dates before you book.}}
 
+### What happens day by day: the New Year week
+
+JNTO says the New Year closure covers several days. Tokyo's tourism bureau (GO TOKYO) is more specific in its monthly guides, and the dates are useful for planning a trip over the year-end:
+
+| Date | What the bureau says |
+|---|---|
+| 25 December | {{fact:hm_xmas}} |
+| 31 December | {{fact:hm_nye}} |
+| 1 January | {{fact:hm_jan1}} |
+| 1 to 3 January | {{fact:hm_hatsumode}} |
+| 2 January | {{fact:hm_ippan}} |
+| From about 2 January | {{fact:hm_sale}} |
+
+The two sources do not conflict. JNTO gives the length of the quiet period, while GO TOKYO shows that Christmas is a normal trading day and that the sharpest closure is New Year's Day itself. Our view: if you land on 1 January, expect to find many shops shut and shrines busy, and plan food and transport for that day in advance.
+
+On the other holiday periods, GO TOKYO adds that {{fact:hm_gw}}, and that {{fact:hm_aug}} Both fall in the periods JNTO lists, so book transport early and check each venue's hours.
+
 ## How to plan around holidays
 
 JNTO's advice is practical: {{fact:bh_reserve}}.
@@ -119,9 +136,13 @@ Our view: this table is our own shortcut, built on the JNTO points above. It is 
 | Travelling in late April, early May or mid-August | Book rooms and transport well in advance | Golden Week transport can be fully booked; Obon is a travel peak |
 | Travelling around New Year | Expect closures for several days and stock up | Many businesses close from late December to early January |
 
-Last reviewed on 23 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO and GO TOKYO pages cited in this guide.
 
 ## FAQ
+
+### Are shops open on Christmas Day in Japan?
+
+Yes, in most cases. GO TOKYO says Christmas is not a public holiday in Japan and most shops and attractions in Tokyo stay open on 25 December. The big closures are around New Year, especially 1 January.
 
 ### What time do shops open in Japan?
 
