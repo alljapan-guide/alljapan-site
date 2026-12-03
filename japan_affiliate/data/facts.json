@@ -39226,5 +39226,111 @@
    "kamakura-day-trip-from-tokyo"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_page",
+  "text": "the Imabari District Sightseeing Association publishes a route map of ferries and boats in the Shimanami Kaido area with a note on whether bicycles can be loaded, and asks readers to check each operator for details",
+  "claim": "Imabari association: route map",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "しまなみ海道エリア内の航路マップ",
+   "詳しくは各交通機関へお問い合わせください",
+   "自転車積載可"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_onomichi_setoda",
+  "text": "the Onomichi to Setoda fast boat is listed as able to carry bicycles",
+  "claim": "Imabari association: Onomichi to Setoda",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "尾道～瀬戸田 快速船",
+   "自転車積載可"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_mihara",
+  "text": "the Mihara to Innoshima and Ikuna island high-speed boat is listed as accepting only folding bicycles and bicycle carry bags (rinko bags), while the Mihara to Innoshima ferry is listed as carrying bicycles",
+  "claim": "Imabari association: Mihara boats",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "三原〜因島・生名島 高速船",
+   "折りたたみ自転車・ 輪行袋積載可能",
+   "三原〜因島 フェリー"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_islands",
+  "text": "ferries between Ikuchijima and Innoshima, Innoshima and Iwagijima, and Innoshima and Ikuna island are listed as able to carry bicycles",
+  "claim": "Imabari association: island ferries",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "生口島〜因島 フェリー",
+   "因島〜岩城島 フェリー",
+   "因島〜生名島 フェリー"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_imabari_innoshima",
+  "text": "the Imabari to Innoshima fast boat is listed as able to carry bicycles, with a note that some sailings cannot",
+  "claim": "Imabari association: Imabari to Innoshima",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "今治～因島 快速船",
+   "※積載不可の便あり"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_uoshima",
+  "text": "on the passenger boat route through Yuge, Toyoshima and Uoshima, bicycles cannot be loaded between Yuge Port and Habu Port",
+  "claim": "Imabari association: Yuge to Habu",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "※弓削港～土生港間は 積載不可"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "os_onomichi_strait",
+  "text": "the Onomichi Strait ferry to Mukaishima is not covered on this page, which refers readers to the Onomichi city port promotion section website",
+  "claim": "Imabari association: Mukaishima ferry",
+  "source_name": "Imabari District Sightseeing Association (Japanese site): Shimanami Kaido ferry route map",
+  "source_url": "https://www.oideya.gr.jp/accessibility/shimanami02.htm",
+  "must_contain": [
+   "尾道水道(向島行き)フェリー航路は"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]

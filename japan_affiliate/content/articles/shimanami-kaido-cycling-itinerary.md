@@ -3,7 +3,7 @@ title: Shimanami Kaido Cycling Guide: Onomichi to Imabari in 1-2 Days
 slug: shimanami-kaido-cycling-itinerary
 description: A 1-2 day Shimanami Kaido cycling plan from JNTO: getting to Onomichi, riding time, the islands, Kosanji, Oyamazumi-jinja, the bridge and the way back.
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-03
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hiroshima_hotels
 image_queries: Shimanami Kaido cycling | Onomichi Senkoji | Kurushima Kaikyo Bridge
@@ -67,6 +67,14 @@ In Imabari, JNTO says that {{fact:smn_imabari}}. And on the temples nearby, {{fa
 
 You do not have to ride back. JNTO says that {{fact:smn_return}}.
 
+### Or return by boat, with your bike
+
+JNTO gives the highway bus. The Imabari District Sightseeing Association, the local tourism body, publishes a Japanese-language route map of the ferries and boats between the islands, with a note on whether each takes bicycles. (The translations here are ours.) It says that {{fact:os_page}}.
+
+The notes differ by route, and that is the part to read before you plan. On the boats around Onomichi, {{fact:os_onomichi_setoda}}. Between the islands, {{fact:os_islands}}. For the Mihara side, {{fact:os_mihara}} On the Imabari fast boat, {{fact:os_imabari_innoshima}} And one section is closed to bikes: {{fact:os_uoshima}} The ferry to Mukaishima, the island opposite Onomichi, is handled elsewhere: {{fact:os_onomichi_strait}}
+
+Our view: a boat is a good way to shorten the ride or to avoid a long bridge in strong wind. Check the operator's page for sailing times, and confirm on the day that your bicycle is accepted, because the association's own note says some sailings cannot take bikes.
+
 {{warn|Wind and heat matter on a long bridge ride. Carry water and sun protection, and check the weather before you set out. If the wind is strong, stop at a nearby island instead of crossing a long bridge.}}
 
 ## How to adapt the plan
@@ -87,7 +95,13 @@ If you want a guided ride or an activity, you can compare options on {{aff:trip_
 
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
+Last reviewed on 3 December 2026 against the JNTO pages and the Imabari District Sightseeing Association page (in Japanese) cited in this guide.
+
 ## FAQ
+
+### Can I take my bicycle on a ferry between the Shimanami islands?
+
+On most routes listed by the Imabari District Sightseeing Association, yes. Some boats take only folding bicycles in a carry bag, some sailings cannot take bikes, and one section between Yuge and Habu cannot. Confirm with the operator on the day.
 
 ### How long is the Shimanami Kaido?
 

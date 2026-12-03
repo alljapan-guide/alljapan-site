@@ -517,3 +517,5 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-03 odakyu-global.com 追加
 - ご指定の https://odakyu-global.com/（www なし）を許可リストに追加。小田急の英語公式サイト（荷物サービス、フリーパス一覧、駅構内の保管 等）が取得可能に。
 - hakone-trip-from-tokyo（箱根のフリーパス一覧、新宿西・南/小田原/箱根湯本の荷物預かり、箱根湯本から旅館への当日配送、サイズ区分、運べない物）、kamakura-day-trip-from-tokyo（江ノ島・鎌倉の切符一覧）、japan-luggage-forwarding（鉄道会社自前の荷物サービス：JNTOの翌日着との違い）。新規fact 10件（ob_*, op_*）。金額は載せていない。#213（209893c）の結果は次回確認。
+- 2026-12-03 oideya.gr.jp 追加：ご指定の今治地方観光協会（おいでや！いまばり）の航路マップ（日本語）を出典化。shimanami-kaido-cycling-itinerary に、島間の船・フェリーの自転車積載可否（折りたたみ・輪行袋のみの航路、積載不可の便・区間）を追加。新規fact 7件（os_*）。config/site.json の official_domains に oideya.gr.jp を追加。
+- 2026-12-03 www.data.jma.go.jp 追加：気象庁の多言語ページの辞書JSON（/multi/data/dictionary/en.json）に震度階級の解説、津波警報・注意報の行動、噴火警戒レベル、台風の風雨の影響の文がある。次に earthquake-and-typhoon-safety-for-visitors-in-japan に反映予定。
