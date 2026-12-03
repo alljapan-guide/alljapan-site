@@ -39885,5 +39885,200 @@
    "japan-opening-hours-and-holidays"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_cards",
+  "text": "Kyoto City Tourism Association says credit cards are rarely accepted at Japanese hospitals and pharmacies",
+  "claim": "Kyoto: cards at hospitals",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "Credit cards are rarely accepted at Japanese hospitals and pharmacies"
+  ],
+  "topics": [
+   "is-credit-card-travel-insurance-enough-for-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_insurer",
+  "text": "the association advises that if you are insured for medical care you obtain from your insurer a list of acceptable overseas hospitals, and that in many cases your hospital bills will be covered by the insurance",
+  "claim": "Kyoto: insurer hospital list",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "obtain a list of acceptable overseas hospitals from your insurer",
+   "In many cases, your hospital bills will be covered by the insurance"
+  ],
+  "topics": [
+   "is-credit-card-travel-insurance-enough-for-japan"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_pharmacy",
+  "text": "medical supplies can be bought at the many local pharmacies, and Kyoto has hospitals ranging from small clinics to large institutions",
+  "claim": "Kyoto: pharmacies and hospitals",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "medical supplies may be purchased at one of the many local pharmacies",
+   "ranging from small clinics to large institutions"
+  ],
+  "topics": [
+   "japan-travel-insurance"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_langs",
+  "text": "a list of hospitals with English-speaking doctors or volunteer interpreters is available from the Kyoto City International Foundation, and JNTO has a search tool for multilingual hospitals",
+  "claim": "Kyoto: multilingual hospitals",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "hospitals with English-speaking doctors or volunteer interpreters",
+   "Kyoto City International Foundation",
+   "user-friendly search tool for finding multilingual hospitals"
+  ],
+  "topics": [
+   "japan-travel-insurance"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_symptoms",
+  "text": "the association links a sheet for pointing to symptoms in English, Chinese, Korean, Spanish and Portuguese, and an accreditation system for medical institutions that accept international patients",
+  "claim": "Kyoto: symptom sheet",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "Sheet for pointing to symptoms",
+   "Accreditation system for medical institutions accepting international patients"
+  ],
+  "topics": [
+   "japan-travel-insurance"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_119",
+  "text": "119 is the direct-dial number for non-criminal emergencies including medical emergencies, and calls are free from public and mobile phones",
+  "claim": "Kyoto: 119",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "119 is the direct-dial free phone number for non-criminal emergencies",
+   "The call is free of charge from public and mobile phones"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_119_interp",
+  "text": "Kyoto City offers simultaneous telephone interpretation in English, Chinese, Korean, Spanish and Portuguese for foreign visitors who call 119, and if you do not speak Japanese you should tell the operator either fire or emergency",
+  "claim": "Kyoto: 119 interpretation",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "simultaneous telephone interpretation service in five languages (English, Chinese, Korean, Spanish and Portuguese)",
+   "tell the operator either"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_koban",
+  "text": "koban are manned police boxes in almost every neighbourhood, usually marked with English signs and red lights, those near tourist destinations are likely staffed by English-speaking officers, a telephone interpreting service is used otherwise, and not all are staffed 24 hours",
+  "claim": "Kyoto: koban",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "Koban are the manned police boxes located in almost every Japanese neighborhood",
+   "likely to be staffed by English-speaking officers",
+   "telephone interpreting service",
+   "Not all Koban are staffed 24-hours a day"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_heat_alert",
+  "text": "heatstroke alerts are issued by the Ministry of the Environment and JMA when the heat index (WBGT) is forecast to reach 33 or higher, at 5:00 p.m. the day before and 5:00 a.m. on the day",
+  "claim": "Kyoto: heatstroke alert",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "If the heat index (WBGT) is forecast to be 33 or higher",
+   "issued at 5:00 p.m. on the day before and at 5:00 a.m. on the day"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_heat_special",
+  "text": "a special heatstroke alert is issued when the WBGT is forecast to reach 35 or higher, at 2 p.m. the day before, and Kyoto then opens cooling shelters across the city",
+  "claim": "Kyoto: special heatstroke alert",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "If the heat index (WBGT) in the prefecture is forecast to reach 35 or higher",
+   "Kyoto opens cooling shelters throughout the city"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_water",
+  "text": "tap water in Japan is safe to drink, and Kyoto City has over 800 free water supply stations where you can refill your own bottle",
+  "claim": "Kyoto: free water",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "Tap water in Japan is freely accessible and safe to drink",
+   "over 800 taps and water dispensers"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_battery",
+  "text": "mobile batteries and other lithium-ion batteries can overheat and cause fires if damaged or handled improperly, so travellers should use them properly",
+  "claim": "Kyoto: lithium-ion batteries",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Emergency",
+  "source_url": "https://kyoto.travel/en/safety-info/emergency/",
+  "must_contain": [
+   "Lithium-ion batteries used in these products can overheat and cause fires if they are damaged or handled improperly"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ky_bear",
+  "text": "Asiatic black bears have been spotted around the mountainous areas of Kyoto, and visitors going into or near mountains should take precautions",
+  "claim": "Kyoto: bear safety",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Safety Information",
+  "source_url": "https://kyoto.travel/en/safety-info",
+  "must_contain": [
+   "Asiatic black bears have been spotted around the mountainous areas of Kyoto"
+  ],
+  "topics": [
+   "japan-emergency-numbers-for-tourists"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]

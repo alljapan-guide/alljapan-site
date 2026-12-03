@@ -3,7 +3,7 @@ title: Is Credit Card Travel Insurance Enough for Japan? What to Check
 slug: is-credit-card-travel-insurance-enough-for-japan
 description: Is credit card cover or home health insurance enough for Japan? What JNTO says to check: cashless treatment, activities, chronic conditions, third parties.
 date: 2026-11-11
-updated: 2026-11-14
+updated: 2026-12-04
 cluster: planning
 affiliates: insurance | trip_insurance | trip_esim
 image_queries: credit cards Visa Mastercard | Akihabara electronics shopping district Tokyo
@@ -48,6 +48,12 @@ Our view: do not read your card terms hunting for the word "insurance". Read the
 | What does the cover include? | The trip elements you expect, noting that {{fact:ins_transport}} | You assumed something was included without checking |
 
 {{tip|Write the answers down in one place, for example a note on your phone, with the policy number and the emergency number. If you are treated in a hurry, you will not want to search your email for them.}}
+
+## A local view: cards at the clinic
+
+The Kyoto City Tourism Association, which publishes safety advice for visitors, makes two points that bear on this question. First, on paying for treatment, it says that {{fact:ky_cards}}. Second, on what to do before you go, it says that {{fact:ky_insurer}}.
+
+JNTO treats the card as something to verify. Kyoto's advice adds a practical step: before you travel, ask your insurer or card provider for its list of accepted hospitals, and keep cash for the clinic or pharmacy in case the card is not taken. Our view: the first thing to put to your card issuer is not "am I covered?" but "how do I claim, and what do I pay on the day?".
 
 ## What is at stake
 
@@ -101,7 +107,7 @@ Our view: the same card can be enough for one trip and not for another. This tab
 | You would struggle to pay a large bill upfront | Treatment is cashless | You would have to pay first and claim later |
 | Long trip with several countries | Each leg is covered | Some legs or transport are not covered |
 
-Last reviewed on 14 November 2026 against the JNTO page cited in this guide.
+Last reviewed on 4 December 2026 against the JNTO page and the Kyoto City Tourism Association page cited in this guide.
 
 ## Common mistakes
 
@@ -118,6 +124,10 @@ Our view: if you are still deciding, read our [main travel insurance guide](japa
 {{pick|Before you rely on a card, confirm in writing that it pays for medical treatment in Japan, whether treatment is cashless, and what it excludes. If any answer is unclear, compare a separate policy. This is our view, built on the JNTO checklist.}}
 
 ## FAQ
+
+### Can I pay for hospital treatment in Japan with a credit card?
+
+The Kyoto City Tourism Association says credit cards are rarely accepted at Japanese hospitals and pharmacies, so keep cash and ask your insurer for its list of accepted hospitals before you travel.
 
 ### Is travel insurance mandatory for Japan?
 

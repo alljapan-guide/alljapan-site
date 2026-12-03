@@ -3,7 +3,7 @@ title: Do You Need Travel Insurance for Japan? Is It Mandatory?
 slug: japan-travel-insurance
 description: Is travel insurance mandatory for Japan? What JNTO says visitors should do: why it is recommended, what to check in a policy, emergency numbers and the hotline.
 date: 2026-10-23
-updated: 2026-11-21
+updated: 2026-12-04
 cluster: planning
 affiliates: insurance | trip_insurance
 image_queries: Japan hospital building sign | Tokyo ambulance | Japan police box koban | Matsumoto Kiyoshi drugstore
@@ -84,6 +84,14 @@ Narita Airport's own clinic page gives the details a policy page cannot. It says
 
 Our view: the page gives the all-year hours for the Terminal 1 clinic and the weekend-style days for Terminal 2, so check which terminal you are in before you plan around it. It puts the insurance, cashless and language details only under the Terminal 2 clinic, so if you plan to use the Terminal 1 clinic, ask by phone when you book whether the same applies. If you may need paperwork for a later claim, ask your insurer before you travel which documents it wants. For an emergency, skip the clinic and use the numbers in the next section.
 
+## What a local tourism association adds
+
+The Kyoto City Tourism Association's safety page gives practical steps that JNTO's overview does not. On paying, it says that {{fact:ky_cards}}. On the insurer, {{fact:ky_insurer}}. On supplies, {{fact:ky_pharmacy}}.
+
+For finding a doctor, {{fact:ky_langs}}. And for the language barrier, {{fact:ky_symptoms}}.
+
+Our view: this is the checklist we would add to JNTO's: get your insurer's hospital list, save the multilingual hospital search on your phone, and print or save the symptom sheet in your language before you go.
+
 ## The Japan Visitor Hotline
 
 The hotline is not insurance, but it is worth saving. JNTO says {{fact:hotline_hours}}. It also says {{fact:hotline_langs}}, and lists {{fact:hotline_number}} as the number. The page describes it as a place to call for tourist information or assistance in an accident or emergency.
@@ -103,7 +111,7 @@ Our view: this table is our own editorial shortcut, built on the JNTO points abo
 | You forgot to buy before departure | Sign up online after you arrive, then save the insurer's number | JNTO says you can sign up once you arrive |
 | You are unsure about all of it | Buy a basic travel policy and keep receipts | JNTO strongly recommends cover for all travelers |
 
-Last reviewed on 21 November 2026 against the JNTO, Tokyo Convention and Visitors Bureau and Narita Airport pages cited in this guide.
+Last reviewed on 4 December 2026 against the JNTO, Kyoto City Tourism Association, Tokyo Convention and Visitors Bureau and Narita Airport pages cited in this guide.
 
 ## Our recommendation
 
@@ -134,6 +142,10 @@ If you are worried about earthquakes or typhoons, our [earthquake and typhoon sa
 ### Is travel insurance mandatory for Japan?
 
 JNTO's page says it is strongly recommended for all travelers. It does not describe it as an entry requirement.
+
+### How do I find a doctor who speaks English?
+
+The Kyoto City Tourism Association points to the Kyoto City International Foundation's list of hospitals with English-speaking doctors or volunteer interpreters, and JNTO has a search tool for multilingual hospitals. It also links a sheet for pointing to symptoms in five languages.
 
 ### Can I buy travel insurance after I arrive in Japan?
 

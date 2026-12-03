@@ -3,7 +3,7 @@ title: Japan Emergency Numbers for Tourists: 110, 119 and Help in English
 slug: japan-emergency-numbers-for-tourists
 description: Japan emergency numbers for tourists from JNTO: 110 police, 119 ambulance and fire, the Tokyo English helpline, the Japan Visitor Hotline, TELL and the TIC.
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-04
 cluster: planning
 affiliates: insurance | trip_insurance | trip_esim
 image_queries: Japan fire engine Tokyo | Japan police car patrol
@@ -56,6 +56,14 @@ For language, JNTO says that {{fact:ins_language}}. And that {{fact:ins_amda}}.
 
 Our [guide to getting medical help](what-to-do-if-you-get-sick-in-japan.html) explains the steps in more detail.
 
+## What a city tourism association adds: 119, koban and heat
+
+The Kyoto City Tourism Association explains how the numbers work in practice. On the ambulance, it says that {{fact:ky_119}}. In Kyoto, {{fact:ky_119_interp}}. Other cities may differ, so ask your hotel which language services their local fire department offers.
+
+On the police, the association describes the neighbourhood box: {{fact:ky_koban}}.
+
+Two other safety points appear on the same page. In summer, {{fact:ky_heat_alert}}. At the highest level, {{fact:ky_heat_special}} For water, {{fact:ky_water}} In the mountains, {{fact:ky_bear}} And for your phone, {{fact:ky_battery}}
+
 ## Mental health support
 
 JNTO lists a service in English. It says that {{fact:emn_tell}}.
@@ -93,7 +101,13 @@ For a phone that works for calls and maps, see our [eSIM guide](japan-esim-vs-po
 
 If you are worried about earthquakes or typhoons, our [earthquake and typhoon safety guide](earthquake-and-typhoon-safety-for-visitors-in-japan.html) summarises what JNTO advises and how to plan around a storm.
 
+Last reviewed on 4 December 2026 against the JNTO and Kyoto City Tourism Association pages cited in this guide.
+
 ## FAQ
+
+### Is the ambulance call free in Japan?
+
+The Kyoto City Tourism Association says 119 is a free direct-dial number for fires and medical emergencies, free from public and mobile phones. In Kyoto, a telephone interpretation service in English, Chinese, Korean, Spanish and Portuguese is available when you call.
 
 ### What is the emergency number in Japan?
 
