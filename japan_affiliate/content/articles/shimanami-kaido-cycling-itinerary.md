@@ -55,6 +55,27 @@ Then the temple island. On Kosanji, {{fact:smn_kosanji}}. And for riders, {{fact
 For the largest island, JNTO says that {{fact:smn_omishima}}. Next, {{fact:smn_hakata}}.
 
 
+## Bridge by bridge: a second view from the route operator
+
+JNTO describes the highlights. The English map pamphlet published by Shimanami Japan, the local route organisation, lists each bridge with its length, which helps you plan how long each crossing takes. Working from Onomichi to Imabari:
+
+| Bridge | What the pamphlet says |
+|---|---|
+| Innoshima Bridge | {{fact:sc_innoshima_br}} |
+| Ikuchijima Bridge | {{fact:sc_ikuchi_br}} |
+| Tatara Bridge | {{fact:sc_tatara}} |
+| Omishima Bridge | {{fact:sc_omishima_br}} |
+| Hakata-Oshima Bridge | {{fact:sc_hakata_br}} |
+| Kurushima Kaikyo Bridge | {{fact:sc_kurushima_br}} |
+
+The lengths line up with JNTO's description of the Kurushima Kaikyo Bridge as a triple suspension bridge, and add the other bridges that JNTO's pages mention only in passing.
+
+**Steep detours.** The pamphlet flags two climbs. It says that {{fact:sc_steep}}. On Innoshima, {{fact:sc_shirataki}} Our view: these are optional, and a riders' day goes better if you choose one steep detour rather than all of them.
+
+**Stops worth the time.** On Omishima, {{fact:sc_oyamazumi}} On Innoshima, {{fact:sc_innoshima_food}} And for a short hike on a small island, {{fact:sc_ikina}}
+
+**The two ends.** At the start, {{fact:sc_onomichi}} For a view before you go, {{fact:sc_senkoji}} At the finish, {{fact:sc_imabari_stn}}
+
 ## The finish: the bridge and Imabari
 
 JNTO ends the route with a landmark. It says that {{fact:smn_kurushima}}. For a stop before the end, {{fact:smn_rose}}.
@@ -95,9 +116,13 @@ If you want a guided ride or an activity, you can compare options on {{aff:trip_
 
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
-Last reviewed on 3 December 2026 against the JNTO pages and the Imabari District Sightseeing Association page (in Japanese) cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO pages, the Shimanami Japan map pamphlet and the Imabari District Sightseeing Association page (in Japanese) cited in this guide.
 
 ## FAQ
+
+### Which is the longest bridge on the Shimanami Kaido?
+
+The Shimanami Japan map pamphlet lists the Kurushima Kaikyo Bridge at 4105 m, the longest of the route's bridges. The shortest is the Omishima Bridge at 328 m, which is also the only arched bridge on the route.
 
 ### Can I take my bicycle on a ferry between the Shimanami islands?
 

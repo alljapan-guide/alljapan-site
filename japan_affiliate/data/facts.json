@@ -39556,5 +39556,218 @@
    "earthquake-and-typhoon-safety-for-visitors-in-japan"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_innoshima_br",
+  "text": "the Innoshima Bridge is listed as 1270 m long, and cycling along the specially constructed passage below it is described as a unique experience",
+  "claim": "Go Shimanami Map: Innoshima Bridge",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Innoshima Bridge (1270m)",
+   "specially construscted passage below the 1270m Innoshima Bridge"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_ikuchi_br",
+  "text": "the Ikuchijima Bridge is listed as 790 m long and offers unobstructed views of the channel between Innoshima and Ikuchijima",
+  "claim": "Go Shimanami Map: Ikuchijima Bridge",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Ikuchijima Bridge (790m)",
+   "unobstructed views of the channel between Innoshima and Ikuchijima"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_tatara",
+  "text": "the Tatara Bridge is a 1480 m cable-stayed bridge with towers 220 m high and is described as one of the most impressive bridges on the route",
+  "claim": "Go Shimanami Map: Tatara Bridge",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Tatara Bridge (1480m)",
+   "cable stayed bridge with 220m high towers"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_omishima_br",
+  "text": "at 328 m the Omishima Bridge is the shortest bridge on the route but the only arched one, and described as the longest of its kind in Japan",
+  "claim": "Go Shimanami Map: Omishima Bridge",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Omishima Bridge (328m)",
+   "shortest of Shimanami",
+   "only arched bridge on the route, and the longest in Japan"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_hakata_br",
+  "text": "the Hakata-Oshima Bridge is listed as 1165 m long, a suspension bridge with nice views from the Oshima side",
+  "claim": "Go Shimanami Map: Hakata-Oshima Bridge",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Hakata-Oshima Bridge (1165m)",
+   "1165m suspension bridge"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_kurushima_br",
+  "text": "the Kurushima Kaikyo Bridge is listed as 4105 m, a 4 km triple suspension bridge whose views make it a destination in itself",
+  "claim": "Go Shimanami Map: Kurushima Kaikyo Bridge",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Kurushima Kaikyo Bridge (4105m)",
+   "4km long triple suspension bridge"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_imabari_stn",
+  "text": "Imabari Station is about 6 km from the Kurushima Straits Bridge, trains from Okayama and Matsuyama connect there, and hotels, bicycle rental and buses to Onomichi are nearby",
+  "claim": "Go Shimanami Map: Imabari Station",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Imabari Station is about 6km from the Kurushima Straits Bridge",
+   "Trains from Okayama and Matsuyama connect here",
+   "buses to Onomichi are nearby"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_steep",
+  "text": "two detours are flagged as steep: the 3 km climb to the Kirosan lookout on Oshima and a 2 km detour to Hirakiyama on Hakatajima for views of the Tatara Bridge",
+  "claim": "Go Shimanami Map: steep detours",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "A steep 3km climb to the top of Mt Kiro",
+   "A steep 2km detour takes you to amazing views of the Tatara Bridge"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_shirataki",
+  "text": "the Shiratakiyama viewpoint on Innoshima overlooks around 700 stone Buddhas at the top of a very steep road",
+  "claim": "Go Shimanami Map: Shiratakiyama",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "around 700 stone Buddhas",
+   "VERY steep road"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_oyamazumi",
+  "text": "Oyamazumi Shrine on Omishima has been an important place of worship since ancient times and holds Japan's largest collection of armor and weaponry of its most famous samurai warriors",
+  "claim": "Go Shimanami Map: Oyamazumi Shrine",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "OYAMAZUMI SHRINE",
+   "largest collection of the armor and weaponry"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_ikina",
+  "text": "on Ikina Island a 30-minute hiking trail leads to the top of Mt Tateishi, and Sanshuen is the start of a 9 km loop around the island",
+  "claim": "Go Shimanami Map: Ikina Island",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "30 minute hiking trail to the top of Mt Tateishi",
+   "picturesque 9km loop of Ikina Island"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_innoshima_food",
+  "text": "Innoshima is the birthplace of hassaku citrus and has its own version of okonomiyaki called in-oko, served with extra-filling udon noodles",
+  "claim": "Go Shimanami Map: Innoshima food",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Innoshima is the birthplace of hassaku citrus",
+   "In-oko is Innoshima"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_onomichi",
+  "text": "Onomichi U2 is a repurposed waterfront warehouse with a hotel, bike shop, store, bakery, restaurant and cafe, and Onomichi Station has an information center, cafes, shops and a hostel",
+  "claim": "Go Shimanami Map: Onomichi",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Onomichi U2",
+   "repurposed waterfront warehouse houses a hotel, bike shop",
+   "Infomation center, cafes, shops and a stylish hostel"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "sc_senkoji",
+  "text": "at Onomichi you can take the ropeway or walk up through narrow pathways to Senkoji Temple and Park for views over the port and islands",
+  "claim": "Go Shimanami Map: Senkoji",
+  "source_name": "Shimanami Japan: Go Shimanami Map (English pamphlet page)",
+  "source_url": "https://shimanami-cycle.or.jp/en-pamph/",
+  "must_contain": [
+   "Take the Onomichi Ropeway cable car or walk up",
+   "panoramic views over the port and islands"
+  ],
+  "topics": [
+   "shimanami-kaido-cycling-itinerary"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]
