@@ -3,7 +3,7 @@ title: Luggage Forwarding in Japan: How Takkyubin Works
 slug: japan-luggage-forwarding
 description: How to send luggage between airports, hotels and cities in Japan: Hands-Free Travel, the limits, what you cannot send and how to book, from official sources.
 date: 2026-10-22
-updated: 2026-12-01
+updated: 2026-12-03
 cluster: planning
 affiliates: klook
 image_queries: Haneda Airport arrivals lobby | Japan train station coin lockers | Yamato Transport truck | FamilyMart Japan convenience store
@@ -86,6 +86,14 @@ Away from the airports and big cities, forwarding works differently. The Tanabe 
 
 Our view: the daily shuttle is for trips where you walk from lodging to lodging and the bags must meet you that evening. Next-day shipping is for moves where you can do without the bag for a day. JNTO's airport and hotel services are the second kind, so the two sources describe a spectrum rather than a contradiction.
 
+## A railway's own counters: Odakyu in Shinjuku and Hakone
+
+Rail companies run their own services, and the Odakyu Railway's English site shows how they compare with the national system. For short storage, it says that {{fact:ob_storage}}. On size, {{fact:ob_size}} {{fact:ob_locs}}.
+
+For delivery, Odakyu limits its Hakone service to the station and affiliated hotels. {{fact:ob_delivery}} And on timing, {{fact:ob_steps}} For sizes, {{fact:ob_sizes}} And on what it does not carry, {{fact:ob_banned}}
+
+The difference from JNTO's description is timing. JNTO says luggage generally arrives a day later, while Odakyu's Hakone service delivers the same day, because the station and the hotels are inside one small area. Our view: use the operator's own service for a short local hop, and the national courier system for long distances.
+
 ## If you only need to store a bag
 
 Not every day needs delivery. For simple storage, the tourism organisation notes that {{fact:hf_lockers}}. Our view: for a day trip with a changing-station stop, a locker is faster than forwarding; for a longer move, forwarding is better.
@@ -120,7 +128,7 @@ Forwarding makes the most sense on a multi-city route. Our [IC card guide](japan
 
 For how the new tax-free refund method works at departure, see our [tax-free shopping guide](tax-free-shopping-in-japan-refund-method.html).
 
-Last reviewed on 1 December 2026 against the JNTO, Narita International Airport and Tanabe City Kumano Tourism Bureau pages cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO, Narita International Airport, Odakyu Railway and Tanabe City Kumano Tourism Bureau pages cited in this guide.
 
 ## FAQ
 

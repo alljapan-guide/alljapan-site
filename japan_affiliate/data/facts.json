@@ -39068,5 +39068,163 @@
    "autumn-foliage-spots-in-japan-guide"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_storage",
+  "text": "Odakyu Sightseeing Service Centers temporarily store baggage including suitcases and souvenirs on the day, so you can sightsee hands-free",
+  "claim": "Odakyu: baggage storage",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "temporarily store your baggage, including suitcases and souvenirs on the day"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_size",
+  "text": "Odakyu storage accepts baggage with a total of height, width and length up to 160 cm and weight up to 25 kg",
+  "claim": "Odakyu: storage size",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "The total of height width and length up to 160 cm, weight up to 25 kg"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_locs",
+  "text": "Odakyu baggage storage is available at the Shinjuku West, Shinjuku South, Odawara and Hakone-Yumoto locations, for a maximum of 3 days",
+  "claim": "Odakyu: storage locations",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "Shinjuku West",
+   "Shinjuku South",
+   "Odawara",
+   "Hakone-Yumoto",
+   "The maximum duration of storage 3 days"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_delivery",
+  "text": "the Hakone Baggage Delivery Service at Hakone-Yumoto Station delivers your luggage to your accommodation, and back to the station at checkout, but is limited to hotels affiliated with Odakyu",
+  "claim": "Odakyu: Hakone delivery",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "The Hakone Baggage Delivery Service in Hakone-Yumoto station provides baggage delivery service to your place of accommodation",
+   "limited to hotel facilities affiliated with our company"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_steps",
+  "text": "for the Hakone delivery you drop luggage at the Hakone-Yumoto Station counter by noon, it is delivered to your hotel the same day, and after checkout you pick it up at the station in the afternoon",
+  "claim": "Odakyu: Hakone delivery steps",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "Leave your luggage at the Hakone-Yumoto Station counter by 12:00 p.m.",
+   "delivered directly to your hotel the same day",
+   "pick up your luggage at the station between 1:30 p.m. and 6:30 p.m."
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_online",
+  "text": "the station counter can get crowded at peak hours, and Odakyu suggests reserving the Hakone delivery online to avoid the wait",
+  "claim": "Odakyu: online reservation",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "The station counter can get crowded, especially during peak hours",
+   "Online reservations help you avoid the wait"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_sizes",
+  "text": "the Hakone delivery has two size classes, regular up to a 140 cm total and 15 kg, and large up to a 200 cm total and 30 kg",
+  "claim": "Odakyu: delivery sizes",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "Regular size L×H×W total 140 cm, 15 kg or less",
+   "Large size L×H×W total 200 cm, 30 kg or less"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "ob_banned",
+  "text": "Odakyu will not carry items over 2 m or 30 kg, valuables, umbrellas, strollers, glass, cans and plastic bottles, precision equipment such as PCs, breakables, hazardous items, animals, perishables, or multiple items packed together in boxes or large bags",
+  "claim": "Odakyu: items not accepted",
+  "source_name": "Odakyu Railway (English site): Baggage Service",
+  "source_url": "https://odakyu-global.com/services/baggage-service/",
+  "must_contain": [
+   "Items with a L×H×W over 2 m, or over 30 kg",
+   "Valuable items, umbrellas, strollers, glass bottles, cans, plastic bottles",
+   "Multiple items that have been packed together using boxes or large bags"
+  ],
+  "topics": [
+   "japan-luggage-forwarding"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "op_hakone",
+  "text": "Odakyu lists several Hakone-area tickets: the Hakone Freepass, the Hakone Kamakura Pass, the Fuji Hakone Pass, the Hakone Freepass Hako Ticket Plus, and a Limousine and Hakone Freepass",
+  "claim": "Odakyu: Hakone passes",
+  "source_name": "Odakyu Railway (English site): Passes",
+  "source_url": "https://odakyu-global.com/passes/",
+  "must_contain": [
+   "Hakone Freepass",
+   "Hakone Kamakura Pass",
+   "Fuji Hakone Pass",
+   "Limousine and Hakone Freepass"
+  ],
+  "topics": [
+   "hakone-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "op_enoshima",
+  "text": "for Enoshima and Kamakura Odakyu lists the Enoshima-Kamakura Freepass, the Enoshima Sky View Ticket, the ENODEN 1-day pass Noriorikun, an Enoshima Aquarium ticket with the Odakyu Line, and an Enoden bus 1-day pass",
+  "claim": "Odakyu: Enoshima Kamakura tickets",
+  "source_name": "Odakyu Railway (English site): Passes",
+  "source_url": "https://odakyu-global.com/passes/",
+  "must_contain": [
+   "Enoshima-Kamakura Freepass",
+   "Enoshima Sky View Ticket",
+   "ENODEN 1-DAY PASS TICKET",
+   "Enoshima Aquarium Ticket and Odakyu Line",
+   "Enoden bus 1-day pass ticket"
+  ],
+  "topics": [
+   "kamakura-day-trip-from-tokyo"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]

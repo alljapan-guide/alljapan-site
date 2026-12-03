@@ -3,7 +3,7 @@ title: Hakone Trip from Tokyo: A 2-Day Plan for Onsen, Art and Fuji
 slug: hakone-trip-from-tokyo
 description: How to visit Hakone from Tokyo using JNTO: trains and the Hakone Free Pass, Yunessun, the Open-Air Museum, Owakudani, the lake cruise and a 2-day plan.
 date: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-03
 cluster: itineraries
 affiliates: trip_hotels | trip_things | klook | viator
 image_queries: Lake Ashinoko Hakone pirate ship | Hakone Open-Air Museum | Owakudani Hakone | Hakone Tozan Railway
@@ -45,7 +45,19 @@ Our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) covers what e
 
 JNTO explains the pass: {{fact:hkn_freepass}}. It adds a scenic ride that the pass covers: {{fact:hkn_tozan}}.
 
+Odakyu's English site lists more than one Hakone ticket, and the choice matters before you book. It says that {{fact:op_hakone}}. Our view: read the coverage of each on Odakyu's page and match it to your route, instead of assuming the best-known pass fits every itinerary.
+
 {{tip|Decide your route before you buy the pass. JNTO says it covers Odakyu-operated trains, buses, ropeways and boats, so check which stops on your list it includes.}}
+
+## Sending your bags ahead in Hakone
+
+If you stay overnight, the railway runs its own luggage services, which JNTO does not describe. For short storage, it says that {{fact:ob_storage}}. {{fact:ob_locs}}. On size, {{fact:ob_size}}.
+
+For the hotel transfer, Odakyu says that {{fact:ob_delivery}}. On timing, {{fact:ob_steps}}. And to save time, {{fact:ob_online}}
+
+Check what can go in the delivery: {{fact:ob_sizes}}. It will not accept some items. {{fact:ob_banned}}
+
+Our view: the Hakone delivery is the better fit for a one-night stay with a big suitcase, because you are free to ride the mountain trains and buses the same afternoon. Confirm that your hotel is on Odakyu's list of affiliated hotels first.
 
 ## Day 1: Odawara, art and hot springs
 
@@ -87,7 +99,7 @@ JNTO notes that {{fact:hkn_fuji}}. Our [day trips guide](best-day-trips-from-tok
 
 {{photo:4|A Hakone Tozan Railway train in the mountains}}
 
-Last reviewed on 30 November 2026 against the JNTO pages and the Odakyu Electric Railway page cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO pages and the Odakyu Railway pages (including its English global site) cited in this guide.
 
 ## Where to stay and what to book
 
@@ -106,6 +118,10 @@ For the whole Tokyo area at a glance, including travel times, day trips and two-
 For a quieter hot spring overnight with temples and local noodles, see our [Yamanashi hot springs: a 2-day trip from Tokyo](yamanashi-hot-springs-2-day-itinerary.html).
 
 ## FAQ
+
+### Can I send my luggage ahead to my Hakone hotel?
+
+Odakyu runs the Hakone Baggage Delivery Service from Hakone-Yumoto Station to hotels affiliated with it. You drop the bags at the station counter by noon and they are delivered to the hotel the same day.
 
 ### How long does it take to get from Tokyo to Hakone?
 
