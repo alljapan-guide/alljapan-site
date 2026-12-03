@@ -521,3 +521,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 2026-12-03 www.data.jma.go.jp 追加：気象庁の多言語ページの辞書JSON（/multi/data/dictionary/en.json）に震度階級の解説、津波警報・注意報の行動、噴火警戒レベル、台風の風雨の影響の文がある。次に earthquake-and-typhoon-safety-for-visitors-in-japan に反映予定。
 - 2026-12-03 続き：earthquake-and-typhoon-safety-for-visitors-in-japan に気象庁の多言語ページ（www.data.jma.go.jp の辞書JSON）の英語文を追加：津波警報・注意報の行動、噴火警戒レベル（登山者向け含む）、台風の風・雨の影響の段階、予報円の注意、警戒レベル、南海トラフ臨時情報、猛暑時の行動。FAQ1件。新規fact 15件（jm_*）。#214（6f74dc7）の結果は次回確認。
 - 2026-12-03 続き：ご指定の shimanami-cycle.or.jp/en-pamph/（しまなみジャパンの英語マップ）を許可リストと official_domains に追加し、shimanami-kaido-cycling-itinerary に橋ごとの長さ表（来島海峡大橋4105m、多々羅大橋1480m、因島大橋1270m、伯方・大島大橋1165m、生口橋790m、大三島橋328m=唯一のアーチ橋）、急な寄り道、尾道・今治の拠点情報を追加。FAQ1件。新規fact 14件（sc_*）。
+
+## 2026-12-03 Search Console の数値（オーナーのスクリーンショット）
+- 「インデックス登録済みページ数」= 7。推移：10月下旬に36→55ページまで増加、11月上旬に27→24→18、11月20日ごろから7ページで横ばい。画像の「最終更新日」は途切れて読めず、グラフは11月下旬まで。11月25日以降の強化の反映はまだ見えない。次回は、インデックス済みの7ページの一覧（「詳細」）と、最終更新日が12月に進んだ後のグラフを依頼する。
