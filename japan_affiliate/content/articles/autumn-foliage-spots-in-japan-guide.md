@@ -3,7 +3,7 @@ title: Autumn Foliage Spots in Japan: Five JNTO Picks and How to Plan
 slug: autumn-foliage-spots-in-japan-guide
 description: Five autumn foliage spots from JNTO: Goshikinuma, Showa Kinen Park, Nara Park, Kiyomizu-dera and Ritsurin Garden, plus how to choose and plan.
 date: 2026-11-12
-updated: 2026-11-30
+updated: 2026-12-03
 cluster: seasonal
 affiliates: trip_kyoto_hotels | trip_hotels | trip_things | klook
 image_queries: Goshikinuma Fukushima | Showa Kinen Park | Nara Park autumn leaves | Ritsurin Garden Takamatsu autumn
@@ -70,6 +70,14 @@ steps: How many days do you have in the region? | One spare half-day in Tokyo: S
 
 Our view: do not try to see all five in one trip. They are in four different regions, and the best plan is to pick the one that is on your route already.
 
+## If your trip includes western Japan: what the railway says
+
+The railway company JR-West, which serves most of western Japan, publishes its own autumn foliage page, and it contains a notice that two of the five JNTO spots would not mention. It says that {{fact:jk_crowd}}. That matters because JNTO's list includes Kiyomizu-dera in Kyoto, one of the busiest places in the region.
+
+JR-West's destination pages suggest places to compare. On Nara Park, which is also in JNTO's list, it says that {{fact:jk_nara}}. It points to two others. In Hiroshima, {{fact:jk_its}}. For getting there, {{fact:jk_its_access}} And in Kanazawa, {{fact:jk_kenroku}}
+
+Our view: if your dates fall in the middle of the foliage season, treat Kyoto as the most crowded option and consider adding a second area from this list. Our [Hiroshima autumn itinerary](hiroshima-autumn-2-day-itinerary.html) and [Kanazawa guide](kanazawa-things-to-do-first-time.html) cover two of them.
+
 ## If your trip includes Tokyo: what the city's bureau adds
 
 The five spots above are JNTO's picks. For Tokyo, the Tokyo Convention & Visitors Bureau, which runs GO TOKYO, gives its own timing and a few rules that change how you plan a day.
@@ -94,9 +102,13 @@ For a two-day plan built around the maples of Miyajima, see our [Hiroshima in au
 
 For beech forests and lakes in the Tohoku mountains, see our [Shirakami and Juniko itinerary](shirakami-juniko-tohoku-2-day-itinerary.html).
 
-Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+Last reviewed on 3 December 2026 against the JNTO, JR-West and GO TOKYO pages cited in this guide.
 
 ## FAQ
+
+### Is Kyoto crowded in the autumn foliage season?
+
+JR-West says that during the autumn foliage season some areas, including Kyoto City, are crowded and it may be difficult to relax and enjoy the scenery. It points to other places in western Japan with wonderful autumn colour.
 
 ### Which autumn foliage spots does JNTO recommend?
 

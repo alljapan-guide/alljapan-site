@@ -38993,5 +38993,80 @@
    "kanazawa-things-to-do-first-time"
   ],
   "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jk_crowd",
+  "text": "JR-West notes that during the autumn foliage season some areas, including Kyoto City, are crowded and it may be difficult to relax and enjoy the scenery, and it points to other places in western Japan with wonderful autumn foliage",
+  "claim": "JR-West: Kyoto crowded in autumn",
+  "source_name": "JR-West: Autumn foliage information",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/koyo/",
+  "must_contain": [
+   "some areas, including Kyoto City, are crowded",
+   "There are other places in western Japan with wonderful autumn foliage"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jk_its",
+  "text": "JR-West says a visit to Itsukushima Shrine in November is a chance to see the fall leaves of Miyajima, and Momijidani Park on the island is a good place for autumn sightseeing",
+  "claim": "JR-West: Miyajima autumn",
+  "source_name": "JR-West: Itsukushima Shrine",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-hiroshima/itsukushima-shrine/",
+  "must_contain": [
+   "A visit in November is a chance to see the beautiful fall leaves of Miyajima",
+   "Momijidani Park"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jk_its_access",
+  "text": "JR-West says that from Miyajimaguchi Station you go to the pier for an approx. 10-minute ferry ride to Miyajima Pier, and Itsukushima Shrine is an approx. 12-minute walk from the pier",
+  "claim": "JR-West: Miyajima access",
+  "source_name": "JR-West: Itsukushima Shrine",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-hiroshima/itsukushima-shrine/",
+  "must_contain": [
+   "approx. 10-minute ferry ride to Miyajima Pier",
+   "approx. 12-minute walk from the pier"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jk_nara",
+  "text": "JR-West says Nara Park has ponds and broad green meadows, the cherry trees bloom in spring and the leaves bring a riot of color in fall, and it is a 15-minute walk from Nara Station",
+  "claim": "JR-West: Nara Park autumn",
+  "source_name": "JR-West: Nara Park",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-nara/nara-park/",
+  "must_contain": [
+   "in fall, the leaves bring a riot of color",
+   "15-minute walk from Nara Station"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-12-03"
+ },
+ {
+  "id": "jk_kenroku",
+  "text": "JR-West says that in fall the leaves of Kenrokuen turn beautiful colors, and in spring there are blooming cherry trees",
+  "claim": "JR-West: Kenrokuen autumn",
+  "source_name": "JR-West: Kenrokuen Garden",
+  "source_url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-ishikawa/kenrokuen-garden/",
+  "must_contain": [
+   "in fall the leaves turn beautiful colors",
+   "Spring brings blooming cherry trees"
+  ],
+  "topics": [
+   "autumn-foliage-spots-in-japan-guide"
+  ],
+  "verified_on": "2026-12-03"
  }
 ]
