@@ -3,7 +3,7 @@ title: Japan eSIM vs Pocket WiFi: Which Should You Choose?
 slug: japan-esim-vs-pocket-wifi
 description: How to choose between an eSIM and a rented pocket WiFi router for Japan, with a simple decision path and the mistakes to avoid.
 date: 2026-10-18
-updated: 2026-11-30
+updated: 2026-12-04
 cluster: connectivity
 affiliates: esim | wifi | trip_esim
 image_queries: SIM card smartphone | Wi-Fi router device | tourist using smartphone Tokyo | Wi-Fi router
@@ -76,6 +76,14 @@ See {{aff:wifi|pocket WiFi rental options}} and compare the terms yourself, incl
 | Sharing with others | Depends on the plan; check its terms | Designed for several devices |
 | Main risk | Unsupported or locked phone | Return deadline and fees |
 
+## What free Wi-Fi looks like in a big city: Kyoto's example
+
+If you are thinking of relying on free Wi-Fi, a city tourism association's own page is a useful check. The Kyoto City Tourism Association says that {{fact:kt_wifi}}. But parts of the earlier network have gone: {{fact:kt_wifi_ended}}.
+
+Its own advice is notable. It says that {{fact:kt_wifi_sim}}. That matches the logic in this guide: free spots help for short tasks, but they are not a plan for a full day of maps and bookings.
+
+Our view: treat free Wi-Fi as a backup for a hotel lobby or a convenience store, and use an eSIM or a pocket router for the rest of the day.
+
 ## Mistakes to avoid
 
 - **Waiting until the airport to buy.** Set up the eSIM at home on reliable WiFi. If you do buy at Narita, the airport says that {{fact:nrt3_sim}}.
@@ -84,7 +92,7 @@ See {{aff:wifi|pocket WiFi rental options}} and compare the terms yourself, incl
 - **Not checking compatibility.** A locked or unsupported phone cannot use an eSIM.
 - **Ignoring the return terms of a router.** Late fees and loss charges are set by the rental company.
 
-Last reviewed on 30 November 2026 against the JNTO, Apple and Narita International Airport pages cited in this guide.
+Last reviewed on 4 December 2026 against the JNTO, Kyoto City Tourism Association, Apple and Narita International Airport pages cited in this guide.
 
 ## Staying connected is one part of the plan
 
@@ -99,6 +107,10 @@ If you choose an eSIM or SIM card, you can compare Japan data options on {{aff:t
 For what each Tokyo airport offers on arrival and the routes into the city, see [Narita and Haneda Airport to Tokyo: train, bus or taxi](narita-and-haneda-airport-to-tokyo-how-to-get-to-the-city.html).
 
 ## FAQ
+
+### Can I rely on free Wi-Fi in Kyoto?
+
+The Kyoto City Tourism Association says there are many free spots in convenience stores and public facilities, with re-authentication every 30 minutes at public facilities. It also notes that the subway, city bus stop and some public facility services have ended, and says a SIM card or rental pocket router bought at the airport gives more peace of mind.
 
 ### Is eSIM better than pocket WiFi in Japan?
 

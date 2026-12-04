@@ -3,7 +3,7 @@ title: Kyoto in One Day: A Walking Itinerary from Ginkaku-ji to Gion
 slug: kyoto-one-day-itinerary
 description: A one-day Kyoto walking itinerary from JNTO: Ginkaku-ji, the Philosopher's Path, Nanzen-ji, Heian-jingu, Okazaki, the Shirakawa canal, Gion and Shijo Street.
 date: 2026-11-04
-updated: 2026-11-23
+updated: 2026-12-04
 cluster: itineraries
 affiliates: trip_kyoto_hotels | trip_things | klook | viator | trip_train_osaka_kyoto
 image_queries: Ginkaku-ji Kyoto | Philosopher's Path Kyoto canal | Nanzen-ji Sanmon Kyoto | Heian Jingu Kyoto
@@ -23,6 +23,20 @@ steps: 8:30 Ginkaku-ji and the Philosopher's Path | 10:30 Nanzen-ji and 11:30 He
 ```
 
 Our view: the order makes sense because it runs downhill and southwards, ending in the shopping and dining district. It also starts early, which JNTO recommends.
+
+## Getting around Kyoto: what the city's tourism association says
+
+JNTO's route is a walk. Between the stops, you will probably use a bus, and the Kyoto City Tourism Association (which publishes the city's visitor advice) gives practical tips that change how the day goes. On the basics, it gives three rules: {{fact:kt_three}}. For tickets, {{fact:kt_pass}}.
+
+**Times from Kyoto Station.** The association lists them, and they help you decide what fits in a day: {{fact:kt_times}}.
+
+**Avoid the main station.** On crowds, {{fact:kt_subgate}}. The routes are {{fact:kt_routes}}
+
+**On the bus.** {{fact:kt_doors}} Since the timetable changed, {{fact:kt_bus_new}} There is also a weekday route to the main temples: {{fact:kt_kiyomizu_line}} At Kyoto Station, {{fact:kt_station_bus}}
+
+**Planning.** On route search, {{fact:kt_planner}} And on payment, {{fact:kt_cash}}
+
+Our view: for the route in this guide, the JR sub-gate stations and the city bus can save time over starting at Kyoto Station, but check the association's page for the current bus numbers and stops before you go.
 
 ## Start early
 
@@ -101,7 +115,13 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the whole region at a glance, including day trips and longer Kansai routes, see our [Kansai travel guide](kansai-travel-guide-kyoto-osaka-nara-and-beyond.html).
 
+Last reviewed on 4 December 2026 against the JNTO pages and the Kyoto City Tourism Association pages cited in this guide.
+
 ## FAQ
+
+### Should I start my Kyoto sightseeing at Kyoto Station?
+
+Not necessarily. The Kyoto City Tourism Association suggests getting off at a JR station closer to your destination, such as Nijo, Enmachi, Tofukuji or Yamashina, to avoid crowds at Kyoto Station.
 
 ### Can you see Kyoto in one day?
 

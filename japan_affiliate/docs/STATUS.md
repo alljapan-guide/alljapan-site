@@ -529,3 +529,4 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-04 定期作業（連続モード）
 - Search Console の検索語（保険・ガイド・荷物・営業時間・ICカード）に合わせ、京都市観光協会（kyoto.travel/en/safety-info/emergency/）を第4の出典として追加。is-credit-card-travel-insurance-enough-for-japan（病院・薬局ではクレジットカードがほとんど使えない、保険会社の病院リストを入手）、japan-travel-insurance（多言語病院リスト、症状を指さすシート、薬局）、japan-emergency-numbers-for-tourists（119は無料・京都の5言語通訳、交番、熱中症警戒アラートのWBGT 33/35、水飲み場、熊、リチウム電池）。FAQ各1件。新規fact 13件（ky_*）。#220（37c4959）成功を確認。
+- 2026-12-04 続き：京都市観光協会（kyoto.travel）の「Getting Around Kyoto」「Wi-Fi Access」「Currency Exchange & Taxes」を出典化。kyoto-one-day-itinerary（地下鉄・バス1日券、京都駅からの所要時間、京都駅を避けて二条・円町・東福寺・山科で降りる、バスの乗降口、2024年6月の新ダイヤ、2026年7月開始の清水寺ライン、ルート検索の注意、現金）、japan-esim-vs-pocket-wifi（京都の無料Wi-Fi、終了したサービス、SIM・ポケットWi-Fi推奨）。FAQ各1件。新規fact 14件（kt_*）。where-to-stay-in-kyoto は既に同協会の宿泊税を使っているため触らず。#222（c15a3aa）成功を確認。
