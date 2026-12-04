@@ -40294,5 +40294,174 @@
    "japan-esim-vs-pocket-wifi"
   ],
   "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_icoca",
+  "text": "nationwide interoperable transport IC cards are available at major railway and bus operators, the most common in the Kansai region is ICOCA, and they can be used on JR lines, private railways, buses and some taxis",
+  "claim": "Kyoto: ICOCA in Kansai",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "Nationwide interoperable transportation system IC cards are available at major railroad and bus operators",
+   "The most common ones in the Kansai region",
+   "They can also be used on JR lines, private railways, buses, and some cabs"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_tap",
+  "text": "with an IC card you hold it over the reader to pay, and over the ticket gate or the bus reader to get on and off, and it can also be used at some convenience stores, restaurants and vending machines",
+  "claim": "Kyoto: how to tap",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "Simply hold the card over the reader to make a payment",
+   "By holding the card over the ticket gate at the station or on the bus",
+   "some convenience stores, restaurants, and vending machines"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_mobile",
+  "text": "ICOCA also comes as ICOCA for Apple Pay and Mobile ICOCA for Android for use on smartphones, and the KANSAI ONE PASS is a card for foreign visitors",
+  "claim": "Kyoto: mobile ICOCA",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "ICOCA for Apple Pay",
+   "Mobile ICOCA for Android",
+   "KANSAI ONE PASS for foreign visitors to Japan"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_charge",
+  "text": "you can charge an IC card at ticket vending machines, payment machines, convenience stores and similar places",
+  "claim": "Kyoto: charging",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "You can charge your card at ticket vending machines, payment machines, convenience stores, etc"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_train_pay",
+  "text": "on trains you pay when you get on by buying a ticket after checking the fare table above the ticket machines, while on buses and trams you pay when you get off, by cash into the fare box or by IC card",
+  "claim": "Kyoto: train vs bus payment",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "Train type: Pay When You Get On",
+   "Pay When You Get Off by cash",
+   "IC card can easily take a bus"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_bus_change",
+  "text": "on Kyoto buses the driver does not give change for banknotes other than the smallest note, and the Yasaka bus does not accept IC cards",
+  "claim": "Kyoto: bus change and Yasaka bus",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "the bus does not make change for bills other than",
+   "The IC card is not usable by the Yasaka bus"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_nozomi",
+  "text": "the Tokaido Shinkansen Nozomi, the main train to Kyoto, cannot be ridden with the Japan Rail Pass",
+  "claim": "Kyoto: Nozomi and rail pass",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "you cannot ride the Nozomi with JAPAN RAIL PASS"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_subway",
+  "text": "Kyoto has two subway lines, the Karasuma Line and the Tozai Line, and the association says the subways are highly punctual, so use them until you are near your destination",
+  "claim": "Kyoto: subway",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "Two lines operate in Kyoto: the Karasuma Line and the Tozai Line",
+   "The subways are highly punctual"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_trains",
+  "text": "train types include limited express, express, rapid and local, and some trains do not stop at certain stations, so check the train type before boarding",
+  "claim": "Kyoto: train types",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "Limited Express, Express, Rapid, and Local trains",
+   "pay attention to the train type before boarding"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_luggage",
+  "text": "on Kyoto buses the association asks passengers with large luggage to use a baggage delivery service or leave it before boarding, and to hold luggage on the lap",
+  "claim": "Kyoto: bus luggage manners",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "If you have large luggage, please use the baggage delivery service or leave your luggage before boarding the bus",
+   "Please place your baggage on your lap"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
+ },
+ {
+  "id": "km_manners",
+  "text": "manners listed include lining up to board, refraining from loud conversations or phone calls, offering priority seats, not putting luggage on the braille blocks, not walking while using a smartphone and not using selfie sticks on platforms",
+  "claim": "Kyoto: general manners",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Basic knowledge and manners of public transportation in Japan",
+  "source_url": "https://kyoto.travel/en/getting-around/basic-knowledge-and-manners-of-public-transportation-in-japan/",
+  "must_contain": [
+   "lining up to board at station platforms and bus stops",
+   "All buses have priority seats",
+   "Please do not put the baggage on top of the braille block",
+   "Do not walk and use a smartphone at the same time"
+  ],
+  "topics": [
+   "japan-ic-card-guide"
+  ],
+  "verified_on": "2026-12-04"
  }
 ]

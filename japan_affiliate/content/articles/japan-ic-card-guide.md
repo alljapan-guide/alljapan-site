@@ -3,7 +3,7 @@ title: Japan IC Card Guide: Suica, Pasmo & ICOCA Explained
 slug: japan-ic-card-guide
 description: Which Japan IC card (train card) to use, how to add one to your iPhone, and when a card is not enough. A practical guide for first-time visitors.
 date: 2026-10-18
-updated: 2026-11-30
+updated: 2026-12-04
 cluster: transport
 affiliates: railpass | klook | esim
 references: apple_express_mode | pasmo_tourist
@@ -77,7 +77,7 @@ Our view: this table is our own shortcut, built on the operator and Apple points
 | You want to pay in shops | Tap the card where IC payment is shown | Transit IC cards work at participating stores |
 | You take several long bullet train trips | Compare fares with a pass | An IC card pays standard fares |
 
-Last reviewed on 21 November 2026 against the PASMO, JR-West, Apple and GO TOKYO pages in the Sources box.
+Last reviewed on 4 December 2026 against the PASMO, JR-West, Apple, GO TOKYO and Kyoto City Tourism Association pages in the Sources box.
 
 ## A second source: Tokyo's tourism bureau
 
@@ -86,6 +86,16 @@ GO TOKYO explains the basics from the visitor's side. It says that {{fact:gt_ic_
 For phones, it says that {{fact:gt_ic_mobile}}. For visitors it highlights the Welcome Suica Mobile app: {{fact:gt_ic_welcome_app}}.
 
 One small extra is bus passes. GO TOKYO says that {{fact:gt_ic_toei_bus}}.
+
+## A third view: Kyoto and the Kansai side
+
+The Kyoto City Tourism Association writes for visitors in the west, and its page agrees with the Tokyo sources on the basics while changing the example card. It says that {{fact:km_icoca}}. On use, {{fact:km_tap}}.
+
+For phones, it notes that {{fact:km_mobile}}. On topping up, {{fact:km_charge}}.
+
+Buses are where Kyoto's page adds something the Tokyo pages do not. It explains that {{fact:km_train_pay}}, and warns that {{fact:km_bus_change}}. Because the Yasaka bus rule is a local exception, a card that works on most Kyoto buses is not guaranteed on every one.
+
+{{note|Our view: the three sources describe one system from three cities. If you will see both Tokyo and Kyoto, one card from either end is enough, so pick whichever is easier to buy on arrival.}}
 
 ## How to use it on day one
 
@@ -143,6 +153,10 @@ Apple lists the requirements: {{fact:apple_wallet_needs}}. Read Apple's page for
 ### Can I top up an IC card with cash?
 
 GO TOKYO says IC cards are prepaid and rechargeable and can be topped up with cash when the balance runs short. Mobile cards can be charged through the phone.
+
+### Do IC cards work on every Kyoto bus?
+
+Not every one. The Kyoto City Tourism Association says that {{fact:km_bus_change}}. Check the bus operator's notice at the stop if you are unsure.
 
 ### Is an IC card cheaper than buying single tickets?
 
