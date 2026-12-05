@@ -40463,5 +40463,133 @@
    "japan-ic-card-guide"
   ],
   "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_types",
+  "text": "Kyoto has two main types of bus, fixed route buses and sightseeing buses, and the association says sightseeing buses suit first-time visitors because they reach various sights without transfers",
+  "claim": "Kyoto bus types",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Bus",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-bus/",
+  "must_contain": [
+   "two main types of buses",
+   "especially recommended for first-time travelers to Kyoto"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_crowd",
+  "text": "buses are especially crowded in the cherry blossom season, the autumn foliage season and at commuting hours from 7:00 to 9:00 and 18:00 to 19:00",
+  "claim": "Kyoto bus crowding",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Bus",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-bus/",
+  "must_contain": [
+   "Buses tend to be especially crowded during the cherry blossom season in spring, the fall foliage season in autumn, and during commuting hours (7:00 to 9:00 and 18:00 to 19:00)"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_change",
+  "text": "at the fare box, city buses and West Japan JR buses give change for cash, while on other buses no change is given, so you should carry the exact fare or use an IC card",
+  "claim": "Kyoto bus change by operator",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Bus",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-bus/",
+  "must_contain": [
+   "City buses and West Japan JR buses: Passengers who pay in cash",
+   "Other buses: No change is given at the fare box",
+   "Please prepare the exact amount needed for the fare in advance"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_direction",
+  "text": "taking a Kyoto bus in the wrong direction means a detour, and large stops are split into several bus stop locations, so check the stop and destination before boarding",
+  "claim": "Kyoto bus direction",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Bus",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-bus/",
+  "must_contain": [
+   "should you take the bus to the wrong direction, it will be a detour",
+   "Bus stations are divided into multiple locations at major bus stations"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_200s",
+  "text": "Kyoto City buses numbered in the 200s run on the main roads",
+  "claim": "Kyoto 200s buses",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Bus",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-bus/",
+  "must_contain": [
+   "Buses numbered in the 200s circulate on the main roads"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_subway_first",
+  "text": "the association advises going to the subway station nearest the sight before taking a bus, and notes that the Karasuma Line runs north-south while the Tozai Line suits Nijo Castle, Yamashina and Daigo",
+  "claim": "Kyoto subway advice",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Subway and Train",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-subway-train/",
+  "must_contain": [
+   "Before getting on the bus, go to the nearest subway station to the tourist spot",
+   "The Karasuma Line is convenient for traveling to the north-south direction, and the Tozai Line is convenient for accessing Nijo-jo Castle, Yamashina, and Daigo direction"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_transfer",
+  "text": "the two subway lines meet at Karasuma-Oike Station, and the subway connects with JR at Kyoto Station, with Kintetsu at Kyoto Station and with Hankyu at Shijo Station",
+  "claim": "Kyoto subway transfers",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Subway and Train",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-subway-train/",
+  "must_contain": [
+   "transfer between both lines at Karasuma-Oike Station",
+   "Hankyu Railway: Shijo Station",
+   "Kintetsu Railway: Kyoto Station, Takeda Station"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
+ },
+ {
+  "id": "kyb_randen",
+  "text": "the Keifuku Railway (Randen) streetcar connects central Kyoto to Arashiyama, and the page says that because the fare is paid in advance there is no need to tap an IC card when boarding",
+  "claim": "Kyoto Randen",
+  "source_name": "Kyoto City Tourism Association (DMO KYOTO): Getting Around Kyoto by Subway and Train",
+  "source_url": "https://kyoto.travel/en/getting-around/getting-around-kyoto-by-subway-train/",
+  "must_contain": [
+   "Connects central Kyoto to Arashiyama",
+   "Since the fare is paid in advance, there is no need to tap your IC card when boarding"
+  ],
+  "topics": [
+   "kansai-3-day-itinerary-kyoto-nara-osaka",
+   "kansai-travel-guide-kyoto-osaka-nara-and-beyond"
+  ],
+  "verified_on": "2026-12-05"
  }
 ]

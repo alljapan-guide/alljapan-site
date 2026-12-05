@@ -533,3 +533,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-04 強化: japan-ic-card-guide
 - 京都市観光協会「Basic knowledge and manners of public transportation」から事実11件(km_*)を追加・検証。IC記事に「Kansai側の第3の視点」節とFAQ(京都バス)を追加。2026年春時点のクレジットタッチ記述は日付付きで古いため不採用。
+
+## 2026-12-05 強化: kansai-3-day-itinerary-kyoto-nara-osaka / kansai-travel-guide-kyoto-osaka-nara-and-beyond
+- 京都市観光協会「Getting Around Kyoto by Bus / Subway and Train」から事実8件(kyb_*)を追加・検証。3日プランに「京都での乗り方」節(バス両替の事業者差・前回のkm_bus_changeとの差を明記)とFAQ、Kansaiガイドに地下鉄・嵐電の段落を追加。運賃額は本文に書かず。
