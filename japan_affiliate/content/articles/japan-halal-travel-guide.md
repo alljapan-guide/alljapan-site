@@ -3,7 +3,7 @@ title: Halal Travel in Japan: Food, Hotels and Prayer Spaces
 slug: japan-halal-travel-guide
 description: What JNTO says about halal travel in Japan: accreditation, hotels, groceries, hidden alcohol in seasonings, prayer rooms, and halal-friendly tours.
 date: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-06
 cluster: planning
 affiliates: booking | klook
 image_queries: Tokyo Camii mosque | Tofu hiyayakko Japanese dish | Tempura donburi
@@ -37,6 +37,16 @@ JNTO adds that {{fact:h_miso}}, and that {{fact:h_gelatin}}. It also notes that 
 ### Groceries
 
 For self-catering, JNTO says that {{fact:h_groceries}}. Our view: bring snacks you trust for the first day, and look for halal groceries in the larger cities where you land.
+
+## A local example: how Kyoto organises it
+
+JNTO describes the national picture. A city can do more. Kyoto's tourism association hands part of this to the Muslim community itself: {{fact:kmu_mosque}}, and {{fact:kmu_council}}.
+
+That produces a list rather than a national label. The association says that {{fact:kmu_certified}}. This sits alongside JNTO's point that there is no central agency, not against it: the Kyoto list is one local body's standard, so read what it checks before treating it as a general guarantee. The association is open about the starting problem, saying that {{fact:kmu_barrier}}.
+
+For daily practice, it says that {{fact:kmu_prayer_spaces}}, and that {{fact:kmu_hotels}}. On direction, {{fact:kmu_qibla}}.
+
+{{tip|Our view: if Kyoto is on your route, check the association's list before you book, and message the hotel to confirm the compass and prayer mat are available for your dates.}}
 
 ## Hotels and apartments
 
@@ -83,6 +93,8 @@ For other dietary needs, see our [vegetarian and vegan guide](vegetarian-and-veg
 
 For how sharing plates, ordering and drinks work at a Japanese pub, see our [izakaya dining guide](izakaya-dining-guide-japan.html).
 
+Last reviewed on 6 December 2026 against the JNTO pages and the Kyoto City Tourism Association page cited in this guide.
+
 ## FAQ
 
 ### Is there a halal certification body in Japan?
@@ -96,6 +108,10 @@ No. JNTO says that cooking sake, mirin and soy sauce form the basis of many seas
 ### Can I find halal groceries?
 
 JNTO says halal-certified groceries are mostly frozen meat, spices and other single products, and that the average supermarket does not stock halal products.
+
+### Does Kyoto have its own halal list?
+
+Yes. The Kyoto City Tourism Association says that {{fact:kmu_certified}}. It is a local list, so JNTO's note that there is no central national agency still applies.
 
 ### Are there prayer rooms?
 

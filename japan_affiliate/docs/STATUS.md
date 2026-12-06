@@ -536,3 +536,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-05 強化: kansai-3-day-itinerary-kyoto-nara-osaka / kansai-travel-guide-kyoto-osaka-nara-and-beyond
 - 京都市観光協会「Getting Around Kyoto by Bus / Subway and Train」から事実8件(kyb_*)を追加・検証。3日プランに「京都での乗り方」節(バス両替の事業者差・前回のkm_bus_changeとの差を明記)とFAQ、Kansaiガイドに地下鉄・嵐電の段落を追加。運賃額は本文に書かず。
+
+## 2026-12-06 強化: japan-halal-travel-guide
+- 京都市観光協会「For Muslim Travelers」(kyoto.travel/en/muslim/)から事実7件(kmu_*)を追加・検証。JNTOの「全国の認証機関なし」との関係(京都は地元協会の基準の一覧)を明記した「京都の例」節とFAQを追加。Last reviewed行も新設。
