@@ -40697,5 +40697,227 @@
    "japan-halal-travel-guide"
   ],
   "verified_on": "2026-12-06"
+ },
+ {
+  "id": "ngo_districts",
+  "text": "Yudanaka and Shibu Onsen are adjacent hot spring districts in the town of Yamanouchi, with Yudanaka beside the town station and Shibu Onsen farther up the hillside",
+  "claim": "Nagano org: two districts",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Nagano's Most Popular Hot Spring Areas",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19968",
+  "must_contain": [
+   "Yudanaka and Shibu Onsen are adjacent hot spring districts in the town of Yamanouchi",
+   "Yudanaka Station, and Shibu Onsen sits farther up the hillside"
+  ],
+  "topics": [
+   "nagano-snow-monkeys-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "ngo_shibu_old",
+  "text": "Shibu Onsen is home to some of the area's oldest and most exquisite ryokan, and in the evening many overnight guests in yukata walk its cobblestone streets",
+  "claim": "Nagano org: Shibu ryokan",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Nagano's Most Popular Hot Spring Areas",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19968",
+  "must_contain": [
+   "oldest and most exquisite ryokan inns",
+   "many overnight guests in yukata robes walking down its cobblestone streets"
+  ],
+  "topics": [
+   "nagano-snow-monkeys-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "ngo_baths",
+  "text": "many of the ryokan in the two districts have their own hot springs, and there are also many public hot springs around each district",
+  "claim": "Nagano org: baths",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Nagano's Most Popular Hot Spring Areas",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19968",
+  "must_contain": [
+   "Many of the ryokan inns here have their own hot springs",
+   "there are many public hot springs around each district"
+  ],
+  "topics": [
+   "nagano-snow-monkeys-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "ngo_highlands",
+  "text": "near the monkey park are the highlands of Shiga Kogen and Mt. Kosha, for hiking in summer and skiing and snowboarding in winter",
+  "claim": "Nagano org: highlands",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Nagano's Most Popular Hot Spring Areas",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19968",
+  "must_contain": [
+   "the highlands of Shiga Kogen and Mt. Kosha",
+   "hiking in summer and skiing and snowboarding during winter"
+  ],
+  "topics": [
+   "nagano-snow-monkeys-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "ngo_korakukan",
+  "text": "the hot-spring-bathing phenomenon of the monkeys originated at the nearby Korakukan inn, which sits beside the monkey park",
+  "claim": "Nagano org: Korakukan origin",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Five Unique and Memorable Hot Springs",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id16766",
+  "must_contain": [
+   "the phenomenon originated at the nearby Korakukan inn",
+   "Korakukan is located beside the monkey park"
+  ],
+  "topics": [
+   "nagano-snow-monkeys-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "ngo_korakukan_baths",
+  "text": "the monkeys also treat the Korakukan inn as a jungle gym and are not shy about hanging around its baths",
+  "claim": "Nagano org: Korakukan monkeys",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Five Unique and Memorable Hot Springs",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id16766",
+  "must_contain": [
+   "Monkeys also treat the inn as a jungle gym"
+  ],
+  "topics": [
+   "nagano-snow-monkeys-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_regions",
+  "text": "the Hokkaido tourism site divides the island into four regions: Central around Sapporo, Northern around the Furano lavender fields and Wakkanai, Southern around the Mt. Hakodate night view, and Eastern for its large-scale nature",
+  "claim": "HKL four regions",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "Hokkaido is broadly divided into four regions",
+   "Central Hokkaido area centered around Sapporo",
+   "Southern Hokkaido area with the famous night views from Mt. Hakodate"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_scale",
+  "text": "the site says Hokkaido is so vast that seeing all of it would take more than two weeks, and advises picking the must-see spots first and then exploring the destinations around them",
+  "claim": "HKL scale",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "seeing it in its entirety would require more than two weeks",
+   "Start by picking out the spots that you must visit, then explore the surrounding tourist destinations"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_spring",
+  "text": "spring arrives late in Hokkaido, with cherry blossoms typically peaking from late April to early May",
+  "claim": "HKL spring",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "Spring arrives late in Hokkaido, with cherry blossoms typically reaching their peak from late April to early May"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_winter_events",
+  "text": "the Sapporo Snow Festival is held every February, and drift ice sightseeing is a winter experience in the Eastern Hokkaido area",
+  "claim": "HKL winter events",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "the Sapporo Snow Festival, held in February every year, and drift ice sightseeing in the Eastern Hokkaido area"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_night_cold",
+  "text": "in Hokkaido the temperature dips at night even in summer, so the site tells visitors to bring a jacket",
+  "claim": "HKL cold nights",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "the temperature dips at night even in summer, so remember to bring a jacket"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_onsen",
+  "text": "Hokkaido has numerous active volcanoes and one of the largest numbers of hot spring resorts in Japan, and the site recommends choosing accommodation with on-site hot spring baths",
+  "claim": "HKL onsen",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "Hokkaido has numerous active volcanoes, giving it one of the largest number of hot spring resorts in Japan",
+   "We recommend choosing accommodations with on-site hot spring baths"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_cranes",
+  "text": "the Japanese crane is a winter sight in Eastern Hokkaido, and from autumn to winter close to 300 wild cranes visit sites such as the Tsurui-Ito Tancho Sanctuary",
+  "claim": "HKL cranes",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "is a winter spectacle in Eastern Hokkaido",
+   "close to 300 wild cranes visit the Tsurui-Ito Tancho Sanctuary"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "hkl_daisetsu",
+  "text": "in September the earliest autumn foliage in Japan begins on the highest Hokkaido peaks such as Asahidake and Kurodake in Daisetsuzan National Park",
+  "claim": "HKL Daisetsuzan foliage",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "must_contain": [
+   "In September, the earliest autumn foliage in Japan start appearing on the highest peaks in Hokkaido such as Asahidake and Kurodake"
+  ],
+  "topics": [
+   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
+   "hokkaido-hot-springs-3-day-itinerary",
+   "hokkaido-winter-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
  }
 ]

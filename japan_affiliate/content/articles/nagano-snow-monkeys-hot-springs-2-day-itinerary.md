@@ -3,7 +3,7 @@ title: Nagano Snow Monkeys and Hot Springs: A 2-Day Itinerary from Tokyo
 slug: nagano-snow-monkeys-hot-springs-2-day-itinerary
 description: A 2-day Nagano itinerary from JNTO: bullet train from Tokyo, the Jigokudani snow monkeys, Shibu Onsen, Takayama hot springs, skiing and Obuse.
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-06
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Jigokudani snow monkey hot spring | Shibu Onsen street
@@ -50,6 +50,16 @@ For a traditional stay, JNTO adds that {{fact:ngn_kanaguya}}. And on how long to
 
 Our view: if you have not used a Japanese public bath before, read our [onsen etiquette guide](japan-onsen-etiquette.html) first, because the rules about washing, towels and tattoos apply to the town's public baths as well as inns.
 
+### The same area, described by Nagano's own tourism organization
+
+JNTO treats Shibu Onsen as one stop. The Nagano Tourism Organization (Go! NAGANO) splits the area in two, and that helps when you choose where to sleep. It says that {{fact:ngo_districts}}. On the character of each, {{fact:ngo_shibu_old}}.
+
+For bathing, it says that {{fact:ngo_baths}}. That sits alongside JNTO's advice to stay overnight. Beyond the baths, {{fact:ngo_highlands}}.
+
+On the monkeys themselves, Nagano's page adds a piece of history that JNTO leaves out: {{fact:ngo_korakukan}}. It also says that {{fact:ngo_korakukan_baths}}.
+
+{{note|Our view: both sources agree on the broad plan. Use JNTO for the route and timings, and Nagano's pages for choosing between Yudanaka and Shibu. If the older ryokan matter to you, look at the Shibu side first, and check each inn's own bath rules when you book.}}
+
 ## Day 2: Takayama Onsen Village
 
 JNTO's second day goes deeper into the hills. On the next area, {{fact:ngn_takayama}}.
@@ -95,6 +105,8 @@ If you plan to ski or snowboard, our [skiing and snowboarding guide](skiing-and-
 
 If you want a second snow trip with skiing and a hot spring town, see our [Niigata winter weekend itinerary](niigata-winter-weekend-itinerary.html), which has a leg-by-leg table and a decision table by season.
 
+Last reviewed on 6 December 2026 against the JNTO pages and the Nagano Tourism Organization (Go! NAGANO) pages cited in this guide.
+
 ## FAQ
 
 ### How long should you spend on a Nagano snow monkey trip?
@@ -112,6 +124,10 @@ JNTO says you can enjoy watching the monkeys all year round, and especially in w
 ### Where should you stay in the area?
 
 JNTO recommends an overnight stay in Shibu Onsen, a hot spring resort on the banks of the Yokoyu river, with footbaths and day-use hot springs if you are short of time.
+
+### Should I stay in Yudanaka or Shibu Onsen?
+
+Nagano's tourism organization says that {{fact:ngo_districts}}. It describes Shibu as the side with the older ryokan and the evening yukata strolls, so choose it if the atmosphere matters more than being next to the station.
 
 ### Is there skiing nearby?
 

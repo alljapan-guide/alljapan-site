@@ -552,3 +552,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-06 許可ホスト追加(オーナー指示)
 - 追加・到達確認済み: www.visit-hokkaido.jp, www.go-nagano.net, shikoku-tourism.com(official_domainsにも追加)。到達できず(000): www.dive-hiroshima.com, www.visitokinawa.jp, www.kanazawa-tourism.com, www.yokanavi.com(ホスト名違いの可能性。正しいURLをオーナーに確認)。www.nikko-jp.org / www.go-shimanami.jp は許可済みだがプロキシが502(サイト側拒否の可能性)。
+
+## 2026-12-06 強化: nagano-snow-monkeys-hot-springs-2-day-itinerary / hokkaido-travel-guide-sapporo-hakodate-and-shiretoko / hokkaido-winter-2-day-itinerary / hokkaido-hot-springs-3-day-itinerary
+- 新ホスト(www.go-nagano.net, www.visit-hokkaido.jp)から事実14件を追加・検証。ngo_*(6件, Go! NAGANO: 湯田中と渋の二地区・老舗旅館・地獄谷の起源の後楽館)、hkl_*(8件, HOKKAIDO LOVE!: 4地域区分・規模・春・冬のイベント・夜の冷え・温泉・鶴・大雪山)。金額・料金は不使用。
+- 到達不可: dive-hiroshima.com, visitokinawa.jp, kanazawa-tourism.com, yokanavi.com(ホスト名要確認)。shikoku-tourism.com は到達可(未使用)。

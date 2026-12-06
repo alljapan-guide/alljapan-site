@@ -3,7 +3,7 @@ title: Hokkaido Winter Trip: A 2-Day Itinerary from Asahikawa to Sapporo
 slug: hokkaido-winter-2-day-itinerary
 description: A 2-day Hokkaido winter itinerary from JNTO: Asahiyama Zoo, the Asahikawa Winter Festival, the Historical Village and the Sapporo Snow Festival.
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-06
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels | trip_sapporo_hotels
 image_queries: Asahiyama Zoo penguins | Asahikawa Winter Festival snow sculpture
@@ -56,6 +56,8 @@ JNTO explains the festival: {{fact:hkw_sapporo_fest}}. On the other sites, {{fac
 
 Our view: if you travel in February, book flights and hotels as soon as the dates are confirmed. The festivals bring large crowds, so plan the sculptures for the evening when they are lit.
 
+Hokkaido's own tourism site puts the festival in a wider winter picture. It says that {{fact:hkl_winter_events}}. The drift ice trips are in the far east, so they belong to a different trip from this Asahikawa and Sapporo plan, and our [Shiretoko guide](shiretoko-peninsula-3-day-itinerary.html) is the nearer fit for that side of the island.
+
 ## If you miss the festival
 
 JNTO adds an alternative: {{fact:hkw_white}}.
@@ -101,6 +103,8 @@ If you plan to ski or snowboard, our [skiing and snowboarding guide](skiing-and-
 For a snow trip closer to Tokyo, our [Niigata winter weekend itinerary](niigata-winter-weekend-itinerary.html) shows the legs and the festival dates JNTO lists.
 
 If the drift ice appeals, our [Shiretoko itinerary](shiretoko-peninsula-3-day-itinerary.html) has a season table that shows when the drift ice walk and the sightseeing ship run.
+
+Last reviewed on 6 December 2026 against the JNTO pages and the Hokkaido tourism site cited in this guide.
 
 ## FAQ
 

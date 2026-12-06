@@ -3,7 +3,7 @@ title: Hokkaido Travel Guide: Sapporo, Hakodate, Asahikawa and Shiretoko
 slug: hokkaido-travel-guide-sapporo-hakodate-and-shiretoko
 description: A Hokkaido planning hub: how to fly in, which 2-3 day JNTO route suits hot springs, winter or wild nature, and how long the distances really are.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-06
 cluster: itineraries
 affiliates: trip_sapporo_hotels | trip_trains | trip_things | klook | viator
 image_queries: Sapporo Odori Park | Showa-Shinzan Lake Toya | Oronko Rock Utoro Shiretoko | Sapporo Snow Festival
@@ -69,9 +69,17 @@ Our view: Shiretoko is the hardest to reach and the most rewarding, so give it a
 | You dislike long transfers | Hot springs route | Each leg is a single train or short bus |
 | You want one base | Sapporo | The winter route ends there |
 
-Last reviewed on 12 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 6 December 2026 against the JNTO pages and the Hokkaido tourism site cited in this guide.
 
 {{photo:4|A snow sculptor at work at the Sapporo Snow Festival}}
+
+## How Hokkaido's own tourism site divides the island
+
+JNTO gives three routes. Hokkaido's official tourism site organises the island by region instead, which helps if you want to mix a route with something nearby. It says that {{fact:hkl_regions}}. On scale, {{fact:hkl_scale}}.
+
+Seasons change what you can do. The site says that {{fact:hkl_spring}}, and that {{fact:hkl_night_cold}}. In winter, {{fact:hkl_winter_events}}, and in the east, {{fact:hkl_cranes}}. For autumn colour, {{fact:hkl_daisetsu}}.
+
+{{note|Our view: the two sources do not conflict. JNTO's three routes sit in different regions of the tourism site's four, so pick one region for a short trip and treat the rest as a later trip.}}
 
 ## Getting around Hokkaido
 

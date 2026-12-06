@@ -3,7 +3,7 @@ title: Hokkaido 3-Day Itinerary: Noboribetsu, Lake Toya and Hakodate
 slug: hokkaido-hot-springs-3-day-itinerary
 description: A 3-day southern Hokkaido itinerary from JNTO: Noboribetsu Onsen and Hell Valley, Lake Toya and Mt. Usu, then Hakodate seafood, Goryokaku and the night view.
 date: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-06
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels | trip_sapporo_hotels
 image_queries: Noboribetsu Hell Valley Hokkaido | Hakodate morning market | Hakodate night view
@@ -78,6 +78,10 @@ Our view: keep the first day light, since the journey from Tokyo is already long
 
 Our view: bring layers, waterproof shoes and a small towel for the hot spring stops, and check the opening hours of the market, the ropeway and the theme park before you go. The weather and the season change what is open and how long the journeys take, so keep the second day flexible.
 
+## Why this island has so many baths
+
+JNTO's route follows three bath towns. The Hokkaido tourism site explains the wider reason and gives a booking tip. It says that {{fact:hkl_onsen}}. Its warning for summer trips also applies to a bath-and-lakes route: {{fact:hkl_night_cold}}.
+
 ## Who this route suits
 
 Our view: this route suits travellers who want hot springs, scenery and seafood in one trip, and who can fly north for a few days. It is a good choice for a second trip to Japan, or for travellers who enjoy trains and a slower pace. It is less suited to a very short holiday, or to anyone who prefers big-city sightseeing.
@@ -99,6 +103,8 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 For the whole island at a glance, including routes, flights and how long the distances really are, see our [Hokkaido travel guide](hokkaido-travel-guide-sapporo-hakodate-and-shiretoko.html).
 
 For the wilderness side of Hokkaido, see our [Shiretoko itinerary](shiretoko-peninsula-3-day-itinerary.html), with a leg-by-leg table from Tokyo and a season-by-season activity table.
+
+Last reviewed on 6 December 2026 against the JNTO pages and the Hokkaido tourism site cited in this guide.
 
 ## FAQ
 
