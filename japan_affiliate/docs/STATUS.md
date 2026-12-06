@@ -549,3 +549,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-06 強化: tokyo-one-day-cultural-itinerary
 - 既存の検証済み事実(GO TOKYO gv_*/gc_tips)で「ガイドを付けたい場合」節を追加(ボランティアガイドの言語・予約・夏季変更・暑さ対策)。新規事実なし。
 - 調査メモ: shinto-shrine-etiquette は届く非JNTO出典が無く見送り(水増ししない)。残るJNTOのみ記事は地方の旅程が中心で、許可ホストの追加が必要。
+
+## 2026-12-06 許可ホスト追加(オーナー指示)
+- 追加・到達確認済み: www.visit-hokkaido.jp, www.go-nagano.net, shikoku-tourism.com(official_domainsにも追加)。到達できず(000): www.dive-hiroshima.com, www.visitokinawa.jp, www.kanazawa-tourism.com, www.yokanavi.com(ホスト名違いの可能性。正しいURLをオーナーに確認)。www.nikko-jp.org / www.go-shimanami.jp は許可済みだがプロキシが502(サイト側拒否の可能性)。

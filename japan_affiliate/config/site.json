@@ -23,7 +23,8 @@
     "todaiji.or.jp",
     "inari.jp",
     "jma.go.jp",
-    "isa.go.jp", "moj.go.jp",
+    "isa.go.jp",
+    "moj.go.jp",
     "tobu.co.jp",
     "odakyu-global.com",
     "oideya.gr.jp",
@@ -42,7 +43,10 @@
     "nankai.co.jp",
     "odakyu.jp",
     "osaka-info.jp",
-    "city.kyoto.lg.jp"
+    "city.kyoto.lg.jp",
+    "visit-hokkaido.jp",
+    "go-nagano.net",
+    "shikoku-tourism.com"
   ],
   "min_facts": 2,
   "min_photos": 2,
