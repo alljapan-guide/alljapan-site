@@ -41028,5 +41028,138 @@
    "shikoku-6-day-itinerary"
   ],
   "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_80",
+  "text": "Nagano has over 80 ski resorts across the prefecture and became known for powder snow and scenic resorts after the 1998 Winter Olympic Games",
+  "claim": "Nagano resort count",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): The Best Ski Resorts around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19203",
+  "must_contain": [
+   "over 80 unique ski resorts throughout the prefecture",
+   "1998 Winter Olympic Games"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_shiga",
+  "text": "Shiga Kogen has 19 interconnected ski areas served by over 40 lifts, described by the Nagano organization as the largest ski resort in Japan, in a UNESCO biosphere reserve",
+  "claim": "Nagano Shiga Kogen",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): The Best Ski Resorts around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19203",
+  "must_contain": [
+   "19 interconnected ski areas serviced by over 40 ski lifts",
+   "the largest ski resort in Japan",
+   "UNESCO biosphere reserve"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_hakuba_access",
+  "text": "from Nagano Station you can reach Hakuba in about one hour by express bus, and the Genki-go shuttle bus links hotels and restaurants in the evening",
+  "claim": "Nagano Hakuba access",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): The Best Ski Resorts around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19203",
+  "must_contain": [
+   "From Nagano Station, you can reach Hakuba in just one hour by express bus",
+   "the Genki-go shuttle bus"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_nozawa",
+  "text": "Nozawa Onsen is a hot spring village at the base of the resort, with thirteen public baths maintained by locals and free for everyone to use",
+  "claim": "Nagano Nozawa",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): The Best Ski Resorts around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19203",
+  "must_contain": [
+   "Thirteen soto-yu public baths are spread throughout the village, maintained by locals and are free to use by everyone"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_nozawa_access",
+  "text": "from Iiyama Station, Nozawa Onsen is about 25 minutes by the Nozawa Onsen liner bus",
+  "claim": "Nagano Nozawa access",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): The Best Ski Resorts around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19203",
+  "must_contain": [
+   "From Iiyama Station, Nozawa is about 25 minutes away on the Nozawa Onsen liner bus"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_family_pick",
+  "text": "the Nagano organization chose its family picks by checking beginner courses, ski school programs, childcare and other kid-friendly activities",
+  "claim": "Nagano family criteria",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Family Friendly Ski Resorts Around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19988",
+  "must_contain": [
+   "checking for beginner-friendly courses, ski school programs, childcare and other kid-friendly activities"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_tsugaike",
+  "text": "at Tsugaike Mountain Resort half of the runs are for beginners, and English and Chinese lessons are offered by Evergreen International Ski School",
+  "claim": "Nagano Tsugaike",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Family Friendly Ski Resorts Around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19988",
+  "must_contain": [
+   "A full 50% of the runs are for beginners",
+   "Evergreen International Ski School offers lessons here in both English and Chinese"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_tangram_daycare",
+  "text": "daycare services are listed at the Tangram Madarao Tokyu Hotel and Resort, and the Tangram ski school offers English or Chinese lessons on request",
+  "claim": "Nagano Tangram",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Family Friendly Ski Resorts Around Nagano",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id19988",
+  "must_contain": [
+   "Daycare services are available at the Tangram Madarao Tokyu Hotel",
+   "English or Chinese lessons are available upon request"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "sno_madarao",
+  "text": "the Nagano organization calls Madarao Kogen a mid-sized resort that is lesser known to foreigners, with about 60 percent of runs ungroomed and tree skiing actively promoted",
+  "claim": "Nagano Madarao",
+  "source_name": "Nagano Tourism Organization (Go! NAGANO): Nagano's Hidden Ski Resorts",
+  "source_url": "https://www.go-nagano.net/en/trip-idea/id16504",
+  "must_contain": [
+   "60% of the runs are ungroomed",
+   "not only is tree-skiing allowed in Madarao, it is actively promoted"
+  ],
+  "topics": [
+   "skiing-and-snowboarding-in-japan-first-timer-guide"
+  ],
+  "verified_on": "2026-12-06"
  }
 ]

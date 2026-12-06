@@ -3,7 +3,7 @@ title: Skiing and Snowboarding in Japan: When, Where and How to Plan
 slug: skiing-and-snowboarding-in-japan-first-timer-guide
 description: A first-timer plan for skiing in Japan using JNTO: when the season runs, Niseko or Hakuba, Tokyo day trips, family resorts, gear rentals and getting there.
 date: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-06
 cluster: planning
 affiliates: trip_things | klook | viator | trip_sapporo_hotels | insurance | trip_insurance
 image_queries: Hokkaido ski resort | Hakuba ski resort Nagano | Zao Onsen snow monsters juhyo
@@ -74,6 +74,20 @@ You do not need to bring everything. JNTO says that {{fact:ski_rentals}}. On siz
 
 If you do bring your own gear, JNTO says that {{fact:ski_delivery}}. Our [luggage forwarding guide](japan-luggage-forwarding.html) explains how the service works.
 
+## Choosing a Nagano resort: what the prefecture's own guide says
+
+JNTO treats Hakuba as the Nagano choice. Nagano's tourism organization (Go! NAGANO) writes about the whole prefecture, and it widens the list. It says that {{fact:sno_80}}, so a first-timer is picking from many options, not two.
+
+- **Hakuba.** On access, {{fact:sno_hakuba_access}}.
+- **Nozawa Onsen.** It is the pick if the village matters as much as the snow: {{fact:sno_nozawa}}. On the way in, {{fact:sno_nozawa_access}}.
+- **Shiga Kogen.** The organization says that {{fact:sno_shiga}}.
+
+The two sources do not give the same count here. Our [snow monkeys itinerary](nagano-snow-monkeys-hot-springs-2-day-itinerary.html) cites JNTO for Shiga Kogen at 18 interconnected resorts, while Go! NAGANO's ski page says 19 ski areas. We cannot tell from the pages why they differ, so treat the number as approximate and check the resort's own lift map for the current layout.
+
+For families, Go! NAGANO says its picks came from {{fact:sno_family_pick}}. At Tsugaike, {{fact:sno_tsugaike}}. For childcare, {{fact:sno_tangram_daycare}}. If you want trees and fewer people, it describes Madarao this way: {{fact:sno_madarao}}.
+
+{{note|Our view: JNTO's warning about English-language childcare still applies, since a listed lesson language or daycare is a starting point. Confirm availability and the age limits with the resort or hotel before you book.}}
+
 ## Rest days and hot springs
 
 Skiing pairs naturally with hot springs. JNTO says that {{fact:ski_monkeys}}. Our [snow monkeys and hot springs itinerary](nagano-snow-monkeys-hot-springs-2-day-itinerary.html) shows how to use a rest day, and our [onsen etiquette guide](japan-onsen-etiquette.html) explains the rules before your first bath. For Hokkaido, see our [Hokkaido winter itinerary](hokkaido-winter-2-day-itinerary.html) and [Hokkaido travel guide](hokkaido-travel-guide-sapporo-hakodate-and-shiretoko.html).
@@ -108,7 +122,7 @@ Our view: these are the choices that cost ski trips the most.
 
 {{note|Season dates and conditions vary by resort and year. Check each resort's own page before you book.}}
 
-Last reviewed on 13 November 2026 against the JNTO page cited in this guide.
+Last reviewed on 6 December 2026 against the JNTO page and the Go! NAGANO pages cited in this guide.
 
 ## FAQ
 
@@ -119,6 +133,10 @@ JNTO says it generally begins in December and lasts until April, with dates depe
 ### Is Niseko or Hakuba better for a first trip?
 
 Niseko has the most English options and is beginner friendly, according to JNTO. Hakuba has 10 resorts, though most are not connected to each other.
+
+### Which Nagano resort suits families?
+
+Go! NAGANO's family list was chosen by checking {{fact:sno_family_pick}}. Tsugaike is one of its picks: {{fact:sno_tsugaike}}.
 
 ### Can I ski as a day trip from Tokyo?
 

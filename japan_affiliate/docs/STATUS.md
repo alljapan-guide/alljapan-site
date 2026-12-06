@@ -559,3 +559,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-06 強化: shikoku-6-day-itinerary
 - Tourism SHIKOKU のFAQ(shikoku-tourism.com/en/about-shikoku/faq)から事実7件(skf_*)を追加・検証。レールパス・フェリー・荷物配送(地域限定)・宿予約や旅程作成は行わない旨・遍路の順序自由・遍路宿の案内を「物流」節とFAQに反映。事業者リンク先は未取得のため指針としてのみ記述。
+
+## 2026-12-06 強化: skiing-and-snowboarding-in-japan-first-timer-guide
+- Go! NAGANO の3ページ(id19203/19988/16504)から事実9件(sno_*)を追加・検証。長野の選び方節(80超のスキー場・白馬/野沢/志賀高原のアクセス、家族向け)とFAQを追加。志賀高原の連結数がJNTO(18)とGo! NAGANO(19)で異なる点を明記(理由は推測せず)。料金・リフト券額は不使用。
+- 特記: 7ddf472 のデプロイ(#235)が「Verify facts」ステップで約45分停止したため手動キャンセル(cancelled)。原因は未特定(CI側の取得待ちの可能性)。次のpushで再デプロイされる。
