@@ -40919,5 +40919,114 @@
    "hokkaido-winter-2-day-itinerary"
   ],
   "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_railpass",
+  "text": "the Shikoku tourism FAQ says ALL SHIKOKU Rail Passes are available as discount tickets within Shikoku, and points to JR Shikoku for railway information",
+  "claim": "Shikoku FAQ rail pass",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "Are there any discount tickets within Shikoku",
+   "ALL SHIKOKU Rail Passes are available"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_ferry",
+  "text": "the FAQ lists ferry routes into Shikoku from places including Osaka, Kobe, Okayama, Hiroshima, Wakayama and Tokyo, and the company websites",
+  "claim": "Shikoku FAQ ferry",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "Is there a way to go to Shikoku by ferry",
+   "From Wakayama Port to Tokushima Port",
+   "From Tokyo Port to Tokushima Port"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_luggage",
+  "text": "the FAQ says hotel luggage delivery is listed for the Kochi, Tokushima and Shodoshima areas, with a different provider for each area, and for Shodoshima the service runs from Tonosho port",
+  "claim": "Shikoku FAQ luggage",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "Is there a luggage delivery service to hotels available",
+   "Kochi area",
+   "Tokushima area",
+   "the provider differs for each area"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_no_booking",
+  "text": "the Shikoku tourism organization says it does not provide accommodation reservation services or prepare travel itineraries, and refers visitors to travel agents, the internet and its model courses",
+  "claim": "Shikoku FAQ no booking",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "We do not provide reservation arrangement services",
+   "We do not prepare travel itineraries"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_henro_order",
+  "text": "the FAQ says you do not have to go around the Shikoku pilgrimage temples in order from the first, you can start from any temple and visit only some of them, according to your schedule, fitness and pace",
+  "claim": "Shikoku FAQ pilgrimage order",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "It does not mean that you have to go around in order, starting from the first",
+   "You can start from any of the temples",
+   "You do not have to visit all of the temples on a single trip"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_henro_lodging",
+  "text": "the FAQ points to separate lists for temple lodgings (shukubo) and pilgrimage inns (henro-yado) for pilgrims",
+  "claim": "Shikoku FAQ pilgrim lodging",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "temple lodgings (Shukubo)",
+   "pilgrimage inns (Henro-yado)"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
+ },
+ {
+  "id": "skf_taxi_guide",
+  "text": "the FAQ lists sightseeing taxi companies for each of the four Shikoku prefectures and interpreter guide lists",
+  "claim": "Shikoku FAQ taxi guide",
+  "source_name": "Tourism SHIKOKU (Shikoku Tourism Promotion Organization): FAQ",
+  "source_url": "https://shikoku-tourism.com/en/about-shikoku/faq",
+  "must_contain": [
+   "Can you introduce some sightseeing taxi or taxi companies",
+   "Do you have information on interpreter guides"
+  ],
+  "topics": [
+   "shikoku-6-day-itinerary"
+  ],
+  "verified_on": "2026-12-06"
  }
 ]

@@ -3,7 +3,7 @@ title: Shikoku 6-Day Itinerary: Castles, Dance Festivals and Dogo Onsen
 slug: shikoku-6-day-itinerary
 description: A 6-day Shikoku itinerary from JNTO: Tokushima, Takamatsu, Oboke Gorge, Kochi Castle and Matsuyama with Dogo Onsen, with trains and buses.
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-06
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Awa Odori Tokushima | Kochi Castle | Dogo Onsen Matsuyama
@@ -31,6 +31,16 @@ Our view: this is a trip for travellers who enjoy trains, buses and small cities
 JNTO says that {{fact:shk_flight}}. From Osaka, {{fact:shk_bus}}.
 
 Our [rail pass guide](is-japan-rail-pass-worth-it.html) explains how to check a pass for the Shikoku legs, and our [airport guide](which-airport-to-fly-into-japan.html) compares the main gateways.
+
+## What Shikoku's own tourism organization adds about logistics
+
+JNTO describes the route. The regional tourism organization's FAQ answers the practical questions a six-day loop raises, and it is blunt about what it does not do: {{fact:skf_no_booking}}. So the planning load stays with you.
+
+On getting there and around, it says that {{fact:skf_railpass}}. For a different way in, {{fact:skf_ferry}}. On bags, {{fact:skf_luggage}}. On local drivers, {{fact:skf_taxi_guide}}.
+
+If the route tempts you toward the famous pilgrimage, the same page lowers the barrier: {{fact:skf_henro_order}}. For overnight stays on that path, {{fact:skf_henro_lodging}}.
+
+{{note|Our view: the plan above does not cover the ferry or luggage options, and the tourism organization's page is only a list of pointers, so confirm the provider and the dates yourself before you rely on either. The luggage lists cover only some areas, so check yours before you plan a light-bag leg.}}
 
 ## Day 1: Tokushima
 
@@ -100,7 +110,17 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 For the autumn colour spots JNTO recommends, including Goshikinuma, Showa Kinen Park, Nara Park, Kiyomizu-dera and Ritsurin Garden, see our [autumn foliage guide](autumn-foliage-spots-in-japan-guide.html).
 
+Last reviewed on 6 December 2026 against the JNTO pages and the Tourism SHIKOKU FAQ cited in this guide.
+
 ## FAQ
+
+### Do I have to visit the Shikoku pilgrimage temples in order?
+
+No. The Shikoku tourism FAQ says that {{fact:skf_henro_order}}.
+
+### Can I get my luggage sent ahead in Shikoku?
+
+In some areas. The Shikoku tourism FAQ says that {{fact:skf_luggage}}.
 
 ### How many days does the itinerary take?
 
