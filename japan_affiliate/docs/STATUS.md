@@ -542,3 +542,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-06 強化: best-day-trips-from-tokyo
 - 既存の検証済み事実(Odakyu op_hakone/ob_storage/ob_locs/ob_delivery、Tobu tb_nikko_list/te_close/te_walk/te_hours)を使い、「鉄道会社の公式ページが足すこと」節とFAQ(箱根の荷物)を追加。JNTOのみだった記事に私鉄2社を加えた。新規事実なし。
+
+## 2026-12-06 強化: japan-local-laws-for-visitors
+- 既存の検証済み事実(Osaka観光局 oif_smoking、GO TOKYO gt_cc_laws、Kumano観光局 kb_photos)で「地域ルール」節とFAQ(大阪の路上喫煙)を追加。罰金額は書かず。新規事実なし。この主題で届く出典はここまで(京都市観光協会に該当記述なし)。

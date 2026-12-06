@@ -3,7 +3,7 @@ title: Japan Rules for Visitors: Smoking, Drinking, Tattoos and Drugs
 slug: japan-local-laws-for-visitors
 description: The local laws and customs JNTO tells visitors to know: smoking areas, drinking outdoors, tattoo rules at baths and pools, and zero tolerance for drugs.
 date: 2026-10-24
-updated: 2026-10-24
+updated: 2026-12-06
 cluster: culture
 affiliates: booking | klook
 image_queries: Shinjuku Tokyo street night | Hanami picnic Ueno Park | Izakaya Tokyo | Sento public bath Japan
@@ -68,6 +68,16 @@ A few small habits cover most of what JNTO describes. Our view: treat each rule 
 - **At a bath, pool or gym:** check the written rules on the venue's website, and if the rules are unclear, ask before you pay.
 - **With medicines:** if you are unsure about an item, ask your embassy or the airline before you pack.
 
+## Local rules sit on top of the national picture
+
+JNTO gives the general rules. Three other official pages show how they look on the ground, and they do not all say the same thing.
+
+- **Smoking is local as well as national.** The Osaka Convention and Tourism Bureau says that {{fact:oif_smoking}}. JNTO's wording is about restaurants and bars, while Osaka's is about the street, so a rule you learned in one city may not describe the next.
+- **Tokyo's guide groups the rules differently.** GO TOKYO says that {{fact:gt_cc_laws}}. It puts drinking and smoking together with drone operation and with manners on trains and at shrines, a wider framing than the list on JNTO's page.
+- **Bath rules are the venue's own.** On tattoos, JNTO says many venues refuse entry. A Kumano bathing guide adds a rule that has nothing to do with tattoos: {{fact:kb_photos}}. Our [onsen etiquette guide](japan-onsen-etiquette.html) goes through the bath routine.
+
+{{note|Our view: if a sign, a bureau page or a venue's own rules differ from a general guide, follow the nearest one. None of these sources gives a complete list, so this guide is a starting point, not legal advice.}}
+
 ## What these rules mean for your trip
 
 None of the points above should stop you from visiting. They are a reminder to plan a few small things.
@@ -90,7 +100,13 @@ If you plan to drive, our [car rental guide](renting-a-car-in-japan-driving-perm
 
 If you are worried about earthquakes or typhoons, our [earthquake and typhoon safety guide](earthquake-and-typhoon-safety-for-visitors-in-japan.html) summarises what JNTO advises and how to plan around a storm.
 
+Last reviewed on 6 December 2026 against the JNTO, GO TOKYO, Osaka Convention and Tourism Bureau and Kumano tourism bureau pages cited in this guide.
+
 ## FAQ
+
+### Can I smoke on the street in Osaka?
+
+The Osaka Convention and Tourism Bureau says that {{fact:oif_smoking}}. Look for a designated smoking area instead.
 
 ### Do I need to carry my passport in Japan?
 
