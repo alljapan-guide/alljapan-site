@@ -545,3 +545,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-06 強化: japan-local-laws-for-visitors
 - 既存の検証済み事実(Osaka観光局 oif_smoking、GO TOKYO gt_cc_laws、Kumano観光局 kb_photos)で「地域ルール」節とFAQ(大阪の路上喫煙)を追加。罰金額は書かず。新規事実なし。この主題で届く出典はここまで(京都市観光協会に該当記述なし)。
+
+## 2026-12-06 強化: tokyo-one-day-cultural-itinerary
+- 既存の検証済み事実(GO TOKYO gv_*/gc_tips)で「ガイドを付けたい場合」節を追加(ボランティアガイドの言語・予約・夏季変更・暑さ対策)。新規事実なし。
+- 調査メモ: shinto-shrine-etiquette は届く非JNTO出典が無く見送り(水増ししない)。残るJNTOのみ記事は地方の旅程が中心で、許可ホストの追加が必要。

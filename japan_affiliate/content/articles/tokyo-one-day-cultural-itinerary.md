@@ -3,7 +3,7 @@ title: Tokyo in One Day: A Cultural Itinerary from Meiji Jingu to Yanesen
 slug: tokyo-one-day-cultural-itinerary
 description: A one-day Tokyo cultural itinerary from JNTO: Meiji Jingu, Ueno Park and the Tokyo National Museum, Kyu-Iwasaki-tei, Nezu Shrine, Yanesen and Rikugien.
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-06
 cluster: itineraries
 affiliates: trip_hotels | trip_things | klook | viator
 image_queries: Meiji Jingu torii | Ueno Park Shinobazu Pond | Tokyo National Museum Honkan | Yanaka Yanesen street
@@ -72,6 +72,16 @@ If you have time and want a garden, JNTO adds that {{fact:tcd_rikugien}}.
 
 Our view: the route has more than a day of sights, so decide your priorities before you leave. For a half day, keep Meiji Jingu and Ueno and stop there. For a slower pace, split it across two mornings, with the shrine on one and the park and the old neighbourhoods on the other. For rain, swap the outdoor stops for the museum and finish early. In every case, leave time for the evening walk through Yanesen, since JNTO describes it as the best place to spend the end of the day.
 
+## If you want a guide for part of the day
+
+JNTO's route is a self-guided walk. The Tokyo Convention and Visitors Bureau (GO TOKYO) describes a different option, volunteer-guided walking tours, with conditions that matter if you want one on this day. It says that {{fact:gv_langs}}. On booking, {{fact:gv_book}}, and {{fact:gv_avail}}. In summer, {{fact:gv_summer}}.
+
+That summer note matters here, because this route is mostly outdoors. GO TOKYO's heat advice is that {{fact:gv_heat}}.
+
+For a hands-on stop instead of a guide, the same bureau's craft page says that {{fact:gc_tips}}. Our [classes guide](tokyo-cultural-experiences-classes.html) covers the options.
+
+{{note|Our view: a volunteer tour follows its own set routes, so it replaces part of this itinerary rather than adding to it. Check the meeting place and route before you book, and treat our plan as the fallback if no tour fits your date.}}
+
 ## Who this day suits
 
 Our view: this itinerary suits travellers who like history, quiet streets and museums, and who are happy to walk between stops. It is a poor fit for someone whose priority is shopping, nightlife or modern attractions, and our [Tokyo things to do guide](tokyo-things-to-do-first-time.html) is a better starting point for that. If the weather is wet, move the garden stops later and keep the museums, since they are indoors.
@@ -89,6 +99,8 @@ Our [7-day itinerary](tokyo-kyoto-osaka-7-day-itinerary.html) shows how a Tokyo 
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
 To add a hands-on class to your Tokyo days, see [Cultural experiences in Tokyo: classes](tokyo-cultural-experiences-classes.html); for a market day, see [Tokyo downtown shopping: Ameyoko, Kappabashi and Nakamise](tokyo-downtown-shopping-ameyoko-nakamise-itinerary.html).
+
+Last reviewed on 6 December 2026 against the JNTO pages and the GO TOKYO pages cited in this guide.
 
 ## FAQ
 
