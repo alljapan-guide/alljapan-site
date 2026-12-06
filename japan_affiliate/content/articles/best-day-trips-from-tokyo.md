@@ -3,7 +3,7 @@ title: Best Day Trips from Tokyo: Kamakura, Hakone and Nikko
 slug: best-day-trips-from-tokyo
 description: Kamakura, Hakone or Nikko as a day trip from Tokyo: how to get there, what each is known for, and how to choose, using official tourism sources.
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-06
 cluster: itineraries
 affiliates: klook | viator | gyg | trip_tokyo_things
 image_queries: file:Kamakura Daibutsu - 01.jpg | Nikko Toshogu shrine | Hakone Lake Ashi Mount Fuji | Nikko Shinkyo Bridge
@@ -62,6 +62,16 @@ Our view: Nikko is a long day if you return the same evening, so it suits travel
 | Main draw (from the official pages) | The Great Buddha and temples | Modern art and a hot spring hotel | Shrines, temples and nature |
 | Our view | Easiest first trip | Best for scenic travel | Best for a long or overnight trip |
 
+## What the railway companies add
+
+JNTO describes the places. The two private railways that serve Hakone and Nikko describe the logistics, and they cover different problems.
+
+For Hakone, Odakyu's pages are about bags and tickets. On tickets, it lists that {{fact:op_hakone}}. On luggage, {{fact:ob_storage}}, and {{fact:ob_locs}}. If you sleep in the mountains, it adds that {{fact:ob_delivery}}.
+
+For Nikko, Tobu's pages are about passes and walking distances. It says that {{fact:tb_nikko_list}}. It also says that {{fact:te_close}}, and that {{fact:te_walk}}. On opening times, {{fact:te_hours}}.
+
+{{note|Our view: the two operators answer different questions. Odakyu's pages decide how you carry things on a Hakone loop, and Tobu's decide which pass fits a Nikko day. Neither is on the JNTO pages above, so read the operator page for the trip you pick before you buy anything.}}
+
 ## Practical advice
 
 - **Reserve where required.** The tourism organisation notes that reservations are necessary on the Nikko limited express service from Shinjuku.
@@ -85,6 +95,8 @@ For a longer trip with a hot spring night, see our [Yamanashi hot springs: a 2-d
 
 For an island trip that needs a night, see our [Izu Oshima itinerary](izu-oshima-island-2-day-itinerary.html).
 
+Last reviewed on 6 December 2026 against the JNTO, Odakyu and Tobu Railway pages cited in this guide.
+
 ## FAQ
 
 ### Which day trip from Tokyo is the easiest?
@@ -94,6 +106,10 @@ Our view is Kamakura. The tourism organisation says it is about one hour from To
 ### How do I get to Hakone from Tokyo?
 
 The tourism organisation lists the direct Odakyu Railway Romance Car from Shinjuku Station to Hakone-Yumoto Station, or the Tokaido Shinkansen to Odawara Station followed by the Hakone Tozan Railway.
+
+### Can I leave my luggage on a Hakone trip?
+
+Odakyu says that {{fact:ob_storage}}, and {{fact:ob_locs}}. That lets you sightsee without suitcases between Shinjuku and the mountains.
 
 ### Is Nikko possible as a day trip?
 

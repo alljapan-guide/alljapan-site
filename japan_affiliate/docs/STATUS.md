@@ -539,3 +539,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-06 強化: japan-halal-travel-guide
 - 京都市観光協会「For Muslim Travelers」(kyoto.travel/en/muslim/)から事実7件(kmu_*)を追加・検証。JNTOの「全国の認証機関なし」との関係(京都は地元協会の基準の一覧)を明記した「京都の例」節とFAQを追加。Last reviewed行も新設。
+
+## 2026-12-06 強化: best-day-trips-from-tokyo
+- 既存の検証済み事実(Odakyu op_hakone/ob_storage/ob_locs/ob_delivery、Tobu tb_nikko_list/te_close/te_walk/te_hours)を使い、「鉄道会社の公式ページが足すこと」節とFAQ(箱根の荷物)を追加。JNTOのみだった記事に私鉄2社を加えた。新規事実なし。
