@@ -100,19 +100,36 @@ def verify(fetch=default_fetch, today=None, only=None):
     """Check each fact against its source. Returns {id: (ok, reason)} and updates facts.json."""
     today = today or datetime.date.today()
     facts = json.loads(PATH.read_text(encoding="utf-8"))
-    cache, results = {}, {}
+    import urllib.error
+    cache, failed, results = {}, {}, {}
     for f in facts:
         if only and f["id"] not in only:
             continue
+        url = f["source_url"]
+        network_error = False
         try:
-            if f["source_url"] not in cache:
-                cache[f["source_url"]] = _text(fetch(f["source_url"]))
-            page = cache[f["source_url"]]
+            if url in failed:  # one failed fetch per URL per run; do not wait through every retry again
+                raise failed[url]
+            if url not in cache:
+                try:
+                    cache[url] = _text(fetch(url))
+                except Exception as e:
+                    failed[url] = e
+                    raise
+            page = cache[url]
             missing = [s for s in f["must_contain"] if s.lower() not in page.lower()]
             ok, reason = (not missing), ("" if not missing else f"missing on page: {missing}")
         except Exception as e:  # network/HTTP errors must not silently verify
             ok, reason = False, f"fetch failed: {e}"
-        f["verified_on"] = today.isoformat() if ok else None
+            # A timeout or refused connection says nothing about the page (some sites block the CI runner's network);
+            # an HTTP error such as 404 or a page that no longer matches does clear the check.
+            network_error = not isinstance(e, urllib.error.HTTPError)
+        if ok:
+            f["verified_on"] = today.isoformat()
+        elif network_error and is_fresh(f, today):
+            pass  # keep the last good check; it still expires 90 days after it was made
+        else:
+            f["verified_on"] = None
         results[f["id"]] = (ok, reason)
     PATH.write_text(json.dumps(facts, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     return results

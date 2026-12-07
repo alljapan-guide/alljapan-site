@@ -47,6 +47,37 @@ def test_verify_fetch_error_is_not_verified(tmp_path, monkeypatch):
     assert F.verify(fetch=boom)["x1"][0] is False
 
 
+def test_verify_network_error_keeps_a_fresh_check(tmp_path, monkeypatch):
+    import datetime
+    today = datetime.date(2026, 12, 7)
+    fresh = dict(FACT, verified_on="2026-12-06")
+    old = dict(FACT, id="x2", verified_on="2026-01-01")
+    p = tmp_path / "facts.json"
+    p.write_text(json.dumps([fresh, old]))
+    monkeypatch.setattr(F, "PATH", p)
+
+    def down(url):
+        raise TimeoutError("timed out")
+    res = F.verify(fetch=down, today=today)
+    assert res["x1"][0] is False and res["x2"][0] is False  # still reported as failed
+    saved = {f["id"]: f["verified_on"] for f in json.loads(p.read_text())}
+    assert saved["x1"] == "2026-12-06"  # a recent check survives a network error
+    assert saved["x2"] is None  # an expired check does not
+
+
+def test_verify_http_error_clears_the_check(tmp_path, monkeypatch):
+    import datetime
+    import urllib.error
+    p = tmp_path / "facts.json"
+    p.write_text(json.dumps([dict(FACT, verified_on="2026-12-06")]))
+    monkeypatch.setattr(F, "PATH", p)
+
+    def gone(url):
+        raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+    F.verify(fetch=gone, today=datetime.date(2026, 12, 7))
+    assert json.loads(p.read_text())[0]["verified_on"] is None
+
+
 def test_diagrams_render_all_types():
     for spec in ("type: flow\nsteps: A | B | C\ncaption: c", "type: cards\nitems: T=body text | U=more", "type: route\nstops: Tokyo=3 nights | Kyoto=3 nights"):
         out = V.diagram_svg(spec)
