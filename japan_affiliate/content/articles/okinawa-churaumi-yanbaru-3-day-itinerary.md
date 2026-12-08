@@ -3,7 +3,7 @@ title: Okinawa Itinerary: Churaumi Aquarium and Yanbaru Forest in 3 Days
 slug: okinawa-churaumi-yanbaru-3-day-itinerary
 description: A 3-day northern Okinawa itinerary from JNTO: Churaumi Aquarium, Bise Fukugi lane, Hiji Otaki Falls, Yanbaru forest, mangrove canoeing and Nago.
 date: 2026-11-08
-updated: 2026-11-20
+updated: 2026-12-08
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_okinawa_hotels
 image_queries: Churaumi Aquarium whale shark | Hiji Falls Okinawa | Hirugi mangrove Okinawa Yanbaru | own photo: Okinawa airport welcome sign | own photo: hotel sign | own photo: hotel living room | own photo: view under cloud | own photo: view in sunshine
@@ -85,6 +85,18 @@ The stops are spread along the northern coast, so the transfers decide how much 
 | Mangrove park to NEO Park Okinawa | Drive | 30 minutes |
 | NEO Park to Nago Pineapple Park | Drive | 10 minutes |
 
+## What Okinawa's own tourism bureau adds
+
+JNTO's plan names the stops. The Okinawa Convention and Visitors Bureau (Visit Okinawa Japan) writes about the same region and changes three things you would otherwise get from one source.
+
+**The name of the karst park.** JNTO's plan calls it Daiseki Rinzan Park. The bureau says that {{fact:ovj_hedo}}. The bureau's wording marks the old name as the former one, so check which name a map or signpost uses before you navigate.
+
+**The way you get there.** JNTO gives bus routes for the aquarium, the falls and the mangroves. The bureau is more direct about the area as a whole: {{fact:ovj_drive}}. On the drive, {{fact:ovj_route70}}.
+
+**What else is nearby.** On the falls, {{fact:ovj_hiji}}. For the mangroves, {{fact:ovj_mangrove}}. For wildlife, {{fact:ovj_rail_center}}. And on the area itself, {{fact:ovj_yanbaru}}.
+
+{{note|Our view: if you can drive, the bureau's advice is the more practical one for the northern forest. If you cannot, JNTO's bus legs still reach the aquarium, the falls and the mangroves, but plan the park legs by taxi.}}
+
 ## Bus or rental car?
 
 Our view: the table shows why this plan splits into two kinds of days. Day 2 and day 3 mix a bus leg with a drive, so the choice depends on who is travelling and how much you want to do.
@@ -131,7 +143,7 @@ Our view: these are the ones to avoid.
 
 If you travel with children, our [family travel guide](traveling-to-japan-with-children.html) covers what to plan for.
 
-Last reviewed on 18 November 2026 against the JNTO itinerary cited in this guide.
+Last reviewed on 8 December 2026 against the JNTO itinerary and the Visit Okinawa Japan pages cited in this guide.
 
 ## How to adapt the plan
 
@@ -154,6 +166,14 @@ For the whole island at a glance, including routes, hot springs and how to link 
 If you are worried about earthquakes or typhoons, our [earthquake and typhoon safety guide](earthquake-and-typhoon-safety-for-visitors-in-japan.html) summarises what JNTO advises and how to plan around a storm.
 
 ## FAQ
+
+### When is typhoon season in Okinawa?
+
+The Okinawa bureau says that {{fact:ovj_typhoon}}. Build a spare day into this plan if you travel in those months.
+
+### Who do I call in an emergency in Okinawa?
+
+The bureau says that {{fact:ovj_emergency}}. It also notes that {{fact:ovj_english}}.
 
 ### How many days do you need in northern Okinawa?
 

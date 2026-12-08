@@ -41299,5 +41299,157 @@
    "hiroshima-things-to-do-first-time"
   ],
   "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_yanbaru",
+  "text": "Yanbaru means \"densely forested mountains\", is the northern part of the main island, and is largely protected within Yambaru National Park",
+  "claim": "OVJ Yanbaru",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "Yanbaru is the name of the northern area of Okinawa",
+   "densely forested mountains",
+   "Much of this biodiverse region is protected within Yambaru National Park"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_drive",
+  "text": "the Okinawa bureau says travelling to Yanbaru by car gives the most freedom, and driving is the best way to reach it from Naha",
+  "claim": "OVJ drive",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "Traveling here by car will give you the most freedom and enjoyment",
+   "Driving is the best way to get to the Yanbaru area from Naha"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_hedo",
+  "text": "Cape Hedo is the northernmost cape on the main island, and the ASMUI Spiritual Hikes limestone karst area (the former Daisekirinzan) is about a 5-minute drive inland from it",
+  "claim": "OVJ Hedo and ASMUI",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "Cape Hedo, the northernmost cape on the main island",
+   "ASMUI Spiritual Hikes (former Daisekirinzan)",
+   "about a 5-minute drive inland from the cape"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_route70",
+  "text": "on the return via Route 70 through Higashi Village you should drive slowly because there are many bends and Okinawa rails may be crossing the road",
+  "claim": "OVJ Route 70",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "drive slowly as there are many bends",
+   "Okinawa rails may be crossing the road"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_hiji",
+  "text": "Hiji Waterfall is the tallest waterfall on the main island of Okinawa, reached by a promenade through tree ferns and flowering plants",
+  "claim": "OVJ Hiji",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "Hiji Waterfall is the tallest waterfall on the main island of Okinawa",
+   "indigenous tree ferns"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_rail_center",
+  "text": "the Okinawa Rail Learning Center lets visitors observe the flightless Okinawa rail behind a glass enclosure, about a 30-minute drive east of Kunigami Forest Park",
+  "claim": "OVJ rail center",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "The Okinawa Rail Learning Center",
+   "a flightless bird native to the area",
+   "behind a glass enclosure"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_mangrove",
+  "text": "Gesashi Bay Mangrove Forest in southeastern Yanbaru has about 10 hectares of mangroves that can be explored on wooden walkways or a guided paddling excursion",
+  "claim": "OVJ mangrove",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): Yanbaru",
+  "source_url": "https://visitokinawajapan.com/destinations/okinawa-main-island/northern-okinawa-main-island/yanbaru",
+  "must_contain": [
+   "Gesashi Bay Mangrove Forest",
+   "10 hectares of mangroves along wooden walkways"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_typhoon",
+  "text": "typhoons are most common in August and September but can occur anytime between June and October, and the rainy season runs from early May to late June",
+  "claim": "OVJ typhoon",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): FAQ",
+  "source_url": "https://visitokinawajapan.com/plan-your-trip/faq",
+  "must_contain": [
+   "Typhoons are most common in August and September but can occur anytime between June and October",
+   "The rainy season starts from early May and runs until late June"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_emergency",
+  "text": "in an emergency in Okinawa you call 110 for the police, 119 for an ambulance or fire, and 118 for the coast guard",
+  "claim": "OVJ emergency numbers",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): FAQ",
+  "source_url": "https://visitokinawajapan.com/plan-your-trip/faq",
+  "must_contain": [
+   "Call 110 for the police, 119 for an ambulance or in the event of a fire, and 118 for the coast guard"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "ovj_english",
+  "text": "the Okinawa bureau says Japanese is the main language but some people speak English, and it is a good idea to check what language assistance is available when booking hotels and excursions",
+  "claim": "OVJ English",
+  "source_name": "Visit Okinawa Japan (Okinawa Convention and Visitors Bureau): FAQ",
+  "source_url": "https://visitokinawajapan.com/plan-your-trip/faq",
+  "must_contain": [
+   "Japanese is the main language spoken in Okinawa, but some people can speak English",
+   "check what language assistance is available when booking hotels and planning excursions"
+  ],
+  "topics": [
+   "okinawa-churaumi-yanbaru-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
  }
 ]
