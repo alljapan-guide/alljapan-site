@@ -3,7 +3,7 @@ title: Shirakami and Juniko in Tohoku: A 2-Day Scenic Train and Lakes Trip
 slug: shirakami-juniko-tohoku-2-day-itinerary
 description: A 2-day Tohoku itinerary from JNTO: the Gono Line Resort Shirakami train, the Juniko Twelve Lakes, Furofushi Onsen and the Senjojiki coast.
 date: 2026-11-07
-updated: 2026-11-19
+updated: 2026-12-08
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Gono Line Resort Shirakami train | Senjojiki Aomori
@@ -49,6 +49,14 @@ On the name, JNTO explains that {{fact:tsh_33}}.
 Along the walk, JNTO points to several sights. On the canyon, {{fact:tsh_canyon}}. On the blue lake, {{fact:tsh_aoike}}. And for autumn, {{fact:tsh_ochikuchi}}.
 
 Our [Kanazawa guide](kanazawa-things-to-do-first-time.html) and [Hokkaido itinerary](hokkaido-hot-springs-3-day-itinerary.html) cover other northern and western nature trips for comparison.
+
+## What the Tohoku tourism organization adds about the forest
+
+JNTO's plan names the lakes. The Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU) gives the scale and the practical detail. On the forest, it says that {{fact:tkf_shirakami}}. On the trail, {{fact:tkf_juniko_trail}}.
+
+The two sources give different pictures of the best season. JNTO points to autumn colour at Ochikuchi-no-ike, while the organization says that {{fact:tkf_aoike_season}}. Our view: the two statements are about different things, a spot for autumn trees and a pond whose colour depends on the sun, so plan a spring or summer visit for the blue and autumn for the leaves.
+
+By car, {{fact:tkf_aoike_drive}}.
 
 ## Day 1 evening: Furofushi Onsen
 
@@ -133,7 +141,7 @@ Our view: these are the ones worth avoiding.
 - **Packing the lakes into one hour.** The bus to Oku Juniko takes 15 minutes from the station, so count the walking on top of it.
 - **Leaving the coast for last without time.** Day 2 needs a 10-minute walk to Henashi Station, then trains of 3 and 40 minutes, so start early.
 
-Last reviewed on 19 November 2026 against the JNTO itinerary cited in this guide.
+Last reviewed on 8 December 2026 against the JNTO itinerary and the TRAVEL TO TOHOKU pages cited in this guide.
 
 ## FAQ
 

@@ -41844,5 +41844,220 @@
    "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
   ],
   "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_tanabata_late",
+  "text": "the Sendai Tanabata Festival is held centred on 7 August, one month later than 7 July when tanabata is celebrated elsewhere in Japan, over 6 to 8 August, and it is one of Tohoku's three main festivals",
+  "claim": "TOHOKU Tanabata date",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Sendai Tanabata Festival",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_10049.html",
+  "must_contain": [
+   "one month later than 7 July when tanabata is celebrated in other areas of Japan",
+   "one of Tohoku’s three main festivals",
+   "6 to 8 August"
+  ],
+  "topics": [
+   "tohoku-summer-festivals-itinerary",
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_tanabata_washi",
+  "text": "the main feature of the Sendai Tanabata Festival is decorations made from washi, and the decorations of each shopping district are judged with gold, silver and bronze placards",
+  "claim": "TOHOKU Tanabata washi",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Sendai Tanabata Festival",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_10049.html",
+  "must_contain": [
+   "decorations made from Washi",
+   "gold, silver, and bronze placards are awarded"
+  ],
+  "topics": [
+   "tohoku-summer-festivals-itinerary",
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_kanto_two",
+  "text": "the Akita Kanto Festival has a daytime event (Hiru Kanto) with competitions among groups and individuals, and a night event where kanto poles are lined along Kanto-odori Street",
+  "claim": "TOHOKU Kanto two parts",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Akita Kanto Festival",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_10031.html",
+  "must_contain": [
+   "the Hiru Kanto during the daytime and the Yoru Kanto during the night",
+   "Kanto Myogi-kai"
+  ],
+  "topics": [
+   "tohoku-summer-festivals-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_kanto_walk",
+  "text": "the Kanto Festival night venue is about a 10 minute walk from JR Akita Station, and the festival runs from August 3 to 6 each year",
+  "claim": "TOHOKU Kanto access",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Akita Kanto Festival",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_10031.html",
+  "must_contain": [
+   "About a 10 minute walk from JR Akita Station",
+   "August 3 to 6 every year"
+  ],
+  "topics": [
+   "tohoku-summer-festivals-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_omagari",
+  "text": "the Omagari fireworks competition is held on the fourth Saturday of August on the banks of the Omono River, and is described as one of Japan's top three fireworks festivals",
+  "claim": "TOHOKU Omagari",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): National Fireworks Competition Omagari Hanabi",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_10050.html",
+  "must_contain": [
+   "Every 4th Saturday of August",
+   "one of Japan’s top three fireworks festivals"
+  ],
+  "topics": [
+   "tohoku-summer-festivals-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_matsushima_views",
+  "text": "Matsushima Bay is dotted with some 260 islands and is one of Japan's three scenic views, and its four best viewpoints, the Shitaikan, are Mt. Otakamori, Mt. Tomiyama, Mt. Tamon and Ogidani highland",
+  "claim": "TOHOKU Shitaikan",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Matsushima Bay and the four best viewing locations",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1405.html",
+  "must_contain": [
+   "some 260 islands of various sizes",
+   "Mount Otakamori",
+   "Mount Tomiyama",
+   "Mount Tamon",
+   "Ogidani highland"
+  ],
+  "topics": [
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_matsushima_boat",
+  "text": "after the viewpoints, a pleasure boat ride through the islands is described as another popular attraction",
+  "claim": "TOHOKU Matsushima boat",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Matsushima Bay and the four best viewing locations",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1405.html",
+  "must_contain": [
+   "a pleasure boat ride through the islands is another popular attraction"
+  ],
+  "topics": [
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_zuihoden",
+  "text": "Zuihoden is the mausoleum of Date Masamune, founder of Sendai, built in 1637, destroyed by fire in the second world war and rebuilt in 1979 in its original Momoyama style",
+  "claim": "TOHOKU Zuihoden",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Date Masamune Mausoleum Zuihoden",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1438.html",
+  "must_contain": [
+   "mausoleum of Date Masamune",
+   "the present structure was built in 1979"
+  ],
+  "topics": [
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_zuihoden_access",
+  "text": "Zuihoden can be reached by the Loople Sendai city loop bus from JR Sendai Station in 15 minutes plus a 7 minute walk",
+  "claim": "TOHOKU Zuihoden access",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Date Masamune Mausoleum Zuihoden",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1438.html",
+  "must_contain": [
+   "15 minutes by city loop bus Loople Sendai from JR Sendai Station and 7 minutes on foot"
+  ],
+  "topics": [
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_castle",
+  "text": "Sendai Castle had no castle tower, said to avoid the warnings of Shogun Tokugawa Ieyasu, and today the reconstructed turrets and the Aoba Castle Museum remain, with a panoramic view from the main citadel ruins",
+  "claim": "TOHOKU Sendai Castle",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Sendai Castle ruins",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_100008.html",
+  "must_contain": [
+   "did not have a castle tower to avoid the warnings of Shogun Tokugawa Ieyasu",
+   "Aoba Castle Museum"
+  ],
+  "topics": [
+   "sendai-matsushima-akiu-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_shirakami",
+  "text": "Shirakami Sanchi is a UNESCO World Heritage site across Aomori and Akita with one of the world's largest primeval beech forests, over 130,000 hectares, of which 17,000 hectares are designated Natural Heritage",
+  "claim": "TOHOKU Shirakami size",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Shirakami Sanchi Mountain Range",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1659.html",
+  "must_contain": [
+   "one of the world’s largest primeval beech forests stretching over 130,000 hectares",
+   "17,000 hectares of which are designated Natural Heritage"
+  ],
+  "topics": [
+   "shirakami-juniko-tohoku-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_juniko_trail",
+  "text": "the Juniko Hiking Trail is the most popular path, a 40-minute circular trail from the Mori-no-Bussankan Kyororo souvenir shop passing Ao-Ike Pond, with shorter options such as a 20-minute return trail to the 400-year-old Mother Tree and a 15-minute trail to Kurokuma Falls",
+  "claim": "TOHOKU Juniko trail",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Shirakami Sanchi Mountain Range",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1659.html",
+  "must_contain": [
+   "40-minute circular trail",
+   "20-minute return trail",
+   "15-minute trail from the car park to Kurokuma Falls"
+  ],
+  "topics": [
+   "shirakami-juniko-tohoku-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_aoike_season",
+  "text": "the colour of Ao-Ike Pond varies with the season, the best season is said to be from April to August because of the high angle of the sun, and the reason for the blue water remains unsolved",
+  "claim": "TOHOKU Aoike season",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Aoike (Blue Pond)",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1464.html",
+  "must_contain": [
+   "the best season is said to be from April to August thanks to the high angle of the sun",
+   "The mystery of the pond’s blue water remains unsolved"
+  ],
+  "topics": [
+   "shirakami-juniko-tohoku-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkf_aoike_drive",
+  "text": "by car, Aoike is approx. 1 hour 15 minutes from Ajigasawa Interchange and 2 hours 45 minutes from Owani Hirosaki Interchange",
+  "claim": "TOHOKU Aoike drive",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Aoike (Blue Pond)",
+  "source_url": "https://www.tohokukanko.jp/en/attractions/detail_1464.html",
+  "must_contain": [
+   "Approx. 2 hours 45 minutes by car from Owani Hirosaki Interchange",
+   "Approx. 1 hour 15 minutes by car from Ajigasawa Interchange"
+  ],
+  "topics": [
+   "shirakami-juniko-tohoku-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-08"
  }
 ]

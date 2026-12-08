@@ -3,7 +3,7 @@ title: Tohoku Summer Festivals: Nebuta, Kanto and Tanabata in 3-5 Days
 slug: tohoku-summer-festivals-itinerary
 description: A 3-5 day Tohoku summer festival itinerary from JNTO: Aomori Nebuta, Akita Kanto and Sendai Tanabata dates, routes, Asamushi Onsen and Akiu Onsen.
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-08
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Akita Kanto Festival | Nebuta Warasse | Sendai Tanabata
@@ -63,6 +63,16 @@ On the decorations, JNTO says that {{fact:tfs_tan_decor}}. And on the programme,
 
 {{photo:3|Tanabata streamers in a Sendai shopping arcade}}
 
+## What the Tohoku tourism organization adds about the festivals
+
+JNTO gives the dates and the order. The Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU) describes what each festival is like to attend. On Sendai, it says that {{fact:tkf_tanabata_late}}. On what to look for, {{fact:tkf_tanabata_washi}}.
+
+For Akita, it explains the structure of the festival: {{fact:tkf_kanto_two}}. On getting there, {{fact:tkf_kanto_walk}}.
+
+It also lists a fireworks event in Akita that JNTO's plan does not use: {{fact:tkf_omagari}}. That date falls later in August than the three-festival route, so it would need a separate trip.
+
+{{note|Our view: the two sources agree on the festival dates. Use the organization's pages to decide how long to stay in each city, and confirm the year's dates on the organizers' pages before you book anything, because dates can change from year to year.}}
+
 ## An optional extra
 
 If you want to rest, JNTO suggests going out of the city. It says that {{fact:tfs_akiu}}.
@@ -86,6 +96,8 @@ If you want a guided festival tour or a cultural workshop, you can compare optio
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
 For the whole region at a glance, including routes, travel times and how to link the towns, see our [Tohoku travel guide](tohoku-travel-guide-sendai-aizu-aomori-and-beyond.html).
+
+Last reviewed on 8 December 2026 against the JNTO itinerary and the TRAVEL TO TOHOKU pages cited in this guide.
 
 ## FAQ
 

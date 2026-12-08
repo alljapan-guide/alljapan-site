@@ -3,7 +3,7 @@ title: Sendai, Matsushima and Akiu Onsen: A 3-Day Tohoku Itinerary
 slug: sendai-matsushima-akiu-3-day-itinerary
 description: A 3-day Sendai itinerary from JNTO: Aoba-dori and Date Masamune, a Matsushima Bay cruise and temples, then Akiu Onsen with waterfall and gorge walks.
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-08
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Matsushima Bay islands | Godaido Matsushima | Akiu Otaki Falls
@@ -52,6 +52,14 @@ After the cruise, JNTO suggests walking. On the first temple, {{fact:snd_godaido
 
 {{warn|Check cruise timetables and ticket details before you go, and watch the weather. A cruise can be cancelled in bad conditions, so keep a plan B for the temples.}}
 
+## What the Tohoku tourism organization adds
+
+JNTO sets the route. The Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU) names the best places to stand. On the bay, it says that {{fact:tkf_matsushima_views}}. And on the water, {{fact:tkf_matsushima_boat}}.
+
+For history in Sendai, it adds two sights. On the castle, {{fact:tkf_castle}}. On the mausoleum, {{fact:tkf_zuihoden}}. For getting there, {{fact:tkf_zuihoden_access}}. If you travel in August, note that {{fact:tkf_tanabata_late}}.
+
+{{note|Our view: the viewpoints are a good use of a clear morning on the bay day, and the mausoleum fits the first afternoon in Sendai. Check opening hours on each site's own page, because the organization's pages describe the sights, not this year's calendar.}}
+
 ## Day 3: Akiu Onsen
 
 JNTO's last day goes to the hot spring valley. For the route, {{fact:snd_akiu_route}}. On the town, {{fact:snd_akiu}}.
@@ -87,6 +95,8 @@ Read the cancellation terms and the meeting point before you book anything.
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
 For the whole region at a glance, including routes, travel times and how to link the towns, see our [Tohoku travel guide](tohoku-travel-guide-sendai-aizu-aomori-and-beyond.html).
+
+Last reviewed on 8 December 2026 against the JNTO itinerary and the TRAVEL TO TOHOKU pages cited in this guide.
 
 ## FAQ
 

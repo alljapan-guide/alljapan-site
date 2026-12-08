@@ -592,3 +592,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-08 強化: shiretoko-peninsula-3-day-itinerary / hokkaido-winter-2-day-itinerary
 - visit-hokkaido.jp「道東エリアガイド」から事実8件(hke_*)を追加・検証。初めての知床の勧め、八景、遊覧船(半島の先端・羅臼のクルーズ)、流氷砕氷船(オーロラ号・ガリンコ号)、流氷ウォーク、小清水原生花園。JNTOの計画との港・季節の違いを明記。冬の2日旅程にも砕氷船を1文追加。
 - 残りのJNTOのみ記事: 東北・九州・関東(横浜・千葉・伊豆大島)・山梨・新潟・富士五湖など。到達できる非JNTO出典が少なく、福岡(gofukuoka.jp)は403。
+
+## 2026-12-08 強化: tohoku-summer-festivals-itinerary / sendai-matsushima-akiu-3-day-itinerary / shirakami-juniko-tohoku-2-day-itinerary
+- tohokukanko.jp(東北観光推進機構 TRAVEL TO TOHOKU)の個別スポットページ9件から事実14件(tkf_*)を追加・検証: 仙台七夕(7月7日の1か月後・和紙飾り・審査)、秋田竿燈(昼夜の2部・会場への徒歩)、大曲の花火(8月第4土曜)、松島の四大観(260島)・遊覧船、瑞鳳殿(1637年・1979年再建)・仙台城跡、白神山地(13万ヘクタール・世界遺産17,000ha)、十二湖トレイル、青池の季節(4〜8月)・車でのアクセス。
+- 出典間の違い: 青池は青の見頃(公式: 4〜8月)とJNTOの紅葉の撮影地(落口の池)を区別して記載。
+- 東北の個別スポットURL(/en/attractions/detail_NNNN.html)は取得可。他にも十和田湖・弘前公園・乳頭温泉・角館等が同様に使える。
