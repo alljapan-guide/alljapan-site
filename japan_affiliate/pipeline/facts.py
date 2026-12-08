@@ -68,6 +68,25 @@ def _text(raw):
     return re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", raw))
 
 
+FETCH_DEADLINE_SECONDS = 90
+
+
+def read_with_deadline(resp, seconds=None, clock=None):
+    """Read a response in chunks and give up after `seconds` in total. The socket timeout only limits each wait,
+    so a site that sends a few bytes at a time could otherwise hold a CI run for a very long time."""
+    import time
+    clock = clock or time.monotonic
+    limit = clock() + (seconds or FETCH_DEADLINE_SECONDS)
+    chunks = []
+    while True:
+        chunk = resp.read(65536)
+        if not chunk:
+            return b"".join(chunks)
+        chunks.append(chunk)
+        if clock() > limit:
+            raise TimeoutError("page download exceeded the time limit")
+
+
 def default_fetch(url, tries=3, forbidden_retries=4):
     """GET a public page as text. Retries transient network errors; a 4xx (blocked or gone) is not retried,
     except 403 and redirect loops, which some sites (for example JR-West) return intermittently: retry with a growing pause."""
@@ -81,7 +100,7 @@ def default_fetch(url, tries=3, forbidden_retries=4):
     while True:
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", "replace")
+                return read_with_deadline(r).decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             transient = e.code == 403 or (e.code in (301, 302, 303, 307, 308) and "infinite loop" in str(e))
             if transient and forbidden_left > 0:
@@ -122,8 +141,8 @@ def verify(fetch=default_fetch, today=None, only=None):
         except Exception as e:  # network/HTTP errors must not silently verify
             ok, reason = False, f"fetch failed: {e}"
             # A timeout or refused connection says nothing about the page (some sites block the CI runner's network);
-            # an HTTP error such as 404 or a page that no longer matches does clear the check.
-            network_error = not isinstance(e, urllib.error.HTTPError)
+            # 403 and server errors are access problems of the same kind; an HTTP 404 or a page that no longer matches does clear the check.
+            network_error = not isinstance(e, urllib.error.HTTPError) or e.code in (403, 408, 429, 500, 502, 503, 504)
         if ok:
             f["verified_on"] = today.isoformat()
         elif network_error and is_fresh(f, today):

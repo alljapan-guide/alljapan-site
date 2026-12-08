@@ -65,6 +65,19 @@ def test_verify_network_error_keeps_a_fresh_check(tmp_path, monkeypatch):
     assert saved["x2"] is None  # an expired check does not
 
 
+def test_verify_blocked_access_keeps_a_fresh_check(tmp_path, monkeypatch):
+    import datetime
+    import urllib.error
+    p = tmp_path / "facts.json"
+    p.write_text(json.dumps([dict(FACT, verified_on="2026-12-06")]))
+    monkeypatch.setattr(F, "PATH", p)
+
+    def blocked(url):
+        raise urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+    F.verify(fetch=blocked, today=datetime.date(2026, 12, 7))
+    assert json.loads(p.read_text())[0]["verified_on"] == "2026-12-06"
+
+
 def test_verify_http_error_clears_the_check(tmp_path, monkeypatch):
     import datetime
     import urllib.error
@@ -76,6 +89,19 @@ def test_verify_http_error_clears_the_check(tmp_path, monkeypatch):
         raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
     F.verify(fetch=gone, today=datetime.date(2026, 12, 7))
     assert json.loads(p.read_text())[0]["verified_on"] is None
+
+
+def test_read_with_deadline_stops_a_slow_download():
+    import io
+    ticks = iter(range(0, 1000, 40))
+    body = io.BytesIO(b"x" * 300000)
+    try:
+        F.read_with_deadline(body, seconds=90, clock=lambda: next(ticks))
+    except TimeoutError:
+        pass
+    else:
+        raise AssertionError("slow download should time out")
+    assert F.read_with_deadline(io.BytesIO(b"abc"), seconds=90, clock=lambda: 0) == b"abc"
 
 
 def test_diagrams_render_all_types():

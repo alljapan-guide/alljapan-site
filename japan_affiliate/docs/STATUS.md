@@ -582,3 +582,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-08 強化: kanazawa-things-to-do-first-time
 - 新ホスト visitkanazawa.jp(金沢市観光協会)の「Getting Around」とFAQから事実10件(kzv_*)を追加・検証。市内の移動(2km圏のコンパクトさ・周遊バスの決済方法と運行間隔・一日券・雨のときのタクシー・配車アプリ)、桜・紅葉の時期、百万石まつり、能登の地震後の状況をFAQ含め追加。運賃・料金額は不使用。
 - 技術メモ: visitkanazawa.jp/en/faq は http:// へ301で転送されpythonのurllibで取得失敗するため、末尾スラッシュ付き(/en/faq/)をsource_urlに使用。
+
+## 2026-12-08 強化: hiroshima-souvenirs-momiji-manju / vegetarian-and-vegan-travel-in-japan / japan-halal-travel-guide(FAQ追加)
+- dive-hiroshima.com の「7つのご当地グルメ」「ベジタリアン・ヴィーガン・ムスリム向け飲食店」から事実7件(dg_*, dv_*)を追加・検証。土産記事に「その場で食べる/持ち帰る」節(牡蠣・あなご飯・西条の酒蔵)、菜食記事に広島の例(情報の日付明記・五葷・お好み焼きの食材)を追加。店舗名・金額は不使用。
+## 2026-12-08 CI修正その2(定期実行 #239 失敗)
+- #239: global.jr-central.co.jp が CI から 403 を返し、事実111件の検証日が消えて pipeline.build が失敗。403・408・429・5xx も「アクセス問題」として、90日以内の検証日を保持するよう変更(404・本文不一致は従来どおり消す)。
+- 取得の総時間上限(90秒)を追加(少しずつ送るサイトで実行が長引く問題への対策)。テスト45件通過。

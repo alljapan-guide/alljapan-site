@@ -41601,5 +41601,112 @@
    "kanazawa-things-to-do-first-time"
   ],
   "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dg_saijo",
+  "text": "Saijo, described by the Hiroshima guide as the sake capital of Japan, has a Sake Brewery Street where seven breweries gather, with a local sake hot pot and sweets made with sake lees",
+  "claim": "Dive Hiroshima Saijo",
+  "source_name": "Dive! Hiroshima Official Guide: Hiroshima gourmet trip! 7 must-try local delicacies",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38422/",
+  "must_contain": [
+   "Saijo, the sake capital of Japan",
+   "Saijo Sake Brewery Street, where seven sake breweries are gathered",
+   "sweets made with sake lees"
+  ],
+  "topics": [
+   "hiroshima-souvenirs-momiji-manju"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dg_oyster",
+  "text": "the Hiroshima guide says Hiroshima has the highest oyster production in the country, available all year, with a winter peak",
+  "claim": "Dive Hiroshima oysters",
+  "source_name": "Dive! Hiroshima Official Guide: Hiroshima gourmet trip! 7 must-try local delicacies",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38422/",
+  "must_contain": [
+   "Hiroshima boasts the highest oyster production in the country",
+   "the peak season is in winter"
+  ],
+  "topics": [
+   "hiroshima-souvenirs-momiji-manju"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dg_conger",
+  "text": "conger eel rice is described as a staple of Miyajima sightseeing, rice cooked in broth made from conger eel bones and topped with grilled conger eel",
+  "claim": "Dive Hiroshima conger eel",
+  "source_name": "Dive! Hiroshima Official Guide: Hiroshima gourmet trip! 7 must-try local delicacies",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38422/",
+  "must_contain": [
+   "Conger eel rice",
+   "rice cooked in broth made from conger eel bones"
+  ],
+  "topics": [
+   "hiroshima-souvenirs-momiji-manju",
+   "itsukushima-miyajima-guide"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dv_asof",
+  "text": "the Hiroshima guide says the number of restaurants and accommodations that take vegetarian, vegan and Muslim requests has been increasing, and dates its own restaurant information to March 2025",
+  "claim": "Dive Hiroshima diet info date",
+  "source_name": "Dive! Hiroshima Official Guide: restaurants for vegetarians, vegans and Muslims",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38511/",
+  "must_contain": [
+   "has been gradually increasing",
+   "This information is current as of March 2025"
+  ],
+  "topics": [
+   "vegetarian-and-vegan-travel-in-japan"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dv_okonomi",
+  "text": "the Hiroshima guide notes that okonomiyaki normally contains eggs and meat, and lists a restaurant that also caters to vegetarians, vegans and gluten-free diets",
+  "claim": "Dive Hiroshima okonomiyaki diet",
+  "source_name": "Dive! Hiroshima Official Guide: restaurants for vegetarians, vegans and Muslims",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38511/",
+  "must_contain": [
+   "okonomiyaki contains ingredients such as eggs and meat",
+   "gluten-free diets"
+  ],
+  "topics": [
+   "vegetarian-and-vegan-travel-in-japan"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dv_pungent",
+  "text": "one Chinese vegetarian restaurant listed in Hiroshima serves almost all its menu to vegetarians and vegans, does not use the five pungent vegetables such as chives, garlic or onions, and uses eggs in some dishes",
+  "claim": "Dive Hiroshima pungent vegetables",
+  "source_name": "Dive! Hiroshima Official Guide: restaurants for vegetarians, vegans and Muslims",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38511/",
+  "must_contain": [
+   "five pungent vegetables such as chives, garlic, or onions",
+   "Some dishes use eggs"
+  ],
+  "topics": [
+   "vegetarian-and-vegan-travel-in-japan"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "dv_map",
+  "text": "the Hiroshima guide links a map of vegetarian and Muslim friendly restaurants supervised by the Hiroshima Convention and Visitors Bureau",
+  "claim": "Dive Hiroshima restaurant map",
+  "source_name": "Dive! Hiroshima Official Guide: restaurants for vegetarians, vegans and Muslims",
+  "source_url": "https://dive-hiroshima.com/en/feature/feature-38511/",
+  "must_contain": [
+   "Map of restaurants in Hiroshima that are vegetarian and Muslim friendly, supervised by the Hiroshima Convention and Visitors Bureau"
+  ],
+  "topics": [
+   "vegetarian-and-vegan-travel-in-japan",
+   "japan-halal-travel-guide"
+  ],
+  "verified_on": "2026-12-08"
  }
 ]

@@ -3,7 +3,7 @@ title: Vegetarian and Vegan Travel in Japan: How to Eat Well and Order Right
 slug: vegetarian-and-vegan-travel-in-japan
 description: How to eat vegetarian or vegan in Japan: hidden dashi, how to order, shojin ryori, convenience store options and restaurant stickers, using the JNTO guide.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-08
 cluster: food
 affiliates: trip_things | klook | viator
 image_queries: shojin ryori Buddhist temple cuisine | onigiri rice balls convenience store Japan | zaru soba
@@ -60,6 +60,14 @@ Our view: use a portal to find a few places in each city you will visit, then ch
 
 Our view: a workable day looks like this. Breakfast is a convenience store meal with fruit, a plain rice ball and a pastry that you have checked for egg and dairy. Lunch is at a restaurant you found on a portal the night before, with a photo menu so that you can point. In the afternoon you snack on edamame or roasted nuts. Dinner is the one meal worth booking in advance, with your dietary card ready. This rhythm keeps the risk to one or two meals a day, and it leaves you free to wander without stopping to decode every sign.
 
+## One city's example: how Hiroshima's official guide handles it
+
+JNTO gives the national picture. A city guide shows what that looks like on the ground. Hiroshima's official guide (Dive! Hiroshima) says that {{fact:dv_asof}}. Its notes also show where a dish and a diet clash. On Hiroshima's signature food, {{fact:dv_okonomi}}.
+
+It lists one vegetarian Chinese restaurant with a detail that matters to some Buddhist and Hindu diets: {{fact:dv_pungent}}. Its further reading is a map: {{fact:dv_map}}.
+
+{{note|Our view: the guide dates its own restaurant information, which is a good habit to copy. Treat any restaurant list as a starting point, and confirm today's menu and ingredients with the restaurant before you travel.}}
+
 ## Halal and kosher travellers
 
 The JNTO page also touches on other diets. It notes that {{fact:vg_halal}}. For halal travel in detail, see our [halal travel guide](japan-halal-travel-guide.html).
@@ -75,6 +83,8 @@ If you want help, you can look at food tours and cooking classes on {{aff:trip_t
 For the four main ramen types, regional styles and how to use a ticket machine, see our [ramen guide](japanese-ramen-guide-types-and-how-to-order.html).
 
 JNTO notes traditional vegetarian styles of sushi, which our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html) explains.
+
+Last reviewed on 8 December 2026 against the JNTO pages and the Dive! Hiroshima official guide cited in this guide.
 
 ## FAQ
 

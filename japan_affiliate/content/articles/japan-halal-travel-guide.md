@@ -109,6 +109,10 @@ No. JNTO says that cooking sake, mirin and soy sauce form the basis of many seas
 
 JNTO says halal-certified groceries are mostly frozen meat, spices and other single products, and that the average supermarket does not stock halal products.
 
+### Is there a halal or vegetarian restaurant map for Hiroshima?
+
+Hiroshima's official guide says that {{fact:dv_map}}. It dates its own restaurant information, so confirm each listing before you go.
+
 ### Does Kyoto have its own halal list?
 
 Yes. The Kyoto City Tourism Association says that {{fact:kmu_certified}}. It is a local list, so JNTO's note that there is no central national agency still applies.

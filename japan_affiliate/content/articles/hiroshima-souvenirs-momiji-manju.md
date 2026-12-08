@@ -3,7 +3,7 @@ title: Hiroshima Souvenirs: Momiji Manju and Local Sweets
 slug: hiroshima-souvenirs-momiji-manju
 description: What to buy in Hiroshima, from JNTO: momiji manju, shakushi rice crackers, monaka, oyster crackers, lemon cakes and sake sweets, plus Miyajima carving.
 date: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-08
 cluster: shopping
 affiliates: klook | viator
 image_queries: Momiji manju | Oyster Hiroshima kaki | Saijo sake brewery
@@ -55,6 +55,12 @@ Two regional products show up in the sweets.
 
 {{warn|Sake sweets contain sake. If you are buying for someone who avoids alcohol, read the label, and see our [halal travel guide](japan-halal-travel-guide.html) for how alcohol can appear in Japanese food.}}
 
+## Eat it there, or take it home?
+
+Some of Hiroshima's best-known products are better eaten on the spot. Hiroshima's official guide (Dive! Hiroshima) says that {{fact:dg_oyster}}, and that {{fact:dg_conger}}. Those are meals, not gifts.
+
+Sake is the exception that travels. The same guide says that {{fact:dg_saijo}}. Our view: if you want a bottle or a sake-lees sweet, a stop in Saijo lets you compare breweries before you choose, and it fits better than buying at the airport on the last day.
+
 ## Miyajima crafts
 
 Not every souvenir is edible. On Miyajima, JNTO notes that {{fact:mj2_bori}}. It also says that {{fact:mj2_hiroshige}}.
@@ -82,6 +88,8 @@ You can look at guided tours and tickets for the Hiroshima area on {{aff:klook|K
 {{pick|If you only buy one thing, our editorial pick is a box of momiji manju from Miyajima, plus a pack of crackers for anyone who does not like sweets. This is our view, based on the JNTO list.}}
 
 The maple leaf that gives momiji manju its name is at its best in autumn; see our [Hiroshima in autumn: a 2-day itinerary](hiroshima-autumn-2-day-itinerary.html).
+
+Last reviewed on 8 December 2026 against the JNTO pages and the Dive! Hiroshima official guide cited in this guide.
 
 ## FAQ
 
