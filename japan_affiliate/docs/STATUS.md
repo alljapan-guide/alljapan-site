@@ -568,3 +568,6 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 症状: 定期実行 #237 が「pipeline.build」で失敗(shimanami-cycle.or.jp と oideya.gr.jp の事実21件が「90日以内に未検証」)。#235 も同じ原因で「Verify facts」が約45分停止。GitHubランナーからこの2ホストへ接続がタイムアウトする(ローカル経由では取得でき、全件OK)。
 - 修正(pipeline/facts.py): ①ネットワーク障害(タイムアウト・接続拒否)のとき、直近90日以内の検証日は消さない(HTTPエラー・本文不一致は従来どおり消す)。結果は「失敗」のまま報告し、90日で失効する点は変えない。②同じURLの取得失敗は1回だけ待つ(実行時間の短縮)。テスト2件を追加(43件通過)。
 - 運用: これらのホストの事実は、ローカルでの全件検証(約90日以内ごと)で更新する。
+
+## 2026-12-08 許可ホストの訂正(オーナー依頼で調査)
+- 正しいホスト: dive-hiroshima.com(wwwなし)、visitkanazawa.jp、visitokinawajapan.com(.jpではなく.com)、gofukuoka.jp(yokanavi.com が転送される先)。環境の許可リストと config/site.json の official_domains に追加。到達確認: 広島・金沢・沖縄は200、福岡は許可反映待ち。
