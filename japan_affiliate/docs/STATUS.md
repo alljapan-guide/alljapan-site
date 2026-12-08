@@ -588,3 +588,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-08 CI修正その2(定期実行 #239 失敗)
 - #239: global.jr-central.co.jp が CI から 403 を返し、事実111件の検証日が消えて pipeline.build が失敗。403・408・429・5xx も「アクセス問題」として、90日以内の検証日を保持するよう変更(404・本文不一致は従来どおり消す)。
 - 取得の総時間上限(90秒)を追加(少しずつ送るサイトで実行が長引く問題への対策)。テスト45件通過。
+
+## 2026-12-08 強化: shiretoko-peninsula-3-day-itinerary / hokkaido-winter-2-day-itinerary
+- visit-hokkaido.jp「道東エリアガイド」から事実8件(hke_*)を追加・検証。初めての知床の勧め、八景、遊覧船(半島の先端・羅臼のクルーズ)、流氷砕氷船(オーロラ号・ガリンコ号)、流氷ウォーク、小清水原生花園。JNTOの計画との港・季節の違いを明記。冬の2日旅程にも砕氷船を1文追加。
+- 残りのJNTOのみ記事: 東北・九州・関東(横浜・千葉・伊豆大島)・山梨・新潟・富士五湖など。到達できる非JNTO出典が少なく、福岡(gofukuoka.jp)は403。
