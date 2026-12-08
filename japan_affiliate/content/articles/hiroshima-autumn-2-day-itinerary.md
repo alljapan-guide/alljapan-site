@@ -3,7 +3,7 @@ title: Hiroshima in Autumn: A 2-Day Itinerary for Miyajima Maple Leaves
 slug: hiroshima-autumn-2-day-itinerary
 description: A 2-day Hiroshima autumn itinerary from JNTO: Miyajima maple leaves, Itsukushima-jinja, Mt. Misen, the Peace Memorial Park, Shukkeien Garden and okonomiyaki.
 date: 2026-11-09
-updated: 2026-11-16
+updated: 2026-12-08
 cluster: itineraries
 affiliates: trip_hiroshima_hotels | trip_things | klook | viator
 image_queries: Momijidani Miyajima autumn | Shukkeien Garden Hiroshima | Hiroshima Castle
@@ -29,6 +29,14 @@ Our view: do the island first, while you have the most energy for walking, and k
 For the main route from Kansai, JNTO says that {{fact:hra_osaka}}.
 
 Our view: if you also plan Kyoto and Osaka, our [Golden Route plan](golden-route-2-week-japan-itinerary.html) shows where Hiroshima fits, and our [Osaka itinerary](osaka-3-day-itinerary.html) covers the city on the way. You can compare Hiroshima hotels on {{aff:trip_hiroshima_hotels|Trip.com}}.
+
+## What Hiroshima's own guide adds on getting around
+
+JNTO gives you the Shinkansen and the ferry. The Hiroshima city and prefecture guide (Dive! Hiroshima) describes the local network around them. It says that {{fact:dh_jr_lines}}. If you land at the airport instead, {{fact:dh_airport_bus}}.
+
+It also lists two boat options that the JNTO plan does not mention. One is {{fact:dh_fast_ship}}. The other is a limited-time route: {{fact:dh_blue_line}}. For a sightseeing taxi, {{fact:dh_taxi_trip}}.
+
+{{note|Our view: for this two-day plan the JR line and the ferry from Miyajimaguchi remain the simplest route. The boat from Peace Memorial Park suits people who would rather skip the train transfer, but check the operator's timetable and season before you build a day around it.}}
 
 ## Day 1: Miyajima
 
@@ -122,7 +130,7 @@ items: Mid to late November=Momijidani Park maples turn red | Late November=The 
 - **Walking everything in the city.** JNTO lists the Hiroden Tram from Hiroshima Station and the Meipuru-pu Bus between the park and Shukkeien Garden. Our view: use them, and save your legs for the island.
 - **Leaving the return to the end.** Check the last ferry and the ropeway's last run on the day, since they set the limit for your afternoon.
 
-Last reviewed on 16 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 8 December 2026 against the JNTO pages and the Dive! Hiroshima official guide cited in this guide.
 
 ## Where to stay and what to book
 

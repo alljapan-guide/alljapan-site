@@ -571,3 +571,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-08 許可ホストの訂正(オーナー依頼で調査)
 - 正しいホスト: dive-hiroshima.com(wwwなし)、visitkanazawa.jp、visitokinawajapan.com(.jpではなく.com)、gofukuoka.jp(yokanavi.com が転送される先)。環境の許可リストと config/site.json の official_domains に追加。到達確認: 広島・金沢・沖縄は200、福岡は許可反映待ち。
+
+## 2026-12-08 強化: hiroshima-autumn-2-day-itinerary / itsukushima-miyajima-guide
+- 新ホスト dive-hiroshima.com(広島市・県観光連盟の公式ガイド)から事実8件(dh_*)を追加・検証: JR線構成・空港シャトル・宮島-呉ブルーライン(期間限定)・平和記念公園発の船・タクシートリップ・宮島口発の散策コース・水族館・大正院(Daisho-in)。2記事に反映(JNTOのみだった秋の2日旅程に地域の移動情報、宮島ガイドに港側の補足)。
+- 福岡 gofukuoka.jp は許可追加後も403(反映待ちまたはサイト側拒否)。次回再確認。

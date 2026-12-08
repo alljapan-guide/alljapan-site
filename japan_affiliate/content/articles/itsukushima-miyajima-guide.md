@@ -3,7 +3,7 @@ title: Itsukushima Shrine and Miyajima: Visiting the Floating Torii
 slug: itsukushima-miyajima-guide
 description: How to get to Miyajima from Hiroshima, when the floating torii looks its best, and what else to see: Daishoin, Senjokaku, the pagoda and Mt. Misen, using JNTO.
 date: 2026-10-28
-updated: 2026-11-30
+updated: 2026-12-08
 cluster: itineraries
 affiliates: klook | booking | trip_hiroshima_hotels
 image_queries: Itsukushima Shrine floating torii Miyajima | Gojunoto Miyajima pagoda | Senjokaku Miyajima | Miyajima Mount Misen ropeway
@@ -74,6 +74,12 @@ JNTO says that {{fact:mj2_pagoda}}.
 
 {{photo:3|The five-story pagoda on Miyajima}}
 
+## Beyond the shrine on the harbour side
+
+Hiroshima's official guide (Dive! Hiroshima) sketches a half-day walk that starts at Miyajimaguchi Station, for visitors who want more than the shrine. It says that {{fact:dh_miyajima_course}}. On the aquarium, {{fact:dh_aquarium}}.
+
+If the weather turns or the tide is wrong for photographs, this is a sensible fallback. For a different way across, {{fact:dh_blue_line}}.
+
 ## Mt. Misen
 
 JNTO says that {{fact:mj2_ropeway}}. Our view: if the weather is clear and you have time after the shrine, the ropeway is the best way to see how the island sits in the bay. Check the ropeway's own operating information on the day.
@@ -104,7 +110,7 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 To fit the island into a two-day autumn trip with the Peace Memorial Park, see our [Hiroshima in autumn: a 2-day itinerary](hiroshima-autumn-2-day-itinerary.html).
 
-Last reviewed on 30 November 2026 against the JNTO, Japan Rail Pass and JR-West pages cited in this guide.
+Last reviewed on 8 December 2026 against the JNTO, Japan Rail Pass, JR-West and Dive! Hiroshima pages cited in this guide.
 
 ## FAQ
 
