@@ -42059,5 +42059,129 @@
    "shirakami-juniko-tohoku-2-day-itinerary"
   ],
   "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_apple",
+  "text": "the organization says Aomori prefecture produces about 60 percent of the nation's apples and Yamagata about 70 percent of its cherries",
+  "claim": "TKD apple cherry",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "Aomori prefecture is responsible for about 60 percent of the nation",
+   "production of apples",
+   "Yamagata prefecture produces about 70 percent of Japan"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_pick",
+  "text": "fruit-picking seasons it gives include June for cherries in Yamagata, July to October for peaches in Fukushima and December to June for strawberries in Miyagi",
+  "claim": "TKD picking seasons",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "June is the best season for the pick-your-own cherry experiences",
+   "Pick-your-own peach experiences are available from July to October",
+   "The picking season is from December to June each year"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_pear",
+  "text": "Yamagata produces about 60 percent of the nation's western pears, the La France variety is in season from autumn to winter, and jellies, jams and preserves made from it come in gift packaging",
+  "claim": "TKD pear gifts",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "Yamagata prefecture produces about 60 percent of the nation",
+   "western pears"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_zunda",
+  "text": "zunda-mochi is a Sendai specialty of rice cake covered in a light green paste of mashed edamame and sugar, and zunda sweets such as milkshakes and parfaits are also available",
+  "claim": "TKD zunda",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "Zunda-mochi rice cake is a local delicacy of Sendai city",
+   "milkshakes and parfaits"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_yubeshi",
+  "text": "yubeshi is a local sweet found across Tohoku, with walnut yubeshi the most popular and Fukushima known for a triangular one filled with azuki bean paste",
+  "claim": "TKD yubeshi",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "a square-shaped sticky rice cake with walnut pieces",
+   "is the most popular in all of Tohoku",
+   "Fukushima is known for a triangular Yubeshi"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_sasa",
+  "text": "sasa dango, a Niigata sweet, is glutinous rice balls kneaded with yomogi, filled with sweet azuki paste and wrapped in bamboo leaves",
+  "claim": "TKD sasa dango",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "Sasa Dango is a popular sweet in Niigata prefecture",
+   "filled with sweet Azuki bean paste"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_hirosaki_pie",
+  "text": "central Hirosaki has over 50 cafes and shops offering local apple pies, with a guide to them available from the city information centre",
+  "claim": "TKD apple pie",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku's delicious fruits and local sweets",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_34.html",
+  "must_contain": [
+   "over 50 cafes and shops offering a range of local apple pies",
+   "guide to Hirosaki",
+   "information centre"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "tkd_sake",
+  "text": "Tohoku has 300 independent sake breweries, and many offer tours and tasting experiences",
+  "claim": "TKD sake",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Sake and wine in Tohoku",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_35.html",
+  "must_contain": [
+   "Tohoku is home to 300 independent sake breweries",
+   "Many breweries in the region offer tours and tasting experiences"
+  ],
+  "topics": [
+   "tohoku-souvenirs"
+  ],
+  "verified_on": "2026-12-08"
  }
 ]

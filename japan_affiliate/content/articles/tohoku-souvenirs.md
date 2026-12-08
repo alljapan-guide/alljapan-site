@@ -3,7 +3,7 @@ title: Tohoku Souvenirs: Popular Gifts from Northern Japan
 slug: tohoku-souvenirs
 description: Tohoku souvenirs from JNTO: Namahage Manju and morokoshi from Akita, Kingyo Nebuta from Aomori, Koiwai Farm treats from Iwate and Hanagori from Yamagata.
 date: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-08
 cluster: shopping
 affiliates: klook | viator
 image_queries: Namahage Akita | Nebuta Matsuri Aomori lantern | Koiwai Farm Iwate | Tsuruoka Yamagata
@@ -74,6 +74,16 @@ The maker has a long record. JNTO says that {{fact:th_kimuraya}}. For buying, it
 
 Our view: Hanagori is the gift to choose if you want something that looks different from everything else in your luggage. The contrast between the crunchy shell and the soft inside is its selling point, so eat one yourself before you pick a box for someone else.
 
+## Beyond the packaged boxes: fruit, regional sweets and sake
+
+JNTO's picks are boxed sweets with a story. The Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU) covers what the region grows and brews, and it widens the choice. On fruit, it says that {{fact:tkd_apple}}. For visiting a farm, {{fact:tkd_pick}}. Fruit that travels well comes as preserves: {{fact:tkd_pear}}.
+
+For sweets that are not boxed gifts, it points to specialties of single cities. In Sendai, {{fact:tkd_zunda}}. Across the region, {{fact:tkd_yubeshi}}. In Niigata, {{fact:tkd_sasa}}. In Hirosaki, {{fact:tkd_hirosaki_pie}}.
+
+On drink, it says that {{fact:tkd_sake}}.
+
+{{note|Our view: fresh fruit and soft rice sweets are best eaten where you buy them, so for a gift to carry home choose the preserves, the dry sweets and the sake the organization mentions. The festival boxes above are the better last-minute purchase, since they are sold at airports and large stations.}}
+
 ## Which gift suits whom
 
 | If you want | Look at |
@@ -96,6 +106,8 @@ If you have already bought sweets in the west, compare them with our guides to [
 If you would rather join a guided tour of the north, you can look at options on {{aff:klook|Klook}} or {{aff:viator|Viator}}. Read the itinerary, the group size and the cancellation terms before you book.
 
 For the whole region at a glance, including routes, travel times and how to link the towns, see our [Tohoku travel guide](tohoku-travel-guide-sendai-aizu-aomori-and-beyond.html).
+
+Last reviewed on 8 December 2026 against the JNTO pages and the TRAVEL TO TOHOKU dining pages cited in this guide.
 
 ## FAQ
 
