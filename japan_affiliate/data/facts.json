@@ -41451,5 +41451,155 @@
    "okinawa-churaumi-yanbaru-3-day-itinerary"
   ],
   "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_compact",
+  "text": "most major tourist spots in Kanazawa are within a 2 km radius of Kanazawa Castle Park, and because of narrow alleys and limited parking the association recommends local buses, the sightseeing loop buses or the public bike-sharing service Machi-nori",
+  "claim": "KZ compact",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): FAQ",
+  "source_url": "https://visitkanazawa.jp/en/faq/",
+  "must_contain": [
+   "Most major tourist spots in Kanazawa are within a 2km radius of Kanazawa Castle Park",
+   "we recommend using local buses, sightseeing loop buses, or the public bike-sharing service"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_onedaypass",
+  "text": "a one-day pass allows unlimited rides within central Kanazawa on local buses, the Kanazawa Loop Bus and the Kanazawa Flat Bus, and there are also a Light-up Bus on Saturday evenings and a Shopping Bus on weekends and holidays",
+  "claim": "KZ one day pass",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): FAQ",
+  "source_url": "https://visitkanazawa.jp/en/faq/",
+  "must_contain": [
+   "allowing unlimited rides within central Kanazawa on local buses, the Kanazawa Loop Bus, and the Kanazawa Flat Bus",
+   "the Kanazawa Light-up Bus, operating on Saturday evenings"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_loop_pay",
+  "text": "the Kanazawa Loop Bus accepts cash, nationwide transport IC cards such as Suica, PASMO and ICOCA, contactless credit cards by touch, and the one-day pass",
+  "claim": "KZ loop bus payment",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): Getting Around in Kanazawa",
+  "source_url": "https://visitkanazawa.jp/en/getting-around-kanazawa",
+  "must_contain": [
+   "Accepted Payments",
+   "Nationwide Transportation IC Cards",
+   "Contactless Credit Cards"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_loop_routes",
+  "text": "the Right Loop Bus runs every 15 minutes from 8:30 AM to 6:00 PM and the Left Loop Bus every 20 minutes from 8:38 AM to 5:58 PM, both from Kanazawa Station East Gate",
+  "claim": "KZ loop routes",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): Getting Around in Kanazawa",
+  "source_url": "https://visitkanazawa.jp/en/getting-around-kanazawa",
+  "must_contain": [
+   "Runs every 15 minutes from 8:30AM to 6:00 PM",
+   "Runs every 20 minutes from 8:38AM to 5:58PM"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_showers",
+  "text": "the association says Kanazawa is famous for sudden coastal showers, and recommends a taxi if you travel with large suitcases, in a group or in the rain",
+  "claim": "KZ showers taxi",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): Getting Around in Kanazawa",
+  "source_url": "https://visitkanazawa.jp/en/getting-around-kanazawa",
+  "must_contain": [
+   "Kanazawa is famous for its sudden coastal showers",
+   "large suitcases, moving in a group, or caught in the rain"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_ridehail",
+  "text": "ride-hailing services such as Uber and GO Taxi are available in Kanazawa, with app requests and cashless payment",
+  "claim": "KZ ride-hailing",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): Getting Around in Kanazawa",
+  "source_url": "https://visitkanazawa.jp/en/getting-around-kanazawa",
+  "must_contain": [
+   "Uber and GO Taxi are available in Kanazawa"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_walk",
+  "text": "walking times given include about 15 minutes from Kanazawa Station to Omicho Market, 3 minutes from Kenrokuen to the 21st Century Museum, and 20 minutes from Kenrokuen to Higashi Chaya District",
+  "claim": "KZ walking",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): Getting Around in Kanazawa",
+  "source_url": "https://visitkanazawa.jp/en/getting-around-kanazawa",
+  "must_contain": [
+   "Kanazawa Station ⇄ Omicho Market Approx. 15 minutes",
+   "Approx. 3 minutes"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_seasons",
+  "text": "the association says cherry blossoms in Kanazawa usually start blooming in early to mid-April and peak about a week later, and autumn leaves are typically best from late November to early December",
+  "claim": "KZ seasons",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): FAQ",
+  "source_url": "https://visitkanazawa.jp/en/faq/",
+  "must_contain": [
+   "Cherry blossoms usually start blooming in early to mid-April",
+   "late November to early December"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_hyaku",
+  "text": "the Hyakumangoku Festival, Kanazawa biggest festival, is held over three days in early June with traffic restrictions in the city on the day of the parade",
+  "claim": "KZ festival",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): FAQ",
+  "source_url": "https://visitkanazawa.jp/en/faq/",
+  "must_contain": [
+   "Hyakumangoku Festival, held over three days in early June",
+   "Traffic restrictions are enforced throughout the city on the day of the parade"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
+ },
+ {
+  "id": "kzv_noto",
+  "text": "the association says the Noto region was heavily affected by the January 2024 earthquake, many services have resumed, some Oku-Noto and Suzu areas are still recovering, and some roads are closed to general vehicles",
+  "claim": "KZ Noto",
+  "source_name": "Kanazawa City Tourism Association (VISIT KANAZAWA): FAQ",
+  "source_url": "https://visitkanazawa.jp/en/faq/",
+  "must_contain": [
+   "heavily affected by the Noto Peninsula Earthquake in January 2024",
+   "some roads in the Oku-Noto area remain closed to general vehicles"
+  ],
+  "topics": [
+   "kanazawa-things-to-do-first-time"
+  ],
+  "verified_on": "2026-12-08"
  }
 ]

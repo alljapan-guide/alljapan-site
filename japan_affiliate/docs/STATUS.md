@@ -578,3 +578,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 
 ## 2026-12-08 強化: okinawa-churaumi-yanbaru-3-day-itinerary
 - 新ホスト visitokinawajapan.com(沖縄観光コンベンションビューロー公式)のやんばるページとFAQから事実10件(ovj_*)を追加・検証。JNTOが「Daiseki Rinzan Park」と呼ぶ場所を、公式は「ASMUI Spiritual Hikes(former Daisekirinzan)」と表記する点を明記。移動(公式は車を推奨、JNTOはバス路線)、国頭の見どころ、台風・梅雨の時期、緊急番号をFAQに追加。
+
+## 2026-12-08 強化: kanazawa-things-to-do-first-time
+- 新ホスト visitkanazawa.jp(金沢市観光協会)の「Getting Around」とFAQから事実10件(kzv_*)を追加・検証。市内の移動(2km圏のコンパクトさ・周遊バスの決済方法と運行間隔・一日券・雨のときのタクシー・配車アプリ)、桜・紅葉の時期、百万石まつり、能登の地震後の状況をFAQ含め追加。運賃・料金額は不使用。
+- 技術メモ: visitkanazawa.jp/en/faq は http:// へ301で転送されpythonのurllibで取得失敗するため、末尾スラッシュ付き(/en/faq/)をsource_urlに使用。

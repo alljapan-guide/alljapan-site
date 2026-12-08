@@ -3,7 +3,7 @@ title: Things to Do in Kanazawa for First-Timers: Gardens, Crafts and Food
 slug: kanazawa-things-to-do-first-time
 description: What to do in Kanazawa and Ishikawa using JNTO: Kenrokuen, Higashi Chaya, Omicho Market, crafts, food, seasons and the shinkansen from Tokyo.
 date: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-08
 cluster: itineraries
 affiliates: trip_things | klook | viator
 image_queries: Kenrokuen Garden Kanazawa | Higashi Chaya District Kanazawa | Omicho Market Kanazawa | Kanazawa Castle Ishikawa Gate
@@ -66,6 +66,18 @@ For tofu, JNTO adds that {{fact:kz_katatofu}}. On the coast, it says that {{fact
 
 Our [ekiben guide](japan-ekiben-guide.html) explains how to buy a station bento for the shinkansen ride there.
 
+## Getting around the city: what the local tourism association says
+
+JNTO and JR-West get you to Kanazawa. The Kanazawa City Tourism Association (VISIT KANAZAWA) covers the part after the station, and its advice is practical. It says that {{fact:kzv_compact}}. On walking, {{fact:kzv_walk}}.
+
+For the buses, {{fact:kzv_onedaypass}}. The Loop Bus is the one most visitors use, and on payment, {{fact:kzv_loop_pay}}. On timing, {{fact:kzv_loop_routes}}.
+
+Payment options are set city by city, so treat each city's own transit page as the rule for that city. Our [IC card guide](japan-ic-card-guide.html) explains how the cards work more widely.
+
+If the weather turns, the association says that {{fact:kzv_showers}}. On apps, {{fact:kzv_ridehail}}.
+
+{{note|Our view: with attractions this close together, a one-day bus pass is useful only if you plan several rides, and the walking times above may beat waiting for a bus on the short hops. Decide by counting your rides for the day.}}
+
 ## The seasons in Ishikawa
 
 JNTO describes the year in some detail. In spring, {{fact:kz_spring}}. In summer, {{fact:kz_summer}}. In autumn, {{fact:kz_autumn}}. And in winter, {{fact:kz_winter}}.
@@ -100,9 +112,17 @@ Not sure this is the right plan? Compare more options in our [Japan itineraries 
 
 To link Kanazawa with Takayama, Shirakawa-go and Kyoto, see our [five-day Takayama to Kyoto route](hida-takayama-to-kyoto-5-day-itinerary.html), which has a leg-by-leg table with the bus and train times.
 
-Last reviewed on 3 December 2026 against the JNTO and JR-West pages cited in this guide.
+Last reviewed on 8 December 2026 against the JNTO, JR-West and VISIT KANAZAWA pages cited in this guide.
 
 ## FAQ
+
+### When do the autumn leaves and cherry blossoms peak in Kanazawa?
+
+The tourism association says that {{fact:kzv_seasons}}. It also names the biggest event of the year: {{fact:kzv_hyaku}}.
+
+### Can I still visit the Noto Peninsula from Kanazawa?
+
+Partly. The association says that {{fact:kzv_noto}}. Check current transport information before you plan it.
 
 ### What is yukitsuri at Kenrokuen?
 
