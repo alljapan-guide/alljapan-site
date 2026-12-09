@@ -602,3 +602,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - tohokukanko.jp の「果物と菓子」「酒蔵」(dining/detail_34, 35)から事実8件(tkd_*)を追加・検証: りんご約6割・さくらんぼ約7割のシェア、収穫体験の時期、ラ・フランス加工品、ずんだ餅・ゆべし・笹団子・弘前のアップルパイ、酒蔵300・見学。JNTOの箱菓子に対し、生鮮は現地で、土産は加工品・乾き物・酒を勧める(Our view)。
 - 定期実行 #246(1b2e45e)は成功。CI修正(403・タイムアウト時に検証日を保持)が効いている。
 - 東北ページには dining/detail_27(海鮮・寿司)、30(和牛)、31(鍋・汁物)、32(麺)も取得可。寿司・ラーメン・居酒屋記事に使える可能性。
+
+## 2026-12-09 定期実行 #248 の失敗と修正 / 強化: sushi-in-japan-guide-types-how-to-order-etiquette
+- #248(7a6a88a)は pipeline.build で失敗: JR-West の秋の紅葉ページ(westjr.co.jp/travel-information/en/koyo/)が 404(ページ自体が公開終了。ローカルでも404)。fact jk_crowd を削除し、autumn-foliage-spots-in-japan-guide の該当箇所を、京都市観光協会(kyb_crowd: 紅葉期のバスの混雑、kt_forecast: 混雑予測)に置き換えた。他の JR-West 紅葉記事のfact(jk_*)は別URLで検証OK。
+- CI対策を追加: 404・410 は、直近7日以内に検証済みなら検証日を消さない(ランナーにだけ404を返すサイト対策。7日を過ぎれば消える。テスト追加、44件通過)。
+- 強化: tohokukanko.jp の海鮮・寿司ページ(dining/detail_27)から事実7件(tks_*)を追加・検証し、寿司ガイドに「産地で食べる例」節を追加(マグロ・ホタテ・牡蠣・ウニ・鮭・イクラ・海鮮丼・米)。

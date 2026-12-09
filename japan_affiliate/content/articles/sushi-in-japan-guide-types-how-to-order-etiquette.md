@@ -3,7 +3,7 @@ title: Sushi in Japan: Types, How to Order and Etiquette for Visitors
 slug: sushi-in-japan-guide-types-how-to-order-etiquette
 description: A visitor guide to sushi in Japan from JNTO: main types, conveyor-belt and omakase dining, booking, and the etiquette of soy sauce, hands and ginger.
 date: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-09
 cluster: food
 affiliates: trip_tokyo_things | klook | viator | trip_hotels
 image_queries: file:010 Sushi master in Kyoto, Japan - sushi chef 寿司職人.jpg | file:Chirashi-zushi.jpg | file:Conveyor belt sushi by MissionControl in Kyoto.jpg
@@ -94,7 +94,15 @@ JNTO says that {{fact:ssi_pairing}}. At the cheaper places, it notes that {{fact
 - **Walking in on a popular counter.** JNTO says it is difficult on the same day, so book.
 - **Treating the ginger as a topping.** It is a palate cleanser between pieces.
 
-Last reviewed on 16 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 9 December 2026 against the JNTO pages and the TRAVEL TO TOHOKU dining page cited in this guide.
+
+## One region's example: eating sushi where the fish is landed
+
+JNTO explains the formats. A regional tourism organization shows what changes when the fish comes from nearby. The Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU) says that {{fact:tks_tuna}}. On shellfish, {{fact:tks_scallop}}, and {{fact:tks_oyster}}. In summer, {{fact:tks_uni}}.
+
+It also points to the rice side of the meal: {{fact:tks_rice}}. And it recommends a format that is not sushi counter etiquette at all: {{fact:tks_kaisendon}}. For salmon, {{fact:tks_salmon_roe}}.
+
+{{note|Our view: near the coast, a market bowl can be the easier first choice, since you point at the seafood and there is no counter etiquette to learn. Season matters too, because the organization ties several items, such as oysters and sea urchin, to particular months.}}
 
 ## Planning a sushi meal on a trip
 

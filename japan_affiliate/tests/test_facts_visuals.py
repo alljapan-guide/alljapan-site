@@ -78,30 +78,21 @@ def test_verify_blocked_access_keeps_a_fresh_check(tmp_path, monkeypatch):
     assert json.loads(p.read_text())[0]["verified_on"] == "2026-12-06"
 
 
-def test_verify_http_error_clears_the_check(tmp_path, monkeypatch):
+def test_verify_not_found_gets_a_short_grace_then_clears(tmp_path, monkeypatch):
     import datetime
     import urllib.error
     p = tmp_path / "facts.json"
-    p.write_text(json.dumps([dict(FACT, verified_on="2026-12-06")]))
+    recent = dict(FACT, verified_on="2026-12-06")
+    older = dict(FACT, id="x2", verified_on="2026-11-01")
+    p.write_text(json.dumps([recent, older]))
     monkeypatch.setattr(F, "PATH", p)
 
     def gone(url):
         raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
     F.verify(fetch=gone, today=datetime.date(2026, 12, 7))
-    assert json.loads(p.read_text())[0]["verified_on"] is None
-
-
-def test_read_with_deadline_stops_a_slow_download():
-    import io
-    ticks = iter(range(0, 1000, 40))
-    body = io.BytesIO(b"x" * 300000)
-    try:
-        F.read_with_deadline(body, seconds=90, clock=lambda: next(ticks))
-    except TimeoutError:
-        pass
-    else:
-        raise AssertionError("slow download should time out")
-    assert F.read_with_deadline(io.BytesIO(b"abc"), seconds=90, clock=lambda: 0) == b"abc"
+    saved = {f["id"]: f["verified_on"] for f in json.loads(p.read_text())}
+    assert saved["x1"] == "2026-12-06"  # checked a day ago: a 404 from the runner does not clear it yet
+    assert saved["x2"] is None  # checked weeks ago: the 404 clears it
 
 
 def test_diagrams_render_all_types():

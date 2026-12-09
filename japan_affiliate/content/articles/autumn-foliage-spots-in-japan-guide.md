@@ -70,13 +70,15 @@ steps: How many days do you have in the region? | One spare half-day in Tokyo: S
 
 Our view: do not try to see all five in one trip. They are in four different regions, and the best plan is to pick the one that is on your route already.
 
-## If your trip includes western Japan: what the railway says
+## If your trip includes western Japan: what the railway and Kyoto's tourism association say
 
-The railway company JR-West, which serves most of western Japan, publishes its own autumn foliage page, and it contains a notice that two of the five JNTO spots would not mention. It says that {{fact:jk_crowd}}. That matters because JNTO's list includes Kiyomizu-dera in Kyoto, one of the busiest places in the region.
+Crowds are the first thing to plan for in Kyoto. The Kyoto City Tourism Association says that {{fact:kyb_crowd}}, and it points to a live tool: {{fact:kt_forecast}}. That matters because JNTO's list includes Kiyomizu-dera in Kyoto, one of the busiest places in the region.
 
-JR-West's destination pages suggest places to compare. On Nara Park, which is also in JNTO's list, it says that {{fact:jk_nara}}. It points to two others. In Hiroshima, {{fact:jk_its}}. For getting there, {{fact:jk_its_access}} And in Kanazawa, {{fact:jk_kenroku}}
+The railway company JR-West, which serves most of western Japan, adds destination pages for places to compare.
 
-Our view: if your dates fall in the middle of the foliage season, treat Kyoto as the most crowded option and consider adding a second area from this list. Our [Hiroshima autumn itinerary](hiroshima-autumn-2-day-itinerary.html) and [Kanazawa guide](kanazawa-things-to-do-first-time.html) cover two of them.
+On Nara Park, which is also in JNTO's list, it says that {{fact:jk_nara}}. It points to two others. In Hiroshima, {{fact:jk_its}}. For getting there, {{fact:jk_its_access}} And in Kanazawa, {{fact:jk_kenroku}}
+
+Our view: if your dates fall in the middle of the foliage season, treat Kyoto as the busiest of these and consider adding a second area from this list. Our [Hiroshima autumn itinerary](hiroshima-autumn-2-day-itinerary.html) and [Kanazawa guide](kanazawa-things-to-do-first-time.html) cover two of them.
 
 ## If your trip includes Tokyo: what the city's bureau adds
 
@@ -108,7 +110,7 @@ Last reviewed on 3 December 2026 against the JNTO, JR-West and GO TOKYO pages ci
 
 ### Is Kyoto crowded in the autumn foliage season?
 
-JR-West says that during the autumn foliage season some areas, including Kyoto City, are crowded and it may be difficult to relax and enjoy the scenery. It points to other places in western Japan with wonderful autumn colour.
+The Kyoto City Tourism Association says that {{fact:kyb_crowd}}. It also says that {{fact:kt_forecast}}.
 
 ### Which autumn foliage spots does JNTO recommend?
 

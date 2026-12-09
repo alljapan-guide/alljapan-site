@@ -32,12 +32,12 @@ def is_official(url, domains):
     return any(host == d or host.endswith("." + d) for d in domains)
 
 
-def is_fresh(fact, today=None):
+def is_fresh(fact, today=None, max_days=None):
     v = fact.get("verified_on")
     if not v:
         return False
     today = today or datetime.date.today()
-    return (today - datetime.date.fromisoformat(v)).days <= MAX_AGE_DAYS
+    return (today - datetime.date.fromisoformat(v)).days <= (MAX_AGE_DAYS if max_days is None else max_days)
 
 
 def render(body, facts, order):
@@ -69,6 +69,7 @@ def _text(raw):
 
 
 FETCH_DEADLINE_SECONDS = 90
+NOT_FOUND_GRACE_DAYS = 7
 
 
 def read_with_deadline(resp, seconds=None, clock=None):
@@ -126,6 +127,7 @@ def verify(fetch=default_fetch, today=None, only=None):
             continue
         url = f["source_url"]
         network_error = False
+        not_found = False
         try:
             if url in failed:  # one failed fetch per URL per run; do not wait through every retry again
                 raise failed[url]
@@ -143,10 +145,13 @@ def verify(fetch=default_fetch, today=None, only=None):
             # A timeout or refused connection says nothing about the page (some sites block the CI runner's network);
             # 403 and server errors are access problems of the same kind; an HTTP 404 or a page that no longer matches does clear the check.
             network_error = not isinstance(e, urllib.error.HTTPError) or e.code in (403, 408, 429, 500, 502, 503, 504)
+            not_found = isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)
         if ok:
             f["verified_on"] = today.isoformat()
         elif network_error and is_fresh(f, today):
             pass  # keep the last good check; it still expires 90 days after it was made
+        elif not_found and is_fresh(f, today, NOT_FOUND_GRACE_DAYS):
+            pass  # some sites answer 404 to the CI runner for a page that exists; a recent check gets a short grace
         else:
             f["verified_on"] = None
         results[f["id"]] = (ok, reason)
