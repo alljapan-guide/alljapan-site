@@ -607,3 +607,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - #248(7a6a88a)は pipeline.build で失敗: JR-West の秋の紅葉ページ(westjr.co.jp/travel-information/en/koyo/)が 404(ページ自体が公開終了。ローカルでも404)。fact jk_crowd を削除し、autumn-foliage-spots-in-japan-guide の該当箇所を、京都市観光協会(kyb_crowd: 紅葉期のバスの混雑、kt_forecast: 混雑予測)に置き換えた。他の JR-West 紅葉記事のfact(jk_*)は別URLで検証OK。
 - CI対策を追加: 404・410 は、直近7日以内に検証済みなら検証日を消さない(ランナーにだけ404を返すサイト対策。7日を過ぎれば消える。テスト追加、44件通過)。
 - 強化: tohokukanko.jp の海鮮・寿司ページ(dining/detail_27)から事実7件(tks_*)を追加・検証し、寿司ガイドに「産地で食べる例」節を追加(マグロ・ホタテ・牡蠣・ウニ・鮭・イクラ・海鮮丼・米)。
+
+## 2026-12-10 強化: japanese-ramen-guide-types-and-how-to-order
+- tohokukanko.jp の麺ページ(dining/detail_32)から事実9件(tkn_*)を追加・検証: 喜多方の朝ラー(120店)、山形の冷やしラーメン、燕三条背脂、盛岡冷麺・じゃじゃ麺、稲庭うどん、わんこそば、ねぎそば、へぎそば、白石温麺。喜多方は会津若松観光局(スープの違い)と東北観光推進機構(朝ラーの習慣)を併記。
+- 前回デプロイ #249 成功。

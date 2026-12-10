@@ -3,7 +3,7 @@ title: Japanese Ramen Guide: Types, Regional Styles and How to Order
 slug: japanese-ramen-guide-types-and-how-to-order
 description: A first-timer ramen guide based on JNTO: the four main types, regional styles from Sapporo to Hakata, ticket machines, slurping and where instant noodles began.
 date: 2026-11-12
-updated: 2026-12-02
+updated: 2026-12-10
 cluster: food
 affiliates: trip_tokyo_things | klook | viator | trip_things
 image_queries: ramen Japan | ramen restaurant Japan | Sapporo ramen | Cupnoodles Museum Yokohama
@@ -40,9 +40,21 @@ The guide gives a few examples, and they work well as a way to pick a city.
 
 - **Aizuwakamatsu and Kitakata.** These two Fukushima towns are often compared, and a local tourism bureau explains the difference. It says that {{fact:az_ramen_diff}}. On the rarer salt version, {{fact:az_yamashio}}. Our [Aizu itinerary](aizu-samurai-2-day-itinerary.html) shows how to fit a bowl into a visit to the castle town.
 
+The regional tourism organization for the north (TRAVEL TO TOHOKU) adds more bowls, and a different angle on Kitakata.
+
+- **Kitakata, in the morning.** The Aizuwakamatsu bureau explains the soup. The Tohoku organization explains the habit: {{fact:tkn_asara}}.
+- **Yamagata.** {{fact:tkn_yamagata}}.
+- **Tsubamesanjo, Niigata.** {{fact:tkn_tsubame}}.
+
 {{photo:3|Sapporo Ramen Republic, a ramen food hall in Sapporo}}
 
 Our view: if you only have one bowl in a region, order the local style rather than the one you know from home. A regional bowl is the reason the trip is worth the train fare.
+
+## Other noodles worth knowing in the north
+
+Ramen is one tradition among several in Tohoku. The same organization lists others that a ramen trip can pass: {{fact:tkn_morioka}}. For udon, {{fact:tkn_inaniwa}}. On soba, {{fact:tkn_wanko}}, and {{fact:tkn_negi}}. A Niigata version is served in a box: {{fact:tkn_hegi}}. And in Miyagi, {{fact:tkn_umen}}.
+
+Our view: do not treat these as substitutes for ramen on a short trip. They are worth ordering where a region is known for them, and some, such as wanko soba and negi soba, come with their own way of eating, so ask the restaurant how it works.
 
 ## Ramen relatives: tsukemen and mazesoba
 
@@ -91,9 +103,13 @@ For how sharing plates, ordering and drinks work at a Japanese pub, see our [iza
 
 For a different kind of counter meal, see our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html).
 
-Last reviewed on 2 December 2026 against the JNTO pages and the Aizuwakamatsu Tourism Bureau pages (in Japanese) cited in this guide.
+Last reviewed on 10 December 2026 against the JNTO pages, the Aizuwakamatsu Tourism Bureau pages (in Japanese) and the TRAVEL TO TOHOKU dining page cited in this guide.
 
 ## FAQ
+
+### Do people really eat ramen for breakfast in Japan?
+
+In parts of Tohoku, yes. The Tohoku Tourism Promotion Organization says that {{fact:tkn_asara}}. The source ties the habit to Kitakata and parts of Tohoku, so check each shop's opening hours before you plan a morning bowl.
 
 ### What is the difference between Aizu ramen and Kitakata ramen?
 
