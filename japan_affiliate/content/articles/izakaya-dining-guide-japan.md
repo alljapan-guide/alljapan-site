@@ -3,7 +3,7 @@ title: Izakaya Dining Guide: How to Eat, Order and Drink at a Japanese Pub
 slug: izakaya-dining-guide-japan
 description: How an izakaya works for first-timers, based on JNTO: sharing plates, what to order and drink, how to find one near a station and chains with picture menus.
 date: 2026-11-12
-updated: 2026-12-02
+updated: 2026-12-10
 cluster: food
 affiliates: trip_tokyo_things | klook | viator | trip_hotels
 image_queries: izakaya interior Japan | karaage | nabe hot pot Japan
@@ -39,6 +39,12 @@ JNTO says that {{fact:izk_order}}. In the colder months, {{fact:izk_nabe}}. It a
 {{photo:3|Mizore nabe, a hot pot dish topped with grated daikon}}
 
 Our view: start with something you know, such as karaage or edamame, and add one dish you cannot name. If the menu has pictures, point. JNTO says that {{fact:izk_watami}}.
+
+### Regional dishes you may meet on a menu in the north
+
+JNTO's list is the national picture. A regional tourism organization, TRAVEL TO TOHOKU, describes dishes that a local izakaya or restaurant in the north may offer. In Akita, {{fact:tki_kiritanpo}}, and {{fact:tki_shottsuru}}. In Aomori, {{fact:tki_senbei}}. For stews, {{fact:tki_imoni}}. In Miyagi, {{fact:tki_harako}}. And on beef, {{fact:tki_yonezawa}}.
+
+Our view: these are the dishes to ask about when you travel, because local names are often hard to guess. Ask the staff to explain a dish you cannot read, and point if a picture is available.
 
 ## What to drink
 
@@ -80,7 +86,7 @@ An izakaya works well as a late dinner after sightseeing. If you want a guided f
 
 For another casual meal format, with its own rules for soy sauce, hands and ginger, see our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html).
 
-Last reviewed on 2 December 2026 against the JNTO pages and the Aizuwakamatsu Tourism Bureau pages (in Japanese) cited in this guide.
+Last reviewed on 10 December 2026 against the JNTO pages, the Aizuwakamatsu Tourism Bureau pages (in Japanese) and the TRAVEL TO TOHOKU dining pages cited in this guide.
 
 ## FAQ
 

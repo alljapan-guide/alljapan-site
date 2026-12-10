@@ -42409,5 +42409,96 @@
    "japanese-ramen-guide-types-and-how-to-order"
   ],
   "verified_on": "2026-12-10"
+ },
+ {
+  "id": "tki_kiritanpo",
+  "text": "kiritampo is an Akita specialty of mashed rice wrapped around a cedar skewer and grilled, served in winter hot pots with Hinaidori chicken broth, leek and Japanese parsley",
+  "claim": "TKI kiritampo",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku local specialties",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_31.html",
+  "must_contain": [
+   "Kiritampo is a signature specialty of Akita",
+   "Hinaidori chicken"
+  ],
+  "topics": [
+   "izakaya-dining-guide-japan"
+  ],
+  "verified_on": "2026-12-10"
+ },
+ {
+  "id": "tki_shottsuru",
+  "text": "shottsuru hot pot is an Akita specialty made with hata-hata (sandfish), tofu and leek in a broth of shottsuru, a fish sauce fermented with salt and malted rice",
+  "claim": "TKI shottsuru",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku local specialties",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_31.html",
+  "must_contain": [
+   "Shottsuru Hot Pot is one of the regional specialties in Akita",
+   "Hata-hata"
+  ],
+  "topics": [
+   "izakaya-dining-guide-japan"
+  ],
+  "verified_on": "2026-12-10"
+ },
+ {
+  "id": "tki_imoni",
+  "text": "imoni is a taro and meat stew, soy sauce-flavoured with beef in Yamagata city and miso-flavoured with pork in Miyagi and the Shonai region, and Yamagata holds a large imoni festival each September",
+  "claim": "TKI imoni",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku local specialties",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_31.html",
+  "must_contain": [
+   "Imoni is a traditional Tohoku stew of taro and meat",
+   "A miso flavored Imoni with pork"
+  ],
+  "topics": [
+   "izakaya-dining-guide-japan"
+  ],
+  "verified_on": "2026-12-10"
+ },
+ {
+  "id": "tki_senbei",
+  "text": "senbei-jiru is a Hachinohe specialty of pieces of Nanbu senbei rice cracker and vegetables simmered in a chicken or mackerel broth, with senbei made not to melt in the soup",
+  "claim": "TKI senbei-jiru",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku local specialties",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_31.html",
+  "must_contain": [
+   "Senbei-jiru is a local specialty of Hachinohe city",
+   "not to melt in the soup"
+  ],
+  "topics": [
+   "izakaya-dining-guide-japan"
+  ],
+  "verified_on": "2026-12-10"
+ },
+ {
+  "id": "tki_harako",
+  "text": "harako-meshi is a Miyagi specialty of rice cooked in salmon head and bone stock, topped with poached salmon from the Abukuma River and a generous portion of ikura",
+  "claim": "TKI harako-meshi",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Tohoku local specialties",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_31.html",
+  "must_contain": [
+   "Harako-meshi",
+   "salmon head and bones",
+   "Abukuma River"
+  ],
+  "topics": [
+   "izakaya-dining-guide-japan"
+  ],
+  "verified_on": "2026-12-10"
+ },
+ {
+  "id": "tki_yonezawa",
+  "text": "Yonezawa beef from Yamagata is served in restaurants in Yonezawa as steak, sukiyaki and shabu-shabu",
+  "claim": "TKI Yonezawa beef",
+  "source_name": "Tohoku Tourism Promotion Organization (TRAVEL TO TOHOKU): Wagyu beef of Tohoku",
+  "source_url": "https://www.tohokukanko.jp/en/dining/detail_30.html",
+  "must_contain": [
+   "Yonezawa beef",
+   "Sukiyaki and Shabu-Shabu"
+  ],
+  "topics": [
+   "izakaya-dining-guide-japan"
+  ],
+  "verified_on": "2026-12-10"
  }
 ]
