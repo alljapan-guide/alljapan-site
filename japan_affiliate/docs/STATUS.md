@@ -630,3 +630,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 追加した英語版ホスト(同じ公式の英語公式サイト): www.discover-nagasaki.com、oita-tourism.com、www.yamanashi-kankou.jp(山梨の英語観光サイト /foreign/english/)、www.city.yokohama.lg.jp(横浜市の英語観光案内 /lang/overseas/travelguide/)。いずれも200で取得可。official_domains に追加。
 - Oita(oita-tourism.com の別府地獄めぐり・温泉エチケット・地獄蒸し)から事実13件(ovo_*)を追加・検証。大分旅程に別府の詳細(7つの地獄・所要3時間・竜巻地獄の間欠泉・砂湯の違い)と所要のFAQ、温泉エチケット記事に別府独自の作法(挨拶・縁に座らない・温度約43度・泥湯10〜15分)を追加。
 - 次の候補: nagasaki-saga-ceramics(discover-nagasaki.com/en)、kumamoto-to-kagoshima-by-rail・central-kyushu-aso-yufuin(kumamoto.guide/en)、yamanashi-hot-springs・fuji-five-lakes(yamanashi-kankou.jp)、yokohama-day-trip(city.yokohama.lg.jp)。
+
+## 2026-12-11(続) 強化: nagasaki-saga-ceramics-3-day-itinerary / central-kyushu-aso-yufuin-3-day-itinerary / kumamoto-to-kagoshima-by-rail-itinerary
+- discover-nagasaki.com/en から事実8件(dng_*): 世界遺産2件・教会訪問は事前連絡が必要(大浦天主堂のみ例外)、ちゃんぽん・卓袱・江戸の貿易港の食、24時間の旅行サポート・緊急番号。
+- kumamoto.guide/en から事実9件(kmg_*): 阿蘇五岳・カルデラ(25km×18km)・中岳・ジオパークの英語ガイド・阿蘇神社、アクセス(羽田から1時間40分=JNTOは1時間45分、差を明記)、熊本城(約400年・重文13・2016年地震)、食。熊本城の復旧の完了時期は2021年の記事で古いため不使用。
+- 取得状況: kumamoto.guide/en と oita-tourism.com/en と discover-nagasaki.com/en と yamanashi-kankou.jp(英語)と city.yokohama.lg.jp(英語)は取得可。pref.yamanashi.jp は全404、ijuu-teijuu.pref.fukuoka.lg.jp は403(移住サイト)、gofukuoka.jp は403。
+- 前回デプロイ #255 成功。

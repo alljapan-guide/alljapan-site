@@ -3,7 +3,7 @@ title: Kumamoto to Kagoshima by Rail: A 3-Day Hot Spring Itinerary
 slug: kumamoto-to-kagoshima-by-rail-itinerary
 description: A 3-day southern Kyushu rail itinerary from JNTO: Kumamoto Castle, the Hisatsu Orange Railway, Hinagu and Tsunagi hot springs, and Kagoshima with Sakurajima.
 date: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Hisatsu Orange Railway train | Kumamoto Castle | Tsunagi Onsen Shikisai | Sakurajima Kagoshima
@@ -37,6 +37,8 @@ Our [Fukuoka guide](fukuoka-things-to-do-first-time.html) covers the usual gatew
 JNTO starts at the castle. It says that {{fact:ksr_castle}}. For a quick lunch, {{fact:ksr_market}}.
 
 {{photo:2|Kumamoto Castle}}
+
+The prefecture's own tourism site (kumamoto.guide) adds the castle's story. It says that {{fact:kmg_castle}}. For eating in the city, {{fact:kmg_food}}. On getting to Kumamoto from Tokyo, {{fact:kmg_access_air}}.
 
 Then the first stop on the line: {{fact:ksr_yatsushiro}}. On the calendar, {{fact:ksr_festival}}.
 
@@ -97,6 +99,8 @@ Our [Kyushu culture itinerary](kyushu-culture-3-day-itinerary.html) covers Nagas
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
 For the whole island at a glance, including routes, hot springs and how to link the cities, see our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html).
+
+Last reviewed on 11 December 2026 against the JNTO itinerary and the kumamoto.guide pages cited in this guide.
 
 ## FAQ
 

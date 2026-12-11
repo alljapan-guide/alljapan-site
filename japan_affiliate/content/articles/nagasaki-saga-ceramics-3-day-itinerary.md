@@ -3,7 +3,7 @@ title: Nagasaki and Saga Ceramics: A 3-Day Itinerary to Arita and Karatsu
 slug: nagasaki-saga-ceramics-3-day-itinerary
 description: A 3-day Nagasaki and Saga itinerary from JNTO: Chinatown, Oura Cathedral, Glover Garden, the Peace Park, then Arita, Okawachiyama and Karatsu pottery towns.
 date: 2026-11-09
-updated: 2026-11-18
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_fukuoka_hotels
 image_queries: Meganebashi Bridge Nagasaki | Glover Garden Nagasaki | Karatsu Castle
@@ -51,6 +51,18 @@ For the city's other history, {{fact:ngs_peace_tram}}. At the park, JNTO says th
 {{warn|The Peace Park is a memorial. Keep your voice low, follow any rules posted at each site, and check opening hours and any restrictions for the museum nearby before you go.}}
 
 JNTO ends the day with dinner. It says that {{fact:ngs_chinatown}}. On the festival, {{fact:ngs_lantern}}.
+
+## What Nagasaki Prefecture's own guide adds
+
+JNTO sets the day. The prefecture's official visitors guide (DISCOVER NAGASAKI) adds three practical things for the Nagasaki leg.
+
+**Churches.** If your Oura visit makes you want to see more, note the prefecture's rule: {{fact:dng_wh_notice}}. On what is listed, {{fact:dng_wh_two}}. And on the cathedral itself, {{fact:dng_oura}}.
+
+**Food.** The same guide puts the evening meal in context. On the noodle dish you may eat in Chinatown, {{fact:dng_champon}}. For a sit-down dinner, {{fact:dng_shippoku}}. Behind both, {{fact:dng_edo_food}}.
+
+**Help on the road.** For trouble, {{fact:dng_support}}. And on numbers, {{fact:dng_numbers}}.
+
+{{note|Our view: use the prefecture's page to plan the church visits first, since they are the one part of the day that needs a call ahead, and treat the food pages as a menu guide rather than a booking tool.}}
 
 ## Day 2: Arita and Okawachiyama
 
@@ -120,7 +132,7 @@ Our view: these are the ones to avoid.
 
 Our [cash and cashless guide](cash-cards-and-cashless-payments-in-japan.html) explains what to carry in smaller towns, and our [car rental guide](renting-a-car-in-japan-driving-permit-guide.html) covers the option of driving between the pottery towns.
 
-Last reviewed on 18 November 2026 against the JNTO itinerary cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO itinerary and the DISCOVER NAGASAKI pages cited in this guide.
 
 ## How to adapt the plan
 
@@ -147,6 +159,10 @@ JNTO's itinerary has a recommended length of 3 days, with one for Nagasaki and o
 ### How do you get from Tokyo to Nagasaki?
 
 JNTO says to take the JR Tokaido-Sanyo Shinkansen to Hakata Station, about five hours, then change for Nagasaki, or fly from Haneda Airport to Nagasaki Airport, which takes about two hours.
+
+### Can I visit the Hidden Christian churches in Nagasaki without notice?
+
+Not all of them. The prefecture's official guide says that {{fact:dng_wh_notice}}.
 
 ### What is Arita known for?
 

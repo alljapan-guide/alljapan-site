@@ -3,7 +3,7 @@ title: Central Kyushu 3-Day Itinerary: Mt. Aso, Yufuin and Hita Hot Springs
 slug: central-kyushu-aso-yufuin-3-day-itinerary
 description: A 3-day central Kyushu itinerary from JNTO: Mt. Aso crater, Yufuin and Lake Kinrin, the Yufuin no Mori train and Hita, with routes from Tokyo and Fukuoka.
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Mount Aso crater Nakadake | Yufuin Yunotsubo street | Yufuin no Mori train
@@ -41,6 +41,16 @@ On the crater itself, {{fact:cky_shuttle}}.
 Then the meadow: {{fact:cky_senri}}.
 
 {{warn|Check volcano activity and access conditions on the day. JNTO describes Mt. Aso as an active volcano with a steaming crater, so follow official guidance and keep a fallback plan for the afternoon.}}
+
+### Aso from the Kumamoto side
+
+JNTO describes the crater visit. Kumamoto Prefecture's tourism site (kumamoto.guide) gives the landscape and the access from its own side. On the shape of the mountain, {{fact:kmg_aso_peaks}}. On the crater, {{fact:kmg_nakadake}}. On scale, {{fact:kmg_caldera}}.
+
+For a guide, {{fact:kmg_geopark}}. For culture and food, {{fact:kmg_aso_shrine}}.
+
+On getting there, the Kumamoto site gives slightly different figures from JNTO's. {{fact:kmg_access_air}}. For the last leg, {{fact:kmg_access_aso}}. JNTO gives 1 hour 45 minutes for the flight, and the two numbers differ. We cannot tell from the pages why, so treat both as approximate.
+
+{{note|Our view: the volcano alert level decides whether you can see the crater at all, so check the day's status before you leave Kumamoto. The prefecture's Aso page links the latest warnings.}}
 
 ## Day 2: Yufuin
 
@@ -95,6 +105,8 @@ For guided tours, a horse-riding or trolley ticket or a cormorant fishing evenin
 Not sure this is the right plan? Compare more options in our [Japan itineraries by length and region](japan-itineraries-by-region-and-length.html).
 
 For the whole island at a glance, including routes, hot springs and how to link the cities, see our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html).
+
+Last reviewed on 11 December 2026 against the JNTO itinerary and the kumamoto.guide pages cited in this guide.
 
 ## FAQ
 

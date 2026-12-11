@@ -42824,5 +42824,273 @@
    "oita-hot-springs-beppu-yufuin-4-day-itinerary"
   ],
   "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_wh_two",
+  "text": "Nagasaki Prefecture has two UNESCO World Heritage listings, the Sites of Japan's Meiji Industrial Revolution (2015) and the Hidden Christian Sites in the Nagasaki Region (2018)",
+  "claim": "DN two heritage listings",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): World Heritage in Nagasaki",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/worldheritage",
+  "must_contain": [
+   "Sites of Japan&#39;s Meiji Industrial Revolution (listed in 2015)",
+   "The Hidden Christian Sites in the Nagasaki Region (listed in 2018)"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_wh_notice",
+  "text": "the guide asks visitors to contact the Hidden Christian Sites Information Centre before visiting the listed churches, and says Oura Cathedral is the only exception that needs no prior notice",
+  "claim": "DN church notice",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): World Heritage in Nagasaki",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/worldheritage",
+  "must_contain": [
+   "Region Information Centre",
+   "before you visit the churches listed",
+   "Oura Cathedral is the only exception"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_oura",
+  "text": "Oura Cathedral was built after the opening of Japan to the West in 1854, and the listed churches elsewhere date from the end of the shogunate and the Meiji era onwards",
+  "claim": "DN Oura Cathedral",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): World Heritage in Nagasaki",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/worldheritage",
+  "must_contain": [
+   "Oura Cathedral, which was built after the opening up to the West of Japan in 1854",
+   "between the end of the shogunate and the Meiji era onwards"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_champon",
+  "text": "champon is a noodle dish of vegetables, pork and seafood in a creamy pork and chicken bone broth, created in the Meiji period by a local Chinese restaurant for Chinese students, and sara-udon puts a thick sauce over crispy or regular noodles",
+  "claim": "DN champon",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): Nagasaki gourmet",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/gourmet",
+  "must_contain": [
+   "Champon is a noodle dish packed with vegetables, pork and seafood",
+   "created in",
+   "Meiji Period",
+   "Sara-udon"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_shippoku",
+  "text": "shippoku is a Nagasaki tradition of dishes heaped on plates on a round table for sharing, combining Japanese, Chinese and European cuisine, and is served at traditional restaurants and some high-end hotel restaurants",
+  "claim": "DN shippoku",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): Nagasaki gourmet",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/gourmet",
+  "must_contain": [
+   "Shippoku cuisine",
+   "round table for sharing",
+   "Japanese, Chinese and European cuisine"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_edo_food",
+  "text": "many local dishes were developed in the Edo period when Nagasaki was an international trading port, and Nagasaki is also called a seafood kingdom",
+  "claim": "DN trading port food",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): Nagasaki gourmet",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/gourmet",
+  "must_contain": [
+   "developed in the Edo Period when Nagasaki was an international trading port",
+   "seafood kingdom"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_support",
+  "text": "the prefecture runs a free multilingual travel support call center 24 hours a day, 365 days a year, and a push-alert app called Safety tips for earthquake and weather warnings in English and many other languages",
+  "claim": "DN support",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): Traveller Essentials",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/tips",
+  "must_contain": [
+   "Providing free travel support service 24 hours a day and 365 days a year",
+   "push-enabled information alert app"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "dng_numbers",
+  "text": "the guide lists 110 for the police, 119 for an ambulance and the Japan Visitor Hotline (JNTO) as emergency contacts",
+  "claim": "DN emergency numbers",
+  "source_name": "DISCOVER NAGASAKI (Nagasaki Prefecture official visitors guide): Traveller Essentials",
+  "source_url": "https://www.discover-nagasaki.com/en/featured-topics/tips",
+  "must_contain": [
+   "Police: 110",
+   "Ambulance: 119",
+   "Japan Visitor Hotline"
+  ],
+  "topics": [
+   "nagasaki-saga-ceramics-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_aso_peaks",
+  "text": "the Kumamoto site says the heart of Aso is Aso Gogaku, the five peaks of an old mountain that crumbled through eruptions, and that from the north the range looks like a sleeping Buddha",
+  "claim": "KMG Aso peaks",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Welcome to Aso",
+  "source_url": "https://kumamoto.guide/en/aso/detail/95",
+  "must_contain": [
+   "Aso Gogaku, or the five peaks of Aso",
+   "sleeping Buddha"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_caldera",
+  "text": "the Aso caldera stretches 25 km north to south and 18 km east to west, was shaped by 4 giant eruptions, and people live and farm inside it",
+  "claim": "KMG caldera",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Welcome to Aso",
+  "source_url": "https://kumamoto.guide/en/aso/detail/95",
+  "must_contain": [
+   "stretches 25 km from north to south and 18 km from east to west",
+   "4 giant eruptions",
+   "people are more or less living and thriving inside an active volcano"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_nakadake",
+  "text": "Nakadake is the peak with the active crater, and when Mt. Aso is calm you can climb to the top and look into it",
+  "claim": "KMG Nakadake",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Welcome to Aso",
+  "source_url": "https://kumamoto.guide/en/aso/detail/95",
+  "must_contain": [
+   "Nakadake",
+   "active crater",
+   "When Mt. Aso is calm"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_geopark",
+  "text": "a guided tour in English with a certified guide can be reserved through ASO Geopark",
+  "claim": "KMG geopark",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Welcome to Aso",
+  "source_url": "https://kumamoto.guide/en/aso/detail/95",
+  "must_contain": [
+   "guided tour in English with a certified guide",
+   "reservation at ASO Geopark"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_aso_shrine",
+  "text": "Aso shrine has a history of over 2000 years and is described as one of the oldest shrines in Japan, and Aso is also known for hot springs, clear groundwater, grass-fed Akaushi beef and dengaku",
+  "claim": "KMG Aso shrine and food",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Welcome to Aso",
+  "source_url": "https://kumamoto.guide/en/aso/detail/95",
+  "must_contain": [
+   "Aso shrine has a history stretching over 2000 years",
+   "Akaushi",
+   "Dengaku"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_access_air",
+  "text": "the Kumamoto site gives about 1 hour 40 minutes by plane from Haneda to Aso Kumamoto Airport and about 5 hours 40 minutes by Shinkansen from Tokyo Station to Kumamoto Station",
+  "claim": "KMG access times",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Access",
+  "source_url": "https://kumamoto.guide/en/access/",
+  "must_contain": [
+   "Haneda Airport by plane :approx.1hr40min",
+   "Tokyo Station by Shinkansen :approx.5hr40min"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary",
+   "kumamoto-to-kagoshima-by-rail-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_access_aso",
+  "text": "from Aso Kumamoto Airport the Trans-Kyushu bus takes about 1 hour 5 minutes to Aso Station, and the Yamabiko about 1 hour 10 minutes",
+  "claim": "KMG airport to Aso",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Access",
+  "source_url": "https://kumamoto.guide/en/access/",
+  "must_contain": [
+   "by Trans-Kyushu Bus :approx.1hr5min",
+   "by \"Yamabiko\" :approx.1hr10min"
+  ],
+  "topics": [
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_castle",
+  "text": "Kumamoto Castle was built about 400 years ago, is counted among the three greatest castles in Japan, has 13 nationally designated important cultural properties, and was heavily damaged in the April 2016 earthquakes",
+  "claim": "KMG Kumamoto Castle",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Kumamoto Castle re-opening",
+  "source_url": "https://kumamoto.guide/en/season/detail/94",
+  "must_contain": [
+   "built 400 years ago",
+   "one of the three greatest castles in Japan",
+   "13 buildings",
+   "April 2016"
+  ],
+  "topics": [
+   "kumamoto-to-kagoshima-by-rail-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "kmg_food",
+  "text": "the Kumamoto food guide lists Kumamoto ramen, aka beef bowl, karashi renkon, dago soup and takana rice, plus ikinari dango sweets, shrimps and tomatoes as local foods",
+  "claim": "KMG food",
+  "source_name": "Official Kumamoto Prefecture tourism website (kumamoto.guide): Kumamoto Food Guide",
+  "source_url": "https://kumamoto.guide/en/foods/",
+  "must_contain": [
+   "Kumamoto Ramen",
+   "Karashi Renkon",
+   "Ikinari Dango"
+  ],
+  "topics": [
+   "kumamoto-to-kagoshima-by-rail-itinerary",
+   "central-kyushu-aso-yufuin-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
  }
 ]
