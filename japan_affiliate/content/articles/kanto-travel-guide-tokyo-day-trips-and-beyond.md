@@ -3,7 +3,7 @@ title: Kanto Travel Guide: Tokyo Day Trips and 2-Day Escapes Compared
 slug: kanto-travel-guide-tokyo-day-trips-and-beyond
 description: A Kanto planning hub: day trips from Tokyo by travel time, 2-3 day escapes to Hakone, Nikko, Fuji and the hot springs, and how to choose between them.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_hotels | trip_trains | trip_things | klook | viator
 image_queries: Odakyu Romance Car | Shinkyo Bridge Nikko | Odawara Castle | Yokohama Chinatown gate
@@ -35,6 +35,7 @@ If you can spare a night, the longer trips are worth the extra time. Each is a t
 
 - **Hakone.** JNTO says {{fact:hkn_len}}, and that {{fact:hkn_tokyo}}. Our [Hakone guide](hakone-trip-from-tokyo.html) covers the lake, the art and the mountain railway.
 - **Nikko.** JNTO says {{fact:nik_len}}, and gives two ways to go: {{fact:nik_options}}. Read the [Nikko guide](nikko-trip-from-tokyo.html).
+- **What the railways add.** The railway operators publish their own pages for the two classic escapes. For Hakone, Odakyu says that {{fact:op_hakone}}. For Nikko, Tobu says that {{fact:tb_nikko_list}}. Our [day trips by train guide](best-day-trips-from-tokyo.html) compares them.
 - **Yamanashi hot springs.** JNTO says {{fact:ymn_len}}, and that {{fact:ymn_tokyo}}. See the [Yamanashi itinerary](yamanashi-hot-springs-2-day-itinerary.html).
 - **Nagano snow monkeys.** JNTO says {{fact:ngn_len}}, and that {{fact:ngn_tokyo}}. See the [snow monkeys itinerary](nagano-snow-monkeys-hot-springs-2-day-itinerary.html).
 
@@ -50,7 +51,7 @@ These routes need more time, but they take you away from the crowds.
 
 - **Fuji Five Lakes.** JNTO says {{fact:ffl_len}}. See the [Fuji Five Lakes itinerary](fuji-five-lakes-3-day-itinerary.html).
 - **Chiba.** JNTO says {{fact:chb_len}}, and that {{fact:chb_route}}. See the [Chiba itinerary](chiba-theme-parks-farms-2-day-itinerary.html).
-- **Izu Oshima.** JNTO says {{fact:osm_len}}. See the [Izu Oshima itinerary](izu-oshima-island-2-day-itinerary.html).
+- **Izu Oshima.** JNTO says {{fact:osm_len}}. The Tokyo bureau's page agrees on the length: {{fact:gto_two_days}}. Its access figures differ from JNTO's, so check them in our [Izu Oshima itinerary](izu-oshima-island-2-day-itinerary.html).
 - **Niigata in winter.** JNTO says {{fact:nig_len}}, and that {{fact:nig_access}}. See the [Niigata winter weekend](niigata-winter-weekend-itinerary.html).
 
 {{photo:3|Odawara Castle, the gateway town to Hakone}}
@@ -69,7 +70,7 @@ These routes need more time, but they take you away from the crowds.
 | You travel in winter | Nagano or Niigata | Each is a 2-day winter plan |
 | You want an island | Izu Oshima | A 2-day island escape |
 
-Last reviewed on 12 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO pages, the GO TOKYO page and the Odakyu and Tobu pages cited in this guide.
 
 {{photo:4|A gate of Chinatown in Yokohama}}
 

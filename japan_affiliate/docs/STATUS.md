@@ -620,3 +620,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - GO TOKYO の伊豆大島ページ(destinations/izu-and-ogasawara-islands/oshima-island)から事実7件(gto_*)を追加・検証。JNTO(ジェット船1時間45分・飛行30分)とGO TOKYO(約2時間・調布から25分・自動車フェリー5〜7時間)で数値が違う点を明記(理由は推測せず)。黒い砂漠・地層大切断面・筆島・椿の見頃(2月下旬〜3月中旬)・椿まつり・特産品を追加。
 - 発見: GO TOKYO は東京都の島(伊豆諸島・小笠原)の個別ページを持つ。他の都内・都下の記事(JNTOのみ)にも使える可能性: 関東ガイド、東京近郊の日帰り等。
 - 前回デプロイ #251・定期実行 #252 成功。
+
+## 2026-12-11 強化: kanto-travel-guide-tokyo-day-trips-and-beyond / デプロイ #253 の再実行
+- 関東ガイドに、GO TOKYO(伊豆大島の日数)と Odakyu・Tobu(箱根・日光の切符)の既存事実を追加。新規事実なし。
+- #253(384df7e)は pipeline.build で失敗(CIから取得したページに事実7件の文言が一時的に見つからず: 緊急連絡・NHK WORLD・羽田の交通)。ローカルでは全件OK。失敗ジョブを1回再実行し成功。ページ側の内容がアクセス元で一時的に違う可能性。再発するなら該当事実を再点検する。
