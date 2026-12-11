@@ -624,3 +624,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-11 強化: kanto-travel-guide-tokyo-day-trips-and-beyond / デプロイ #253 の再実行
 - 関東ガイドに、GO TOKYO(伊豆大島の日数)と Odakyu・Tobu(箱根・日光の切符)の既存事実を追加。新規事実なし。
 - #253(384df7e)は pipeline.build で失敗(CIから取得したページに事実7件の文言が一時的に見つからず: 緊急連絡・NHK WORLD・羽田の交通)。ローカルでは全件OK。失敗ジョブを1回再実行し成功。ページ側の内容がアクセス元で一時的に違う可能性。再発するなら該当事実を再点検する。
+
+## 2026-12-11 許可ホスト追加(オーナー提供URL)と強化: oita-hot-springs-beppu-yufuin-4-day-itinerary / japan-onsen-etiquette
+- オーナー提供: welcome.city.yokohama.jp(横浜、日本語中心。/eng は404)、pref.yamanashi.jp(全URL 404)、ijuu-teijuu.pref.fukuoka.lg.jp(移住サイト・403)、kumamoto.guide(英語版 /en あり・200)、nagasaki-tabinet.com(日本語。英語版は discover-nagasaki.com/en)、visit-oita.jp(日本語。英語版は oita-tourism.com/en)。
+- 追加した英語版ホスト(同じ公式の英語公式サイト): www.discover-nagasaki.com、oita-tourism.com、www.yamanashi-kankou.jp(山梨の英語観光サイト /foreign/english/)、www.city.yokohama.lg.jp(横浜市の英語観光案内 /lang/overseas/travelguide/)。いずれも200で取得可。official_domains に追加。
+- Oita(oita-tourism.com の別府地獄めぐり・温泉エチケット・地獄蒸し)から事実13件(ovo_*)を追加・検証。大分旅程に別府の詳細(7つの地獄・所要3時間・竜巻地獄の間欠泉・砂湯の違い)と所要のFAQ、温泉エチケット記事に別府独自の作法(挨拶・縁に座らない・温度約43度・泥湯10〜15分)を追加。
+- 次の候補: nagasaki-saga-ceramics(discover-nagasaki.com/en)、kumamoto-to-kagoshima-by-rail・central-kyushu-aso-yufuin(kumamoto.guide/en)、yamanashi-hot-springs・fuji-five-lakes(yamanashi-kankou.jp)、yokohama-day-trip(city.yokohama.lg.jp)。

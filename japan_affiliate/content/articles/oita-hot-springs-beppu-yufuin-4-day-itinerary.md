@@ -3,7 +3,7 @@ title: Oita Hot Springs: A 4-Day Beppu, Yufuin and Kunisaki Itinerary
 slug: oita-hot-springs-beppu-yufuin-4-day-itinerary
 description: A 4-day Oita itinerary from JNTO: Yufuin onsen, Lake Kinrin, the Hells of Beppu, sand baths, jigokumushi food and the temples of Kunisaki Peninsula.
 date: 2026-11-08
-updated: 2026-11-19
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Yufuin Lake Kinrin | Beppu Umi Jigoku hell | Beppu sand bath | Usa Jingu shrine
@@ -61,6 +61,16 @@ At the bath facility, {{fact:oit_hyotan}}. And on the wall, {{fact:oit_masters}}
 Then the main sight. On the hells, {{fact:oit_hells}}.
 
 {{warn|Not all the hot water in Beppu is for bathing. The hells are sightseeing sites, so read the signs at each one and follow the staff instructions.}}
+
+## Beppu in more detail: what Oita's own tourism site adds
+
+JNTO's plan says the Hells of Beppu spew hot water. The prefectural tourism site (Visit Oita) says how to visit them. On the layout, {{fact:ovo_seven}}. On time, {{fact:ovo_time}}.
+
+For the two best-known, {{fact:ovo_umi}}. And for the geyser, {{fact:ovo_tatsumaki}}. Also, {{fact:ovo_scenic}}. If you want to bathe along the way, {{fact:ovo_foot}}.
+
+JNTO also describes sand baths and steamed cooking. On the food, {{fact:ovo_mushi}}. On the baths, the prefectural site gives the detail JNTO leaves out: {{fact:ovo_sand}}. And {{fact:ovo_steam}}.
+
+{{note|Our view: the two sources agree on the main stops. Use JNTO's plan for the order of the days, and the prefectural site to time the hells, since the geyser's schedule and the early-morning lily season both affect when you should arrive.}}
 
 ## Day 3: Kunisaki Peninsula
 
@@ -138,13 +148,17 @@ Our view: these are the ones worth avoiding.
 
 For the bathing rules, our [onsen etiquette guide](japan-onsen-etiquette.html) covers the basics.
 
-Last reviewed on 19 November 2026 against the JNTO itinerary cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO itinerary and the Visit Oita pages cited in this guide.
 
 ## FAQ
 
 ### How many days do you need for Oita hot springs?
 
 JNTO's itinerary has a recommended length of 4 days, but two nights cover Yufuin and Beppu.
+
+### How long does the Beppu Hells tour take?
+
+The Oita tourism site says that {{fact:ovo_time}}. It adds that {{fact:ovo_seven}}.
 
 ### How do you get from Tokyo to Yufuin?
 

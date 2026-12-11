@@ -3,7 +3,7 @@ title: Onsen Etiquette for First-Timers, Including Tattoo Rules
 slug: japan-onsen-etiquette
 description: How to use a Japanese onsen: washing first, towel rules, nudity, tattoo policies and private baths, using the Japan National Tourism Organization's guidance.
 date: 2026-10-20
-updated: 2026-12-01
+updated: 2026-12-11
 cluster: culture
 affiliates: booking | klook
 image_queries: Japanese onsen outdoor bath | Kurokawa Onsen Kumamoto | Ryokan kaiseki dinner | Yukata onsen town Japan
@@ -118,6 +118,14 @@ At the same village, hot water comes up through the river bed. The bureau says t
 
 Our view: the swimsuit rule is a good example of why one source is not enough. The tourism organisations in the main guides describe the norm, which is no clothes in the bath, while this bureau describes two specific baths that are exceptions. Ask at the place, and do not assume that one rule covers every bath.
 
+## Local rules in Beppu: what Oita's tourism site says
+
+Etiquette can differ from town to town. Oita Prefecture's tourism site (Visit Oita) writes for visitors to Beppu, and it adds local points to the general rules above. It repeats the basics: {{fact:ovo_bath_rules}}. Then it adds what is special to Beppu: {{fact:ovo_beppu_manners}}. On the heat, {{fact:ovo_hot}}.
+
+For the unusual baths in the same town, {{fact:ovo_sand}}. For the mud bath, {{fact:ovo_mud}}. And for steam, {{fact:ovo_steam}}.
+
+{{note|Our view: if the general rules and a local sign differ, follow the sign. Greetings and the bath-edge rule are small customs, so watch what the locals do on your first visit.}}
+
 ## Where to try an onsen on your trip
 
 The onsen rules above apply everywhere, but the setting changes. Near Tokyo, the [Hakone trip](hakone-trip-from-tokyo.html) and the [Yamanashi hot springs itinerary](yamanashi-hot-springs-2-day-itinerary.html) combine a bath with a short journey. In the north, see the [Hokkaido hot springs itinerary](hokkaido-hot-springs-3-day-itinerary.html) and the [Nagano snow monkeys trip](nagano-snow-monkeys-hot-springs-2-day-itinerary.html). In Kyushu, the [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html) and the [Kumamoto to Kagoshima itinerary](kumamoto-to-kagoshima-by-rail-itinerary.html) are built around baths, and our [Kyushu travel guide](kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond.html) compares the routes.
@@ -126,7 +134,7 @@ A second source, the Tokyo Convention & Visitors Bureau (GO TOKYO), makes two po
 
 If a full onsen trip is not practical, a public bath in the city is another way to try the same routine. GO TOKYO says that {{fact:gt_sento_vs_resort}}.
 
-Last reviewed on 1 December 2026 against the Japan National Tourism Organization, GO TOKYO and Tanabe City Kumano Tourism Bureau pages cited in this guide.
+Last reviewed on 11 December 2026 against the Japan National Tourism Organization, GO TOKYO, Tanabe City Kumano Tourism Bureau and Visit Oita pages cited in this guide.
 
 ## Before you go: a short checklist
 

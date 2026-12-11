@@ -42613,5 +42613,216 @@
    "izu-oshima-island-2-day-itinerary"
   ],
   "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_seven",
+  "text": "the Beppu Jigoku Tour has seven hells in two areas, five within walking distance in the Kannawa Onsen area and two in the quieter Shibaseki Onsen area about 3 km away, where bus or car transport is recommended",
+  "claim": "Visit Oita seven hells",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu Jigoku Tour - Visit the 7 Hot Spring Hells",
+  "source_url": "https://oita-tourism.com/en/onsenStories/jigokumeguri",
+  "must_contain": [
+   "with a total of seven hells to enjoy",
+   "five hells are within walking distance",
+   "approximately 3 km apart"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_time",
+  "text": "visiting all the hells takes about 3 hours, and a full day is recommended if you also want to walk the hot spring area and eat",
+  "claim": "Visit Oita tour time",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu Jigoku Tour - Visit the 7 Hot Spring Hells",
+  "source_url": "https://oita-tourism.com/en/onsenStories/jigokumeguri",
+  "must_contain": [
+   "the tour takes about 3 hours",
+   "recommended to spend a full day"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_umi",
+  "text": "Umi Jigoku is cobalt blue like the ocean with a Japanese garden, a water temperature of 98 degrees, and is best visited early in the day because it is large",
+  "claim": "Visit Oita Umi Jigoku",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu Jigoku Tour - Visit the 7 Hot Spring Hells",
+  "source_url": "https://oita-tourism.com/en/onsenStories/jigokumeguri",
+  "must_contain": [
+   "Umi Jigoku",
+   "the water temperature reaches 98 degrees",
+   "visit the most popular Umi-Jigoku (sea hell) early in the day"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_tatsumaki",
+  "text": "Tatsumaki Jigoku is a geyser that erupts every 30 to 40 minutes for 6 to 10 minutes, so you should check the eruption time at its entrance, and it is known as the oldest natural hell in Japan",
+  "claim": "Visit Oita Tatsumaki",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu Jigoku Tour - Visit the 7 Hot Spring Hells",
+  "source_url": "https://oita-tourism.com/en/onsenStories/jigokumeguri",
+  "must_contain": [
+   "The geyser erupts every 30 to 40 minutes for 6 to 10 minutes",
+   "check the eruption time of the geysers",
+   "oldest natural hell in Japan"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_scenic",
+  "text": "four of the seven hells, Umi, Chinoike, Tatsumaki and Shiraike, are designated national scenic spots",
+  "claim": "Visit Oita scenic spots",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu Jigoku Tour - Visit the 7 Hot Spring Hells",
+  "source_url": "https://oita-tourism.com/en/onsenStories/jigokumeguri",
+  "must_contain": [
+   "have been designated as national scenic spots"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_foot",
+  "text": "several hells have footbaths, and Onishibozu Jigoku has a day spa with indoor, outdoor and private family baths where towels can be bought",
+  "claim": "Visit Oita footbaths",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu Jigoku Tour - Visit the 7 Hot Spring Hells",
+  "source_url": "https://oita-tourism.com/en/onsenStories/jigokumeguri",
+  "must_contain": [
+   "places where visitors can enjoy footbaths",
+   "family baths (private baths)",
+   "towels are available for purchase"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_bath_rules",
+  "text": "the Oita tourism site says to wash before entering the bath, not to swim or splash, to keep hair and the small towel out of the water, and to take no photos where people may be undressed",
+  "claim": "Visit Oita basic rules",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Japanese Onsen: A Travelers Guide",
+  "source_url": "https://oita-tourism.com/en/onsenStories/onsen-etiquette",
+  "must_contain": [
+   "Always wash first",
+   "Don’t swim or splash",
+   "Keep hair and towels out of the water",
+   "No photos in any area where people might be undressed"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary",
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_beppu_manners",
+  "text": "in Beppu it is common to greet fellow bathers when entering and leaving, and locals do not sit on the edge of the bath, which is for resting your head",
+  "claim": "Visit Oita Beppu manners",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Japanese Onsen: A Travelers Guide",
+  "source_url": "https://oita-tourism.com/en/onsenStories/onsen-etiquette",
+  "must_contain": [
+   "it’s common to exchange greetings when entering and leaving the bath area",
+   "the edge is for resting your head, not your backside"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary",
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_hot",
+  "text": "Beppu hot springs are famous for high temperatures, typically around 43 degrees Celsius against 40 to 42 elsewhere in Japan, and adding cold water thins the minerals so it is polite to ask other bathers first",
+  "claim": "Visit Oita hot water",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Japanese Onsen: A Travelers Guide",
+  "source_url": "https://oita-tourism.com/en/onsenStories/onsen-etiquette",
+  "must_contain": [
+   "typically around 43",
+   "Adding cold water also thins out the onsen water",
+   "it’s polite to ask others in the bath before adjusting the temperature"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary",
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_sand",
+  "text": "at Takegawara Onsen staff bury you in sand warmed by hot spring water while you wear a yukata, whereas at Hyotan Onsen the sand is heated by steam and you have to do the burying yourself or get help",
+  "claim": "Visit Oita sand baths",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Japanese Onsen: A Travelers Guide",
+  "source_url": "https://oita-tourism.com/en/onsenStories/onsen-etiquette",
+  "must_contain": [
+   "Takegawara Onsen",
+   "sand is heated by filling the sand pit with hot spring water",
+   "you have to do the burying yourself"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary",
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_mud",
+  "text": "the mud bath at Hoyoland Onsen in Beppu should be limited to 10 to 15 minutes and is not suitable for young children",
+  "claim": "Visit Oita mud bath",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Japanese Onsen: A Travelers Guide",
+  "source_url": "https://oita-tourism.com/en/onsenStories/onsen-etiquette",
+  "must_contain": [
+   "Hoyoland Onsen",
+   "limit your bathing time to 10–15 minutes",
+   "not suitable for young children"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary",
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_steam",
+  "text": "at Kannawa Mushiyu in Beppu you lie on aromatic sekisho herbs in a stone steam chamber for an 8 to 10 minute session, fully clothed",
+  "claim": "Visit Oita steam bath",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Japanese Onsen: A Travelers Guide",
+  "source_url": "https://oita-tourism.com/en/onsenStories/onsen-etiquette",
+  "must_contain": [
+   "Kannawa Mushiyu",
+   "8–10-minute session",
+   "clothed steam bathing"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary",
+   "japan-onsen-etiquette"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ovo_mushi",
+  "text": "jigoku-mushi is food steamed with hot spring steam, popular since the Edo period, needs no seasoning because the steam carries minerals, and uses steam at 70 degrees or higher without fire or gas",
+  "claim": "Visit Oita jigoku-mushi",
+  "source_name": "Visit Oita (Oita Prefecture tourism): Beppu famous Jigoku-mushi",
+  "source_url": "https://oita-tourism.com/en/stories/jigokumushi",
+  "must_contain": [
+   "Jigoku-mushi is a cooking method using steam from hot springs",
+   "No seasoning is needed",
+   "does not use fire or gas"
+  ],
+  "topics": [
+   "oita-hot-springs-beppu-yufuin-4-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
  }
 ]
