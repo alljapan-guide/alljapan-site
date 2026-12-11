@@ -67,16 +67,6 @@ For the finale, JNTO says that {{fact:stk_kamuiwakka}}.
 
 {{photo:3|Visitors in the river at Kamuiwakka Falls}}
 
-## What Hokkaido's own tourism site says about the east
-
-JNTO's plan is built around the peninsula. The Hokkaido tourism organization (HOKKAIDO LOVE!) describes the whole eastern region, and it helps you place Shiretoko in a longer trip. On first visits, it says that {{fact:hke_first}}. On what the area holds, {{fact:hke_wildlife}}.
-
-On the sea side, the two sources describe the boats differently. JNTO's plan uses the sightseeing ship from the Utoro side. The organization says that {{fact:hke_cruise}}, and that {{fact:hke_rausu}}. So the choice of port decides what you are likely to see.
-
-For winter, JNTO describes a drift ice walk. The organization adds the larger boats: {{fact:hke_icebreaker}}. And on the walk itself, {{fact:hke_icewalk}}. In summer, beyond Shiretoko, {{fact:hke_flowers}}.
-
-{{note|Our view: the two sources agree on the broad picture but give different ports and seasons for the boats. Check the operator's current timetable for the date you plan to go, because both pages describe the usual pattern rather than a schedule.}}
-
 ## An optional extra
 
 If you have time, JNTO suggests another lake. It says that {{fact:stk_kaminoko}}.
@@ -111,7 +101,7 @@ Our view: this table is our own shortcut, built on the JNTO points above. Shiret
 | Any season, as a beginner | A guided nature program | Beginners are welcome and many programs include guides |
 | Evening | The star-watching or moon-watching tour | JNTO lists it among the nature experiences |
 
-Last reviewed on 8 December 2026 against the JNTO itinerary and the Hokkaido tourism organization page cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO itinerary cited in this guide.
 
 ## Which activity fits which traveller
 

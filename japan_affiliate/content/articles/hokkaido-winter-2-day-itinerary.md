@@ -56,8 +56,6 @@ JNTO explains the festival: {{fact:hkw_sapporo_fest}}. On the other sites, {{fac
 
 Our view: if you travel in February, book flights and hotels as soon as the dates are confirmed. The festivals bring large crowds, so plan the sculptures for the evening when they are lit.
 
-Hokkaido's own tourism site puts the festival in a wider winter picture. It says that {{fact:hkl_winter_events}}. The drift ice trips are in the far east, and the same site says that {{fact:hke_icebreaker}}. These belong to a different trip from this Asahikawa and Sapporo plan, and our [Shiretoko guide](shiretoko-peninsula-3-day-itinerary.html) is the nearer fit for that side of the island.
-
 ## If you miss the festival
 
 JNTO adds an alternative: {{fact:hkw_white}}.
@@ -104,7 +102,7 @@ For a snow trip closer to Tokyo, our [Niigata winter weekend itinerary](niigata-
 
 If the drift ice appeals, our [Shiretoko itinerary](shiretoko-peninsula-3-day-itinerary.html) has a season table that shows when the drift ice walk and the sightseeing ship run.
 
-Last reviewed on 6 December 2026 against the JNTO pages and the Hokkaido tourism site cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO pages cited in this guide.
 
 ## FAQ
 

@@ -40774,14 +40774,16 @@
  },
  {
   "id": "hkl_regions",
-  "text": "the Hokkaido tourism site divides the island into four regions: Central around Sapporo, Northern around the Furano lavender fields and Wakkanai, Southern around the Mt. Hakodate night view, and Eastern for its large-scale nature",
+  "text": "the Hokkaido tourism site groups the island into Central Hokkaido around Sapporo, Northern Hokkaido around Asahikawa, Biei, Furano and Wakkanai, Southern Hokkaido around Hakodate and Matsumae, and Eastern Hokkaido, home to the Shiretoko World Natural Heritage site",
   "claim": "HKL four regions",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Quick guide to Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/basic",
   "must_contain": [
-   "Hokkaido is broadly divided into four regions",
-   "Central Hokkaido area centered around Sapporo",
-   "Southern Hokkaido area with the famous night views from Mt. Hakodate"
+   "Central Hokkaido",
+   "Northern Hokkaido",
+   "Southern Hokkaido",
+   "Eastern Hokkaido",
+   "Shiretoko, a World Natural Heritage"
   ],
   "topics": [
    "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
@@ -40792,111 +40794,12 @@
  },
  {
   "id": "hkl_scale",
-  "text": "the site says Hokkaido is so vast that seeing all of it would take more than two weeks, and advises picking the must-see spots first and then exploring the destinations around them",
+  "text": "Hokkaido makes up more than 20 percent of Japan's total land area",
   "claim": "HKL scale",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
+  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Quick guide to Hokkaido",
+  "source_url": "https://www.visit-hokkaido.jp/en/basic",
   "must_contain": [
-   "seeing it in its entirety would require more than two weeks",
-   "Start by picking out the spots that you must visit, then explore the surrounding tourist destinations"
-  ],
-  "topics": [
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
-   "hokkaido-hot-springs-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hkl_spring",
-  "text": "spring arrives late in Hokkaido, with cherry blossoms typically peaking from late April to early May",
-  "claim": "HKL spring",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
-  "must_contain": [
-   "Spring arrives late in Hokkaido, with cherry blossoms typically reaching their peak from late April to early May"
-  ],
-  "topics": [
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
-   "hokkaido-hot-springs-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hkl_winter_events",
-  "text": "the Sapporo Snow Festival is held every February, and drift ice sightseeing is a winter experience in the Eastern Hokkaido area",
-  "claim": "HKL winter events",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
-  "must_contain": [
-   "the Sapporo Snow Festival, held in February every year, and drift ice sightseeing in the Eastern Hokkaido area"
-  ],
-  "topics": [
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
-   "hokkaido-hot-springs-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hkl_night_cold",
-  "text": "in Hokkaido the temperature dips at night even in summer, so the site tells visitors to bring a jacket",
-  "claim": "HKL cold nights",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
-  "must_contain": [
-   "the temperature dips at night even in summer, so remember to bring a jacket"
-  ],
-  "topics": [
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
-   "hokkaido-hot-springs-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hkl_onsen",
-  "text": "Hokkaido has numerous active volcanoes and one of the largest numbers of hot spring resorts in Japan, and the site recommends choosing accommodation with on-site hot spring baths",
-  "claim": "HKL onsen",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
-  "must_contain": [
-   "Hokkaido has numerous active volcanoes, giving it one of the largest number of hot spring resorts in Japan",
-   "We recommend choosing accommodations with on-site hot spring baths"
-  ],
-  "topics": [
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
-   "hokkaido-hot-springs-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hkl_cranes",
-  "text": "the Japanese crane is a winter sight in Eastern Hokkaido, and from autumn to winter close to 300 wild cranes visit sites such as the Tsurui-Ito Tancho Sanctuary",
-  "claim": "HKL cranes",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
-  "must_contain": [
-   "is a winter spectacle in Eastern Hokkaido",
-   "close to 300 wild cranes visit the Tsurui-Ito Tancho Sanctuary"
-  ],
-  "topics": [
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
-   "hokkaido-hot-springs-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hkl_daisetsu",
-  "text": "in September the earliest autumn foliage in Japan begins on the highest Hokkaido peaks such as Asahidake and Kurodake in Daisetsuzan National Park",
-  "claim": "HKL Daisetsuzan foliage",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): First time in Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/hajimete",
-  "must_contain": [
-   "In September, the earliest autumn foliage in Japan start appearing on the highest peaks in Hokkaido such as Asahidake and Kurodake"
+   "more than 20% of the total area of Japan"
   ],
   "topics": [
    "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko",
@@ -41691,142 +41594,6 @@
   "topics": [
    "vegetarian-and-vegan-travel-in-japan",
    "japan-halal-travel-guide"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_first",
-  "text": "the Hokkaido tourism site recommends first-time Shiretoko visitors do a walk around the Shiretoko Five Lakes or a cruise on the Shiretoko Peninsula",
-  "claim": "HKE first visit",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "If this is your first visit, a walk around the Shiretoko Five Lakes or a cruise on the Shiretoko Peninsula is recommended"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_eight",
-  "text": "the Five Lakes is one of the eight scenic views of Shiretoko, which also include the Kamuiwakka Hot Falls and the Shiretoko Pass, visited by trekking or on a cruise",
-  "claim": "HKE eight views",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "one of the eight scenic views of Shiretoko",
-   "Kamuiwakka Hot Falls and the Shiretoko Pass"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_cruise",
-  "text": "Shiretoko Peninsula cruises sail along the coastline to the tip of the peninsula, which cannot be reached by land, and wild brown bears can be watched from the sea",
-  "claim": "HKE cruise",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "to the tip of the Shiretoko Peninsula, which cannot be reached by land",
-   "watching wild brown bears from the sea"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_rausu",
-  "text": "nature cruises from Rausu on the eastern side offer whale watching in summer, and Steller's sea eagles and white-tailed sea eagles in winter",
-  "claim": "HKE Rausu",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "Nature cruises are also popular in Rausu",
-   "whale watching"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_icebreaker",
-  "text": "drift ice usually covers the Sea of Okhotsk from late January to around March, and the icebreaker Aurora from Abashiri and the Garinko from Monbetsu take visitors through it",
-  "claim": "HKE icebreakers",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "Usually from late January to around March, drift ice covers the Sea of Okhotsk",
-   "Aurora",
-   "Garinko"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_icewalk",
-  "text": "the Ryuhyo (Ice) Walk in Shiretoko Utoro is led by a professional guide on the ice floes and is available for about a month and a half in the coldest season",
-  "claim": "HKE ice walk",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "A professional guide will lead you on the ice floes",
-   "about a month and a half during the coldest season"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_flowers",
-  "text": "Koshimizu Primeval Flower Garden near Abashiri has about 200 kinds of plants from late May to early September, and a summer-only station on the JR Senmo Main Line opens within the garden",
-  "claim": "HKE flower garden",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "about 200 kinds of plants from late May to early September",
-   "Genseikaen Station opens in the park only during the summer season"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
-  ],
-  "verified_on": "2026-12-11"
- },
- {
-  "id": "hke_wildlife",
-  "text": "the Hokkaido tourism site describes Shiretoko as a peninsula with mountains over 1,000 meters high where drift ice nutrients feed an ecosystem from sea to land, with brown bears, Ezo sika deer, whales and orcas",
-  "claim": "HKE wildlife",
-  "source_name": "Hokkaido Tourism Organization (HOKKAIDO LOVE!): Area Guide Eastern Hokkaido",
-  "source_url": "https://www.visit-hokkaido.jp/en/feature/doutou",
-  "must_contain": [
-   "mountains more than 1,000 meters high",
-   "brown bears and Ezo sika deer"
-  ],
-  "topics": [
-   "shiretoko-peninsula-3-day-itinerary",
-   "hokkaido-winter-2-day-itinerary",
-   "hokkaido-travel-guide-sapporo-hakodate-and-shiretoko"
   ],
   "verified_on": "2026-12-11"
  },

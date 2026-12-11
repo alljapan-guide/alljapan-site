@@ -640,3 +640,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-11(続2) 強化: fuji-five-lakes-3-day-itinerary / yamanashi-hot-springs-2-day-itinerary
 - yamanashi-kankou.jp(山梨県公式の英語観光ガイド)から事実12件(ymk_*)を追加・検証。正しいURLは /english/explore-by-area/<エリア>/index.html(/foreign/english/... は共通トップが返るだけ)。富士五湖(最大・最深・標高・溶岩洞窟3度・溶岩樹型・浅間神社)、甲州のワイン・石和温泉、甲府の武田信玄ゆかりの地・湯村温泉・昇仙峡。
 - 注意: visit-hokkaido.jp の feature/hajimete と feature/doutou が 404 またはタイムアウトに(サイト側の不調か移転)。hkl_* は404の猶予(7日)で維持。hke_* は「本文不一致」と判定されて検証日が消えたため、直前の検証日(12-08)に戻して保持(ページに到達できないための措置。サイトが復旧したら再検証し、本当に消えていたら該当の記述を外す)。shikoku-tourism.com も一時的に接続リセット(skf_* は保持)。
+
+## 2026-12-11(続3) #258 失敗の修正: 北海道公式サイトの特集ページが消えた
+- #258(bcce1a3)は pipeline.build で失敗: visit-hokkaido.jp の feature/hajimete が404、feature/doutou が本文不一致(サイトの再構成)。CIでもローカルでも同じ。直前に検証日を戻して保持したのは誤りだった(CIは正しく失敗する)。
+- 対応: 取得できる出典がない記述を記事から外し、事実を削除(hkl_spring/winter_events/night_cold/onsen/cranes/daisetsu、hke_* 8件、計14件)。hkl_regions と hkl_scale は取得できる https://www.visit-hokkaido.jp/en/basic(Quick guide)に付け替え(4地域区分・国土の20%超)。北海道旅行ガイドにだけ北海道公式サイトの節が残り、冬の2日・温泉3日・知床の3記事は JNTO のみに戻した。
+- 教訓: 検証日の「戻し」は、出典が消えたと分かった時点でやらない。404や本文不一致が続くなら記述を外す。
+- shikoku-tourism.com の接続リセットは一時的(次回検証で復旧確認済み、skf_* は検証OK)。
