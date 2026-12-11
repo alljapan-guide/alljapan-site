@@ -3,7 +3,7 @@ title: Fuji Five Lakes: A 3-Day Itinerary from Tokyo to Kawaguchiko
 slug: fuji-five-lakes-3-day-itinerary
 description: A 3-day Fuji Five Lakes itinerary from JNTO: getting there from Tokyo, Lake Kawaguchi, Oshino Hakkai, Lake Saiko caves, Lake Shoji, Lake Motosu and Fuji-Q.
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Lake Motosu Mount Fuji | Oshino Hakkai | Narusawa Ice Cave
@@ -75,6 +75,14 @@ If you want a thrill instead of a hike, JNTO lists a theme park as an extra. It 
 
 Our view: a day at the park fits better if you travel with children or you have already seen the views, since it takes a whole day.
 
+## What Yamanashi's own tourism guide adds
+
+JNTO's plan goes lake by lake. The prefecture's official guide (Official Travel Guide Yamanashi) fills in what separates the lakes. On the area as a whole, {{fact:ymk_fuji_area}}. On size and depth, {{fact:ymk_yamanaka}}. {{fact:ymk_saiko}}. And {{fact:ymk_motosu}}.
+
+For things that are not lakes, it adds two sights. On the caves, {{fact:ymk_caves}}. On the old eruption, {{fact:ymk_lava_trees}}. For a shrine, {{fact:ymk_asama}}.
+
+The two sources agree on which lake is largest and which is smallest, and the prefecture's page adds depth and elevation. Our view: if you only have time for one lake beyond Kawaguchiko, choose by what you want, since the prefecture lists Motosuko for water sports, Saiko for its steep wooded shore and Yamanakako for its closeness to the mountain.
+
 ## How to adapt the plan
 
 Our view: three days is a lot for a first-time visitor who also wants Tokyo and Kyoto. If you are short of time, a one-night stay by Lake Kawaguchi still gives you the morning view, the ropeway and Oshino Hakkai. If you have more time, spread the lakes over three nights so you are not changing hotels every day.
@@ -96,6 +104,8 @@ For the whole Tokyo area at a glance, including travel times, day trips and two-
 If you are thinking of climbing the mountain rather than viewing it, see our [Mt. Fuji climbing guide](mt-fuji-climbing-guide-for-first-timers.html).
 
 For another trip with mountain views, see our [Yamanashi hot springs: a 2-day trip from Tokyo](yamanashi-hot-springs-2-day-itinerary.html).
+
+Last reviewed on 11 December 2026 against the JNTO itinerary and the Official Travel Guide Yamanashi pages cited in this guide.
 
 ## FAQ
 

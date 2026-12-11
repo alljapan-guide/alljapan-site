@@ -3,7 +3,7 @@ title: Yamanashi Hot Springs: A 2-Day Trip from Tokyo to Masutomi Onsen
 slug: yamanashi-hot-springs-2-day-itinerary
 description: A 2-day Yamanashi itinerary from JNTO: Erinji and Hokoji temples, Masutomi Onsen, hoto noodles, Mt. Amari and Hakusan hot springs, an easy trip from Tokyo.
 date: 2026-11-10
-updated: 2026-11-16
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: file:恵林寺 - panoramio (7).jpg | Houtou Yamanashi
@@ -73,6 +73,14 @@ Our view: if you only have one day, choose Masutomi Onsen as a day-trip destinat
 
 For another trip from the capital, our [Hakone guide](hakone-trip-from-tokyo.html) and our [Fuji Five Lakes itinerary](fuji-five-lakes-3-day-itinerary.html) show other options with mountain views, and our [best day trips from Tokyo](best-day-trips-from-tokyo.html) lists more.
 
+## What Yamanashi's own tourism guide adds
+
+JNTO's plan stays near Enzan and Masutomi. The prefecture's official guide (Official Travel Guide Yamanashi) covers the neighbouring areas, which suit the optional Kofu extra. On Kofu, {{fact:ymk_shingen}}. For a bath with a story, {{fact:ymk_yumura}}. And on scenery, {{fact:ymk_shosenkyo}}.
+
+For the fruit and wine that JNTO mentions, the guide adds history. On the Koshu area, {{fact:ymk_koshu_wine}}. And for a bath after the vineyards, {{fact:ymk_isawa_onsen}}.
+
+{{note|Our view: the Shingen link is the thread that ties these pages to JNTO's plan, since both sources connect the springs to the warlord. Treat the prefecture's wording on who visited which bath as tradition, not as a documented record.}}
+
 ## Who this trip suits
 
 Our view: this trip suits travellers who want a quiet overnight with a bath, a regional meal and a small amount of walking. It is less suited to those who want a big sight or a lively town, since the villages are small and many shops close early. It works well in spring, when the temple gardens bloom, and in early summer, when the azaleas and irises on the mountain are at their best. Pack light, because you will carry your bag on buses and between stops, and bring a small towel for the bath. If you travel on a weekend, book your room first, since small hot spring inns have few rooms.
@@ -114,7 +122,7 @@ items: Erinji=A Takeda family temple from 1330 with landscape gardens | Hokoji=P
 - **Leaving the taxi to chance.** JNTO's second day uses a taxi from Nirasaki Station to the mountain. Ask your inn about taxis in advance, since small towns have few.
 - **Going to the bath without knowing the rules.** Our [onsen etiquette guide](japan-onsen-etiquette.html) covers the steps before you enter the water.
 
-Last reviewed on 16 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO pages and the Official Travel Guide Yamanashi cited in this guide.
 
 ## Where to stay and what to book
 

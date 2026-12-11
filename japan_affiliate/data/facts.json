@@ -43092,5 +43092,189 @@
    "central-kyushu-aso-yufuin-3-day-itinerary"
   ],
   "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_fuji_area",
+  "text": "the Yamanashi guide says the area just north of Mount Fuji gets more visitors than any other part of Yamanashi, and names the five lakes as Kawaguchiko, Yamanakako, Saiko, Shojiko and Motosuko",
+  "claim": "YMK Fuji area",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "gets more visitors than any other part of Yamanashi",
+   "Lake Kawaguchiko, Lake Yamanakako, Lake Saiko, Lake Shojiko, and Lake Motosuko"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_motosu",
+  "text": "Lake Motosuko is the westernmost and deepest of the Fuji Five Lakes, the ninth deepest lake in Japan, and part of Fuji-Hakone-Izu National Park popular for windsurfing, canoeing and yachting",
+  "claim": "YMK Motosuko",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "westernmost and deepest of the famous Fuji Five Lakes",
+   "ninth deepest lake in Japan"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_yamanaka",
+  "text": "Lake Yamanakako is the largest of the Fuji Five Lakes, has the third-highest elevation of any lake in Japan, and is the closest of the five to Mount Fuji",
+  "claim": "YMK Yamanakako",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "largest of the Fuji Five Lakes",
+   "third-highest elevation of any lake in Japan",
+   "closest of the five to Mount Fuji"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_saiko",
+  "text": "Lake Saiko is the second smallest of the Fuji Five Lakes but the second deepest, with a maximum depth of 71.7 meters, and is surrounded by steep wooded slopes",
+  "claim": "YMK Saiko",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "second smallest of the Fuji Five Lakes",
+   "maximum water depth of 71.7 meters"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_caves",
+  "text": "the area has several lava caves where the temperature stays a cool 3 degrees Celsius year round, and the Nishiura bar district in Fujiyoshida is suggested for a cold beer afterwards",
+  "claim": "YMK lava caves",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "several lava caves",
+   "stays a cool 3",
+   "Nishiura bar district"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_lava_trees",
+  "text": "Narusawa village has many lava tree molds, hollow lava formations around tree trunks formed in the great eruption of Mt. Fuji in the year 864",
+  "claim": "YMK lava tree molds",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "lava tree molds",
+   "eruption of Mt. Fuji in the year 864"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_asama",
+  "text": "Kawaguchi Asama Shrine is one of about 1,300 Asama shrines in Japan that enshrine the deity of volcanoes, and is part of the Mt. Fuji UNESCO World Cultural Heritage site",
+  "claim": "YMK Asama shrine",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Fujisan and Fujigoko Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/index.html",
+  "must_contain": [
+   "approximately 1,300 Asama shrines",
+   "Mt. Fuji UNESCO World Cultural Heritage site"
+  ],
+  "topics": [
+   "fuji-five-lakes-3-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_koshu_wine",
+  "text": "the Isawa and Koshu area has grown grapes and peaches for centuries and has been a center of Japanese viticulture since the 1800s, with vineyards around Katsunuma Station offering tours and tastings",
+  "claim": "YMK Koshu wine",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Isawa Onsen, Koshu and Winery Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/isawa-koshu-winery/index.html",
+  "must_contain": [
+   "center of Japanese viticulture since the 1800s",
+   "around Katsunuma Station and beyond offer tours and tastings"
+  ],
+  "topics": [
+   "yamanashi-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_isawa_onsen",
+  "text": "the guide suggests a soak in Isawa Onsen after the vineyards, a scenic resort town encircled by mountains and famed for its cherry blossoms in spring",
+  "claim": "YMK Isawa Onsen",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Isawa Onsen, Koshu and Winery Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/isawa-koshu-winery/index.html",
+  "must_contain": [
+   "soak in a hot spring at Isawa Onsen",
+   "famed for its spectacular cherry blossoms in spring"
+  ],
+  "topics": [
+   "yamanashi-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_shingen",
+  "text": "Kofu is the capital and largest city of Yamanashi and is popular with history fans for sites tied to the sixteenth-century warlord Takeda Shingen, including Takeda Shrine and the Kofu Gozan temples",
+  "claim": "YMK Shingen sites",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Kofu and Shosenkyo Gorge Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/kofu-shosenkyo-gorge/index.html",
+  "must_contain": [
+   "capital and largest city of Yamanashi",
+   "Takeda Shingen",
+   "Takeda Shrine"
+  ],
+  "topics": [
+   "yamanashi-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_yumura",
+  "text": "Yumura Onsen near Kofu is said to have been visited by Takeda Shingen himself to hasten his recovery from battle wounds",
+  "claim": "YMK Yumura Onsen",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Kofu and Shosenkyo Gorge Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/kofu-shosenkyo-gorge/index.html",
+  "must_contain": [
+   "Yumura Onsen",
+   "to hasten his recovery from battle wounds"
+  ],
+  "topics": [
+   "yamanashi-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
+ },
+ {
+  "id": "ymk_shosenkyo",
+  "text": "Shosenkyo Gorge just outside Kofu is called one of the most beautiful gorges in Japan, lies in Chichibu-Tama-Kai National Park, and Sengataki Waterfall at its end is roughly 30 meters tall",
+  "claim": "YMK Shosenkyo",
+  "source_name": "Official Travel Guide Yamanashi (Yamanashi Prefecture): Kofu and Shosenkyo Gorge Area",
+  "source_url": "https://www.yamanashi-kankou.jp/english/explore-by-area/kofu-shosenkyo-gorge/index.html",
+  "must_contain": [
+   "one of the most beautiful gorges in Japan",
+   "Chichibu-Tama-Kai National Park",
+   "roughly 30 meters tall"
+  ],
+  "topics": [
+   "yamanashi-hot-springs-2-day-itinerary"
+  ],
+  "verified_on": "2026-12-11"
  }
 ]

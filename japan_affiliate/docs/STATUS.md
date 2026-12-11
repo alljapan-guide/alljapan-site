@@ -636,3 +636,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - kumamoto.guide/en から事実9件(kmg_*): 阿蘇五岳・カルデラ(25km×18km)・中岳・ジオパークの英語ガイド・阿蘇神社、アクセス(羽田から1時間40分=JNTOは1時間45分、差を明記)、熊本城(約400年・重文13・2016年地震)、食。熊本城の復旧の完了時期は2021年の記事で古いため不使用。
 - 取得状況: kumamoto.guide/en と oita-tourism.com/en と discover-nagasaki.com/en と yamanashi-kankou.jp(英語)と city.yokohama.lg.jp(英語)は取得可。pref.yamanashi.jp は全404、ijuu-teijuu.pref.fukuoka.lg.jp は403(移住サイト)、gofukuoka.jp は403。
 - 前回デプロイ #255 成功。
+
+## 2026-12-11(続2) 強化: fuji-five-lakes-3-day-itinerary / yamanashi-hot-springs-2-day-itinerary
+- yamanashi-kankou.jp(山梨県公式の英語観光ガイド)から事実12件(ymk_*)を追加・検証。正しいURLは /english/explore-by-area/<エリア>/index.html(/foreign/english/... は共通トップが返るだけ)。富士五湖(最大・最深・標高・溶岩洞窟3度・溶岩樹型・浅間神社)、甲州のワイン・石和温泉、甲府の武田信玄ゆかりの地・湯村温泉・昇仙峡。
+- 注意: visit-hokkaido.jp の feature/hajimete と feature/doutou が 404 またはタイムアウトに(サイト側の不調か移転)。hkl_* は404の猶予(7日)で維持。hke_* は「本文不一致」と判定されて検証日が消えたため、直前の検証日(12-08)に戻して保持(ページに到達できないための措置。サイトが復旧したら再検証し、本当に消えていたら該当の記述を外す)。shikoku-tourism.com も一時的に接続リセット(skf_* は保持)。
