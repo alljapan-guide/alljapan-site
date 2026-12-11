@@ -3,7 +3,7 @@ title: Izu Oshima Island: A 2-Day Tokyo Island Trip with a Volcano
 slug: izu-oshima-island-2-day-itinerary
 description: A 2-day Izu Oshima itinerary from JNTO: jet ferry from Tokyo, the Mt. Mihara crater walk, volcano museum, camellia park, Hamanoyu hot spring and bekko sushi.
 date: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-11
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Mount Mihara Oshima | Oshima Airport aircraft | Izu Oshima beach
@@ -107,6 +107,14 @@ The ferry decides how much of the trip is left, so it helps to see every figure 
 | Mt. Mihara, whole hike including the caldera circuit | On foot | 1 to 2 hours |
 | Oshima Island Park to Hamanoyu | Oshima Bus to Motomachi Pier, then walk | 4-minute walk |
 
+## Where Tokyo's own tourism bureau differs
+
+JNTO's figures are for the jet ferry to Okada Port and the flight. GO TOKYO, the Tokyo bureau, writes about the same island from the city's side, and some of its numbers differ. On access, {{fact:gto_access}}. JNTO gives 1 hour 45 minutes for the jet ferry and 30 minutes for the flight, while GO TOKYO gives around two hours and 25 minutes. The pages also name the departure point differently, a pier and a ferry terminal at Takeshiba. We cannot tell from the pages why the figures differ, so treat them as approximate and check the operator's current timetable.
+
+On the island itself, the bureau adds scenery that the plan above does not cover. On the volcano, {{fact:gto_desert}}. On the coast, {{fact:gto_semba}}. On timing, {{fact:gto_camellia}}. Also, {{fact:gto_festival}}. For souvenirs, {{fact:gto_souvenirs}}. On length, {{fact:gto_two_days}}, which matches JNTO's two-day plan.
+
+{{note|Our view: both sources agree on two days and on camellias in the first months of the year. Use JNTO's plan for the route, and GO TOKYO's page to choose the month, since it gives the best weeks for the blossoms.}}
+
 ## Ferry or flight, one night or two?
 
 Our view: the table shows why a day trip is tight. JNTO plans two days, and the ferry alone takes a large part of each end of the trip.
@@ -131,7 +139,7 @@ Our view: these are the ones worth avoiding.
 
 If you want hot spring rules before the bath, our [onsen etiquette guide](japan-onsen-etiquette.html) explains them.
 
-Last reviewed on 19 November 2026 against the JNTO itinerary cited in this guide.
+Last reviewed on 11 December 2026 against the JNTO itinerary and the GO TOKYO page cited in this guide.
 
 ## FAQ
 

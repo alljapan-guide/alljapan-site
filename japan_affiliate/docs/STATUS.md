@@ -615,3 +615,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-10 強化: izakaya-dining-guide-japan
 - tohokukanko.jp の郷土料理・和牛ページ(dining/detail_30, 31)から事実6件(tki_*)を追加・検証: きりたんぽ、しょっつる鍋、せんべい汁、芋煮、はらこ飯、米沢牛。居酒屋ガイドに「北の地方メニューで出会う料理」を追加(JNTOは全国像、東北観光推進機構は地域料理)。前回デプロイ #250 成功。
 - 東北の出典で補強できそうな記事は概ね使い切り(旅程・土産・寿司・ラーメン・居酒屋)。残りのJNTOのみ記事は関東(横浜・千葉・伊豆大島・富士五湖・山梨)・九州・京都近郊などで、非JNTOの到達可能な出典が乏しい。
+
+## 2026-12-11 強化: izu-oshima-island-2-day-itinerary
+- GO TOKYO の伊豆大島ページ(destinations/izu-and-ogasawara-islands/oshima-island)から事実7件(gto_*)を追加・検証。JNTO(ジェット船1時間45分・飛行30分)とGO TOKYO(約2時間・調布から25分・自動車フェリー5〜7時間)で数値が違う点を明記(理由は推測せず)。黒い砂漠・地層大切断面・筆島・椿の見頃(2月下旬〜3月中旬)・椿まつり・特産品を追加。
+- 発見: GO TOKYO は東京都の島(伊豆諸島・小笠原)の個別ページを持つ。他の都内・都下の記事(JNTOのみ)にも使える可能性: 関東ガイド、東京近郊の日帰り等。
+- 前回デプロイ #251・定期実行 #252 成功。
