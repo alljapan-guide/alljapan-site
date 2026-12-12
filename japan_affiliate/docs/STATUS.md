@@ -654,3 +654,8 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-12 #260 失敗の修正(yokohamajapan.com の取得)
 - #260(6000506)は pipeline.build で失敗: CIから www.yokohamajapan.com へのアクセスが「307 Temporary Redirect」で、新規の事実10件の検証日が付かなかった(クッキーを使うリダイレクトで、クッキー無しだとループに見える可能性)。
 - 対応: 取得時にクッキー保持(HTTPCookieProcessor)を追加。リダイレクト系(301/302/303/307/308)のエラーも、直近の検証日を保持する「アクセス問題」に含めた(404・本文不一致は従来どおり消す)。ローカルでは取得・検証OK。
+
+## 2026-12-12(夜) 強化: kyushu-culture-3-day-itinerary / kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond
+- 既存の検証済み事実(長崎県 dng_*、熊本県 kmg_*、大分県 ovo_*)で、九州の旅程記事と九州ハブに「県の観光公式サイトが足すこと」を追加。新規事実なし。
+- 定期実行 #262 成功。ただしCIでは www.yokohamajapan.com が307を返し続けており(クッキー保持でも解消せず)、yko_* の検証日は「保持」で通っている。90日以内にローカルで再検証して日付を更新すること(夜間の全件検証で更新される)。
+- 残る出典不足: 福岡(gofukuoka.jp 403)、神戸、京都北部、千葉、東北の一部以外の関東。

@@ -3,7 +3,7 @@ title: Kyushu 3-Day Itinerary: Nagasaki, Kumamoto and Kagoshima
 slug: kyushu-culture-3-day-itinerary
 description: A 3-day Kyushu itinerary from JNTO: Nagasaki Peace Park and Glover Garden, Huis Ten Bosch, Kumamoto Castle and Sengan-en in Kagoshima, with the train links.
 date: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-12
 cluster: itineraries
 affiliates: trip_things | klook | viator | trip_hotels
 image_queries: Nagasaki Peace Park Peace Statue | Glover Garden Nagasaki | Huis Ten Bosch Nagasaki | Kumamoto Castle
@@ -44,6 +44,8 @@ For the afternoon, JNTO points to the harbour district: {{fact:kcu_oura}}.
 
 {{photo:2|Glover Garden in Nagasaki}}
 
+The prefecture's own guide (DISCOVER NAGASAKI) adds two practical points for this stop. On the churches, {{fact:dng_wh_notice}}. On food, {{fact:dng_champon}}.
+
 ## Day 2: Huis Ten Bosch
 
 JNTO's second day starts with a train: {{fact:kcu_huis}}.
@@ -62,6 +64,8 @@ JNTO starts with the castle: {{fact:kcu_tram}}. On the castle itself, {{fact:kcu
 
 {{photo:4|Kumamoto Castle with its stone walls}}
 
+Kumamoto Prefecture's tourism site (kumamoto.guide) gives the castle's age and scale. It says that {{fact:kmg_castle}}. On what else to eat in the city, {{fact:kmg_food}}.
+
 Then the transfer: {{fact:kcu_to_kagoshima}}. On the garden, JNTO says that {{fact:kcu_sengan}}.
 
 For the volcano, {{fact:kcu_sakurajima}}.
@@ -69,6 +73,8 @@ For the volcano, {{fact:kcu_sakurajima}}.
 {{warn|Check volcano activity and ferry conditions before you plan Sakurajima. JNTO describes it as an active volcano, so allow flexibility and follow official guidance on the day.}}
 
 Our [Kumamoto to Kagoshima rail itinerary](kumamoto-to-kagoshima-by-rail-itinerary.html) covers the area from a slower, railway-focused angle.
+
+Last reviewed on 12 December 2026 against the JNTO itinerary, the DISCOVER NAGASAKI pages and the kumamoto.guide pages cited in this guide.
 
 ## How to pace the three days
 

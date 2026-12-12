@@ -3,7 +3,7 @@ title: Kyushu Travel Guide: Fukuoka, Nagasaki, Kumamoto, Beppu and How to Link T
 slug: kyushu-travel-guide-fukuoka-nagasaki-kumamoto-and-beyond
 description: A Kyushu planning hub: how to enter the island, which 3-4 day JNTO route suits hot springs, history or ceramics, and how to link Fukuoka, Nagasaki and Kumamoto.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-12
 cluster: itineraries
 affiliates: trip_trains | trip_things | klook | viator
 image_queries: Canal City Hakata Fukuoka | Nagasaki Dejima | Beppu hot spring hell Chinoike Jigoku | Aso caldera Daikanbo
@@ -60,6 +60,12 @@ Kyushu is one of the best places in Japan to build a trip around hot springs, an
 
 {{photo:4|Mt. Aso and its caldera}}
 
+## What the prefectures' own tourism sites add
+
+JNTO gives the routes. Three of Kyushu's prefectures run English tourism sites that say what to expect on the ground. For Nagasaki, the prefecture's guide says that {{fact:dng_wh_two}}, and that {{fact:dng_support}}. For Kumamoto, {{fact:kmg_caldera}}. For Oita, {{fact:ovo_seven}}.
+
+For your own planning, the most useful differences are in access and rules. Nagasaki's page says that {{fact:dng_wh_notice}}. Kumamoto's page gives its own travel times: {{fact:kmg_access_air}}. Our detailed guides use each of these sources: the [Nagasaki and Saga guide](nagasaki-saga-ceramics-3-day-itinerary.html), the [Aso and Yufuin itinerary](central-kyushu-aso-yufuin-3-day-itinerary.html) and the [Oita hot springs itinerary](oita-hot-springs-beppu-yufuin-4-day-itinerary.html).
+
 ## Ceramics and the quieter west
 
 If you like crafts, the [Nagasaki and Saga guide](nagasaki-saga-ceramics-3-day-itinerary.html) is the one to read. JNTO says that {{fact:ngs_fukuoka}}. It uses Nagasaki as the first base and then moves to Arita and Karatsu, so it suits a second visit when the headline sights are already behind you.
@@ -79,7 +85,7 @@ Okinawa is not part of Kyushu, but many visitors link it with the island by air.
 | You have 4 days and want to relax | Oita | Beppu, Yufuin and Kunisaki |
 | You have only a day or two | Fukuoka alone | Close to the airport, with Dazaifu nearby |
 
-Last reviewed on 12 November 2026 against the JNTO pages cited in this guide.
+Last reviewed on 12 December 2026 against the JNTO pages and the Nagasaki, Kumamoto and Oita prefectural tourism pages cited in this guide.
 
 ## Getting around Kyushu
 
