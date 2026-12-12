@@ -96,11 +96,14 @@ def default_fetch(url, tries=3, forbidden_retries=4):
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 JapanCompassFactCheck/1.0",
         "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"})
+    import http.cookiejar
+    # Some sites set a cookie and redirect; without a cookie jar that looks like a redirect loop.
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
     forbidden_left = forbidden_retries
     i = 0
     while True:
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with opener.open(req, timeout=30) as r:
                 return read_with_deadline(r).decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             transient = e.code == 403 or (e.code in (301, 302, 303, 307, 308) and "infinite loop" in str(e))
@@ -144,7 +147,7 @@ def verify(fetch=default_fetch, today=None, only=None):
             ok, reason = False, f"fetch failed: {e}"
             # A timeout or refused connection says nothing about the page (some sites block the CI runner's network);
             # 403 and server errors are access problems of the same kind; an HTTP 404 or a page that no longer matches does clear the check.
-            network_error = not isinstance(e, urllib.error.HTTPError) or e.code in (403, 408, 429, 500, 502, 503, 504)
+            network_error = not isinstance(e, urllib.error.HTTPError) or e.code in (301, 302, 303, 307, 308, 403, 408, 429, 500, 502, 503, 504)
             not_found = isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)
         if ok:
             f["verified_on"] = today.isoformat()

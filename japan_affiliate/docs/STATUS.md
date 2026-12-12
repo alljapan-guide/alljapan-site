@@ -650,3 +650,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 ## 2026-12-12 強化: yokohama-day-trip-from-tokyo
 - 横浜観光コンベンション・ビューローの公式ガイド www.yokohamajapan.com(横浜市の英語観光案内からリンク)から事実10件(yko_*)を追加・検証: 食の「日本初」(ナポリタン・シーフードドリア・アイスクリーム・バンブーカクテル・牛鍋)、家系ラーメン、新横浜ラーメン博物館、カップヌードルミュージアム、総持寺・能楽堂・万葉倶楽部。JNTO(Japan最大の中華街)と公式(世界最大級の中華街の一つ)の表現の違いを併記し、数値は書かず。official_domains と許可ホストに yokohamajapan.com を追加。
 - 山梨・長崎・熊本・大分・横浜の英語版公式サイトは取得可。残る課題: 福岡(gofukuoka.jp)は403、visit-hokkaido.jp の特集ページは再構成で不安定(/en/basic のみ可)。
+
+## 2026-12-12 #260 失敗の修正(yokohamajapan.com の取得)
+- #260(6000506)は pipeline.build で失敗: CIから www.yokohamajapan.com へのアクセスが「307 Temporary Redirect」で、新規の事実10件の検証日が付かなかった(クッキーを使うリダイレクトで、クッキー無しだとループに見える可能性)。
+- 対応: 取得時にクッキー保持(HTTPCookieProcessor)を追加。リダイレクト系(301/302/303/307/308)のエラーも、直近の検証日を保持する「アクセス問題」に含めた(404・本文不一致は従来どおり消す)。ローカルでは取得・検証OK。
