@@ -3,7 +3,7 @@ title: Yokohama Day Trip from Tokyo: Minato Mirai, Sankeien and Chinatown
 slug: yokohama-day-trip-from-tokyo
 description: How to do Yokohama from Tokyo using JNTO: Minato Mirai 21, the Red Brick Warehouse, Sankeien Garden, a bay cruise and Chinatown, with train and bus links.
 date: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-12
 cluster: itineraries
 affiliates: trip_hotels | trip_things | klook | viator
 image_queries: Minato Mirai 21 Yokohama skyline | Yokohama Red Brick Warehouse | Sankeien Garden Yokohama | Yokohama Chinatown gate
@@ -64,6 +64,16 @@ JNTO ends in the biggest Chinatown. It says that {{fact:yok_chinatown}}. And on 
 
 Our view: Chinatown is the natural dinner stop, since the route finishes near the port and the food is the draw. Check which restaurants are open and whether they take bookings.
 
+## What Yokohama's own visitors guide adds: food firsts
+
+JNTO's plan is a walk. The city's official visitors guide (run by the Yokohama Convention and Visitors Bureau) is strongest on eating. It says that {{fact:yko_first}}. On specific dishes, {{fact:yko_napolitan}}. For a cold treat, {{fact:yko_bashamichi}}. And {{fact:yko_bamboo}}.
+
+For noodles, {{fact:yko_ramen_museum}}. On a local style, {{fact:yko_iekei}}. For beef, {{fact:yko_gyunabe}}. On where to eat in the evening, {{fact:yko_chinatown_wide}}. JNTO calls the same district Japan's biggest Chinatown, while the city's guide says one of the world's largest, so the two describe its size in different terms and neither gives a figure.
+
+If you want a hands-on stop rather than a meal, {{fact:yko_cupnoodles}}. And for culture, {{fact:yko_culture}}.
+
+{{note|Our view: the guide's food stories are pitched as "firsts" and origins, so treat them as local tradition rather than settled history, and check each restaurant's own page for hours before you plan the evening around one.}}
+
 ## How to pace the day
 
 Our view: start at the waterfront while the light is good for the skyline, and keep Landmark Tower for the late afternoon if the weather is clear, so you can see the city and then the lights. Plan the bus to Sankeien as the quiet middle of the day, and leave at least an hour there. If the weather is wet, move the museum and the Red Brick Warehouse indoors to the front of the plan, and keep the garden for another day.
@@ -90,11 +100,17 @@ For the whole Tokyo area at a glance, including travel times, day trips and two-
 
 JNTO lists Yokohama among its accessible tourism pages; our [accessible travel guide](accessible-travel-in-japan-wheelchair-guide.html) turns them into a checklist.
 
+Last reviewed on 12 December 2026 against the JNTO itinerary and the Yokohama Official Visitors Guide pages cited in this guide.
+
 ## FAQ
 
 ### How long does it take to get from Tokyo to Yokohama?
 
 JNTO says it takes 40 minutes, with frequent trains from different Tokyo stations.
+
+### What is Yokohama known for eating?
+
+The city's official visitors guide says that {{fact:yko_first}}. For noodles, {{fact:yko_ramen_museum}}.
 
 ### How many days do I need?
 

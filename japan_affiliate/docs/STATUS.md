@@ -646,3 +646,7 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 対応: 取得できる出典がない記述を記事から外し、事実を削除(hkl_spring/winter_events/night_cold/onsen/cranes/daisetsu、hke_* 8件、計14件)。hkl_regions と hkl_scale は取得できる https://www.visit-hokkaido.jp/en/basic(Quick guide)に付け替え(4地域区分・国土の20%超)。北海道旅行ガイドにだけ北海道公式サイトの節が残り、冬の2日・温泉3日・知床の3記事は JNTO のみに戻した。
 - 教訓: 検証日の「戻し」は、出典が消えたと分かった時点でやらない。404や本文不一致が続くなら記述を外す。
 - shikoku-tourism.com の接続リセットは一時的(次回検証で復旧確認済み、skf_* は検証OK)。
+
+## 2026-12-12 強化: yokohama-day-trip-from-tokyo
+- 横浜観光コンベンション・ビューローの公式ガイド www.yokohamajapan.com(横浜市の英語観光案内からリンク)から事実10件(yko_*)を追加・検証: 食の「日本初」(ナポリタン・シーフードドリア・アイスクリーム・バンブーカクテル・牛鍋)、家系ラーメン、新横浜ラーメン博物館、カップヌードルミュージアム、総持寺・能楽堂・万葉倶楽部。JNTO(Japan最大の中華街)と公式(世界最大級の中華街の一つ)の表現の違いを併記し、数値は書かず。official_domains と許可ホストに yokohamajapan.com を追加。
+- 山梨・長崎・熊本・大分・横浜の英語版公式サイトは取得可。残る課題: 福岡(gofukuoka.jp)は403、visit-hokkaido.jp の特集ページは再構成で不安定(/en/basic のみ可)。
