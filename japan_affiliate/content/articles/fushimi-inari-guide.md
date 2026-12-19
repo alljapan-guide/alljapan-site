@@ -74,8 +74,6 @@ The official Fushimi area page points visitors to crowd information: {{fact:fi_c
 
 ## A guided visit
 
-The Kyoto City Tourism Association also lists a guided option: {{fact:fi_tour}}. The page asks that {{fact:fi_tour_photos}}. Check dates and availability on the booking page first.
-
 Guided experiences are also sold on {{aff:gyg|GetYourGuide}}, {{aff:klook|Klook}} and {{aff:viator|Viator}}. Compare what each includes, the meeting point and the cancellation terms before you book.
 
 ## Beyond the shrine: sake in Fushimi

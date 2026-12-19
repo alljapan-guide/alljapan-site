@@ -1741,38 +1741,6 @@
   ]
  },
  {
-  "id": "fi_tour",
-  "text": "the official Kyoto City Visitors Host tour is a 60-minute English guided tour that includes a Kagura performance, and it does not run on days when events or festivals are held at the shrine",
-  "claim": "Guided tour",
-  "source_name": "Kyoto City Tourism Association: Fushimi Inari guided tour",
-  "source_url": "https://kyoto.travel/en/travel-inspiration/fushimi-inari-taisha-shrine-guided-tour/",
-  "must_contain": [
-   "60-minute guided tour",
-   "This tour will be conducted only in English",
-   "Excluding days when events or festivals are held"
-  ],
-  "verified_on": "2026-12-14",
-  "topics": [
-   "fushimi-inari-guide",
-   "famous-shrines-in-japan"
-  ]
- },
- {
-  "id": "fi_tour_photos",
-  "text": "photos and videos are not allowed during the Kagura performance on that tour",
-  "claim": "Kagura photo rule",
-  "source_name": "Kyoto City Tourism Association: Fushimi Inari guided tour",
-  "source_url": "https://kyoto.travel/en/travel-inspiration/fushimi-inari-taisha-shrine-guided-tour/",
-  "must_contain": [
-   "refrain from taking pictures and videos during"
-  ],
-  "verified_on": "2026-12-14",
-  "topics": [
-   "fushimi-inari-guide",
-   "famous-shrines-in-japan"
-  ]
- },
- {
   "id": "ins_recommended",
   "text": "it is strongly recommended that all travelers to Japan get travel insurance",
   "claim": "Insurance recommendation",
@@ -43057,7 +43025,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_napolitan",
@@ -43073,7 +43041,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_bashamichi",
@@ -43089,7 +43057,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_bamboo",
@@ -43104,7 +43072,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_gyunabe",
@@ -43120,7 +43088,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_ramen_museum",
@@ -43136,7 +43104,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_iekei",
@@ -43152,7 +43120,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_chinatown_wide",
@@ -43167,7 +43135,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_culture",
@@ -43184,7 +43152,7 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
  },
  {
   "id": "yko_cupnoodles",
@@ -43199,6 +43167,108 @@
   "topics": [
    "yokohama-day-trip-from-tokyo"
   ],
-  "verified_on": "2026-12-12"
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_phone",
+  "text": "speaking on mobile phones should be avoided on public transportation, and passengers should stand in a straight line when waiting for the train",
+  "claim": "Osaka bureau: phones and queuing",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "Speaking on mobile phones should be avoided when using public transportation",
+   "stand in a straight line when waiting for the train"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_priority",
+  "text": "priority, courtesy or silver seats on buses and trains are for passengers who are elderly, have a disability, illness or injury, are pregnant, or are traveling with infants",
+  "claim": "Osaka bureau: priority seats",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "are designated for passengers who are elderly, have a disability, illness, or injury, are pregnant, or are traveling with infants"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_women",
+  "text": "JR and private railway lines generally have women-only cars, usually designated cars during the morning and evening rush hour, with the schedule and location varying by company and line",
+  "claim": "Osaka bureau: women-only cars",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "generally have women-only cars",
+   "usually designated cars during the morning and evening rush hour"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_tactile",
+  "text": "tactile paving in stations, airport terminals and on the street marks pathways for the blind, so you should not stand on it or cover it with bags",
+  "claim": "Osaka bureau: tactile paving",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "Be careful not to stand on top of these surfaces or cover them with bags"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_smoking",
+  "text": "smoking on the street is prohibited except in designated smoking areas, and violators can be fined, while restaurants and cafés generally have smoking and non-smoking sections",
+  "claim": "Osaka bureau: smoking",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "Smoking on the street, however, is prohibited",
+   "violators of this rule can be fined"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_photo",
+  "text": "people shown in personal snapshots can assert rights to the use of their images, so you should be aware of this when photographing locals and residents",
+  "claim": "Osaka bureau: photography",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "People depicted in personal snapshots can assert rights to the usage of their images"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
+ },
+ {
+  "id": "oim_tips",
+  "text": "there is no custom of leaving tips in Japan, and if you are grateful for service at a bar, restaurant or taxi, saying thank you is enough",
+  "claim": "Osaka bureau: tipping",
+  "source_name": "OSAKA-INFO (Osaka Convention & Tourism Bureau): Japanese manners and customs",
+  "source_url": "https://osaka-info.jp/en/information/to-tourist/the-dos-and-donts-of-manner/",
+  "must_contain": [
+   "There is no custom of leaving tips in Japan",
+   "If you feel grateful for the service you receive from a bar, restaurant, or taxi"
+  ],
+  "topics": [
+   "japan-etiquette-for-first-timers"
+  ],
+  "verified_on": "2026-12-19"
  }
 ]

@@ -666,3 +666,10 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 特徴: 登録済みの記事5本は、公開順で14・17・22・23・42番目(10/23〜11/01公開)。11/11以降に公開した記事(11/11に11本、11/12に25本)は1本も登録されていない。アフィリエイト数(2〜8)や語数(1,005〜1,829)に特別な傾向はなし。登録済み記事は11月上旬以降クロールされておらず、その後の強化(12月までの更新)をGoogleはまだ見ていない可能性が高い。
 - サイトマップ3件(sitemap.xml・sitemap-pages.xml・feed.xml)は「取得できませんでした」で最終読み込み日時が空(11/17〜18送信)。ファイルは正常、ライブURLテストも通る(11/20の記録)。Cloudflareの設定やGoogle側の事情を疑うが、ここからは確認できない。オーナーに赤行の詳細メッセージ、クロール統計(robots.txt取得エラー)、手動対策の有無を依頼中。
 - 方針は変更なし(URL変更・統合・新規記事なし、強化のみ)。
+
+## 2026-12-19 強化: japan-etiquette-for-first-timers / fushimi-inari-guide(記述削除)
+- japan-etiquette-for-first-timers: 大阪観光局（osaka-info.jp、取得可）の「Japanese manners and customs」ページから事実7件(oim_*)を追加・検証。節「What a city tourism bureau adds」(表＋本文)で、電車内の電話・列、優先席、女性専用車、点字ブロック、路上喫煙、撮影時の肖像権、チップを追加。FAQ2問、Last reviewed 更新。JNTO・GO TOKYO と合わせて3出典。
+- fushimi-inari-guide: kyoto.travel のガイドツアーのページ（fi_tour、fi_tour_photos）が404になったため、節内の該当段落と事実2件を削除（教訓どおり、「戻し」はしない）。
+- 取得状況: www.osaka-info.jp はプロキシで拒否、osaka-info.jp(www無し)は取得可。osaka-info の個別スポットページ（sweets-paradise 等）は本文が薄く事実に不向き。
+- 次の候補（JNTOのみ）: shinto-shrine-etiquette、japan-ekiben-guide、osaka-souvenir-sweets、japan-budget-travel-tips、kobe-day-trip-from-osaka。届く第二出典を要探索。
+- 前回デプロイ #270 成功。

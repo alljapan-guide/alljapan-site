@@ -3,7 +3,7 @@ title: Japan Etiquette for First-Timers: Manners That Matter
 slug: japan-etiquette-for-first-timers
 description: The manners JNTO highlights for first-time visitors: greetings, public places, chopsticks, noodles, tipping and ryokan etiquette, with a simple rule for doubt.
 date: 2026-10-26
-updated: 2026-11-30
+updated: 2026-12-19
 cluster: culture
 affiliates: booking | klook
 image_queries: Ramen Japanese noodle bowl | Ryokan Japan room tatami futon | Yukata ryokan Japan
@@ -78,8 +78,29 @@ It also publishes video guides. On format, {{fact:gt_cc_videos}}. These are the 
 
 Two practical points from the same page are easy to miss. First, {{fact:gt_cc_laws}}. Second, {{fact:gt_cc_english}}. Our view: this is a reason to learn a few words of Japanese, but not a reason to worry, since gestures and a polite tone carry a long way.
 
+## What a city tourism bureau adds: Osaka's manners page
+
+JNTO writes for the whole country. The Osaka Convention & Tourism Bureau (OSAKA-INFO) publishes its own manners page, and it is more concrete about trains and the street. Where the two overlap they agree. The extra detail is below.
+
+| Situation | What the Osaka bureau covers | What it means for you |
+|---|---|---|
+| Phones and queues | Phone calls on public transport, standing in line for the train | Silent mode and no calls |
+| Seats and cars | Priority seats and women-only cars | Check seat signs and car markings |
+| Street and station | Smoking rules and tactile paving | Keep paths clear, smoke only in marked areas |
+| Photos of people | Image rights of people in snapshots | Ask before photographing locals |
+| Tipping | Bars, restaurants and taxis | Say thank you instead |
+
+On the train, the bureau says that {{fact:oim_phone}}. It also explains the seats: {{fact:oim_priority}}. On the lines themselves, {{fact:oim_women}}. Our view: if you are unsure whether a car is women-only, check the markings on the platform or door, then move to the next car.
+
+On the platform and the street, the bureau adds that {{fact:oim_tactile}}. On smoking, it says that {{fact:oim_smoking}}. Our view: this is the rule in the table that most often catches visitors out, so look for a marked smoking area rather than assuming a quiet corner is fine.
+
+Two more points are easy to miss. On photography, {{fact:oim_photo}}. On tipping, the bureau extends JNTO's hotel note to other places: {{fact:oim_tips}}. Our view: the photo rule is worth a quick question whenever a stranger would be recognisable in your picture.
+
+{{note|The bureau's page is written for Osaka, so check local signs elsewhere. The habits themselves (silent phone, priority seats, no street smoking) are the ones the page asks of every visitor.}}
+
 ## A short checklist
 
+- **Check seat and car signs** on trains before you sit.
 - **Ask when unsure.** Staff will be happy to help.
 - **Follow the locals.** It solves most questions.
 - **Keep your phone quiet** on transport.
@@ -99,7 +120,7 @@ For how sharing plates, ordering and drinks work at a Japanese pub, see our [iza
 
 For the manners of one specific meal, see our [sushi in Japan: types, how to order and etiquette](sushi-in-japan-guide-types-how-to-order-etiquette.html), and for a ritual setting, our [Japanese tea ceremony for visitors](japanese-tea-ceremony-guide-etiquette-and-where-to-try.html).
 
-Last reviewed on 30 November 2026 against the JNTO and GO TOKYO pages cited in this guide.
+Last reviewed on 19 December 2026 against the JNTO, GO TOKYO and OSAKA-INFO pages cited in this guide.
 
 ## FAQ
 
@@ -126,3 +147,11 @@ JNTO says that most western hotels in Japan follow the usual practices, with the
 ### What should I do if I am unsure what is polite?
 
 JNTO says to ask if you are unsure, and that if in doubt, you can just follow the locals.
+
+### Can I smoke on the street in Japan?
+
+The Osaka tourism bureau says that smoking on the street is prohibited except in designated smoking areas, and that violators can be fined.
+
+### Are there train cars only for women?
+
+The Osaka tourism bureau says JR and private railway lines generally have women-only cars, usually designated during the morning and evening rush hour, and that the schedule and location vary by company and line.
