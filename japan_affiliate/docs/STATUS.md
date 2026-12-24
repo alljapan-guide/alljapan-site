@@ -673,3 +673,9 @@ Enhanced japan-opening-hours-and-holidays (second pass; GO TOKYO venue hours: Ta
 - 取得状況: www.osaka-info.jp はプロキシで拒否、osaka-info.jp(www無し)は取得可。osaka-info の個別スポットページ（sweets-paradise 等）は本文が薄く事実に不向き。
 - 次の候補（JNTOのみ）: shinto-shrine-etiquette、japan-ekiben-guide、osaka-souvenir-sweets、japan-budget-travel-tips、kobe-day-trip-from-osaka。届く第二出典を要探索。
 - 前回デプロイ #270 成功。
+
+## 2026-12-24 デプロイ失敗(#276・#277)の修正
+- 原因: 出典ページの変更で、2件の事実が検証を通らなくなり、pipeline.build が「90日以内に検証されていない」で失敗(japan-travel-insurance の nrt_clinic_t1)。夜間検証で ovo_umi も不一致。
+- nrt_clinic_t1: 成田空港のクリニックのページが、第1ターミナルの診療時間を平日 09:00–17:00、土日祝 09:00–14:00(年中無休)に変更。旧記述(年中 09:00–17:00)は誤りになったため、事実の文言と must_contain を現行ページに合わせて更新(記事本文は事実経由のため自動で反映)。
+- ovo_umi: 大分県観光サイトの海地獄の水温表記が「98 degrees」から「98 ℃」に変わっただけ(値は同じ)。must_contain を更新。
+- 検証は全件OK、テスト44件、厳格ビルドOK。新規記事・URL変更なし。強化は、出典待ちのため今回なし(候補は 12-19 の記録のとおり)。
