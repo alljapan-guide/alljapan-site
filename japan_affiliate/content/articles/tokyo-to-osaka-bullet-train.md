@@ -64,11 +64,11 @@ Not usually for a single return trip. Our [rail pass guide](is-japan-rail-pass-w
 
 The operator of the Sanyo end of the line, JR-West, publishes the rules for big bags on the Tokaido and Sanyo Shinkansen. It says that {{fact:jl_160}}. For anything larger, {{fact:jl_160_250}}. The good news is the price: {{fact:jl_nofee}}. If you skip the reservation, {{fact:jl_without}}.
 
-On where the bag goes, JR-West says that {{fact:jl_area}} And for the sealed storage option, {{fact:jl_compart}}. On the lock, {{fact:jl_lock}} To book, {{fact:jl_book}}
+On where the bag goes, JR-West says that {{fact:jl_area}} And for the lockable storage area, {{fact:jl_compart}}. On the lock, {{fact:jl_lock}} To book, {{fact:jl_book}}
 
 Strollers and musical instruments are handled differently: {{fact:jl_strollers}}
 
-Our view: for a typical suitcase, the 160 cm total is easy to check at home by adding the three sides. If your bag is above it, choose the seat with the baggage area when you book, not at the platform, and check JR-West's page for any change to the trial storage rules, which it describes as {{fact:jl_trial}}.
+Our view: for a typical suitcase, the 160 cm total is easy to check at home by adding the three sides. If your bag is above it, choose the seat with the baggage area when you book, not at the platform, and check JR-West's page for any change to the storage rules, since the page says that {{fact:jl_storage}}.
 
 Our view: check the reservation screen for the current seat options, choose a seat that suits your luggage, and keep valuables with you. For long trips, buy a drink and a bento at the station. Our [IC card guide](japan-ic-card-guide.html) explains how to pay for the local trains at either end.
 

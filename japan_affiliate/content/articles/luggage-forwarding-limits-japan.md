@@ -50,7 +50,7 @@ Where bags are handed between a hotel and a driver rather than a counter, the ru
 
 Forwarding is not the only place a size limit applies. JR-West publishes baggage rules for the Tokaido, Sanyo and Kyushu Shinkansen, and the threshold matches the forwarding limit: the size is the sum of the three sides. It says that {{fact:jl_160_250}}. If you go over, {{fact:jl_without}}
 
-Two details matter if you plan to carry rather than send. On the compartment, JR-West says that {{fact:jl_compart}}. And {{fact:jl_lock}} Our view: it is the same arithmetic as forwarding, so one measurement at home answers both questions.
+Two details matter if you plan to carry rather than send. On the baggage storage area, JR-West says that {{fact:jl_compart}}. And {{fact:jl_lock}} Our view: it is the same arithmetic as forwarding, so one measurement at home answers both questions.
 
 ## Tracking and timing
 
